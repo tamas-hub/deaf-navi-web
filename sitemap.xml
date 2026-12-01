@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://deafnavi.com/</loc>
-    <lastmod>2026-11-30T13:24:31.025Z</lastmod>
+    <lastmod>2026-12-01T09:54:45.060Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -428,6 +428,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://deafnavi.com/events/mimisuppo-tome-2026-11-30/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://deafnavi.com/events/connect-kyoto-archive-videos-2026-12-03/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -438,12 +443,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://deafnavi.com/events/chitose-fureai-music-festival-2026-12-05/</loc>
+    <loc>https://deafnavi.com/events/gifu-ibuki-kurayami-2026-12-05/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://deafnavi.com/events/gifu-ibuki-kurayami-2026-12-05/</loc>
+    <loc>https://deafnavi.com/events/imabari-human-rights-festival-2026-12-05/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -458,42 +463,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://deafnavi.com/events/tochigi-human-festa-2026-12-05/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://deafnavi.com/events/bookhouse-sign-storytime-2026-12-06/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://deafnavi.com/events/kochi-kokorun-festa-2026-12-06/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://deafnavi.com/events/sakaiminato-jinken-festa-2026-12-06/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://deafnavi.com/events/sapporo-mini-sign-course-2026-12-09/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://deafnavi.com/events/kyoto-kamigyo-white-hand-chorus-2026-12-10/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://deafnavi.com/events/common-beat-nagoya-71-2026-12-12/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://deafnavi.com/events/hakodate-veils-2026-12-12/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -508,7 +483,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://deafnavi.com/events/nagareyama-human-rights-film-2026-12-12/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/oioi-b7beb1ed211ba5722155/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://deafnavi.com/events/omihachiman-fukufuku-festa-2026-12-12/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/shimonoseki-human-rights-festival-2026-12-12/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -544,11 +534,6 @@
   </url>
   <url>
     <loc>https://deafnavi.com/events/shiga-transit-square-2026-12-20/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://deafnavi.com/events/marugame-sign-guitar-2026-12-24/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -608,7 +593,7 @@
   </url>
   <url>
     <loc>https://deafnavi.com/sitemap.html</loc>
-    <lastmod>2026-11-30T13:24:31.025Z</lastmod>
+    <lastmod>2026-12-01T09:54:45.060Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
