@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://deafnavi.com/</loc>
-    <lastmod>2026-12-01T09:54:45.060Z</lastmod>
+    <lastmod>2026-12-02T16:46:29.022Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -433,6 +433,21 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://deafnavi.com/events/yysystem-ailens-aichi-2026-12-02/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/yysystem-ailens-miyagi-2026-12-02/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/yysystem-ailens-tokyo-2026-12-02/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://deafnavi.com/events/connect-kyoto-archive-videos-2026-12-03/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -463,17 +478,47 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://deafnavi.com/events/sayo-human-rights-festival-film-2026-12-05/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/toho-kashihara-witch-on-the-holy-night-2026-12-05/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://deafnavi.com/events/bookhouse-sign-storytime-2026-12-06/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://deafnavi.com/events/kyoto-kamigyo-white-hand-chorus-2026-12-10/</loc>
+    <loc>https://deafnavi.com/events/toho-kashihara-witch-on-the-holy-night-2026-12-06/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://deafnavi.com/events/hamamatsu-human-rights-festival-2026-12-12/</loc>
+    <loc>https://deafnavi.com/events/toho-kashihara-your-story-2026-12-06/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/toho-kashihara-witch-on-the-holy-night-2026-12-07/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/toho-kashihara-your-story-2026-12-07/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/toho-kashihara-witch-on-the-holy-night-2026-12-08/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/kyoto-kamigyo-white-hand-chorus-2026-12-10/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -513,17 +558,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://deafnavi.com/events/jfd-seiken-sign-interpreting-ishikawa-2026-12-13/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://deafnavi.com/events/momas-uchima-gallery-talk-2026-12-13/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://deafnavi.com/events/nagasaki-children-sign-exchange-2026-12-13/</loc>
+    <loc>https://deafnavi.com/events/toho-kashihara-oneechan-no-midori-kun-2026-12-13/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -533,12 +573,27 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://deafnavi.com/events/toho-kashihara-vivant-2026-12-19/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://deafnavi.com/events/shiga-transit-square-2026-12-20/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://deafnavi.com/events/tottori-library-accessible-film-2026-12-23/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://deafnavi.com/events/oioi-4bd08359ccd054a8a826/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/toho-kashihara-kusuriya-bouhi-no-hihou-2026-12-26/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -549,6 +604,11 @@
   </url>
   <url>
     <loc>https://deafnavi.com/events/oioi-654d6646f163162664e1/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/oioi-634b3634715a34f44597/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -593,7 +653,7 @@
   </url>
   <url>
     <loc>https://deafnavi.com/sitemap.html</loc>
-    <lastmod>2026-12-01T09:54:45.060Z</lastmod>
+    <lastmod>2026-12-02T16:46:29.022Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
