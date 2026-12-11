@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://deafnavi.com/</loc>
-    <lastmod>2026-12-10T09:27:23.910Z</lastmod>
+    <lastmod>2026-12-11T09:11:50.511Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -443,11 +443,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://deafnavi.com/events/connect-kyoto-archive-videos-2026-12-03/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://deafnavi.com/events/uenohara-sign-rakugo-2026-12-03/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -608,7 +603,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://deafnavi.com/events/topmuseum-emerging-artists-gallery-talk-2026-12-11/</loc>
+    <loc>https://deafnavi.com/events/mimisuppo-sibata-2026-12-10/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -633,12 +628,17 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://deafnavi.com/events/marugame-civic-human-rights-lecture-2026-12-13/</loc>
+    <loc>https://deafnavi.com/events/kotoura-human-rights-internet-2026-12-13/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://deafnavi.com/events/momas-uchima-gallery-talk-2026-12-13/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/tottori-library-tobyoki-lecture-2026-12-13/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -663,17 +663,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://deafnavi.com/events/topmuseum-duet-gallery-talk-2026-12-18/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://deafnavi.com/events/hofu-human-rights-festival-2026-12-19/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://deafnavi.com/events/asahikawa-kagura-kids-sign-class-2026-12-20/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -689,6 +679,21 @@
   </url>
   <url>
     <loc>https://deafnavi.com/events/tokushima-moa-writing-talk-2026-12-26/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/oioi-online-sign-course-2027-01-05/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/oioi-online-sign-course-2027-01-06/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/oioi-online-sign-course-2027-01-08/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -719,11 +724,6 @@
   </url>
   <url>
     <loc>https://deafnavi.com/events/oioi-056e5d9cf45c20ef1577/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://deafnavi.com/events/hiratsuka-silent-bloom-2027-03-06/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -763,7 +763,7 @@
   </url>
   <url>
     <loc>https://deafnavi.com/sitemap.html</loc>
-    <lastmod>2026-12-10T09:27:23.910Z</lastmod>
+    <lastmod>2026-12-11T09:11:50.511Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
