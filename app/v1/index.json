@@ -1,6 +1,6 @@
 {
   "schemaVersion": "deaf-navi-app-sync.v1",
-  "generatedAt": "2026-12-13T09:06:14Z",
+  "generatedAt": "2026-12-14T00:49:28Z",
   "siteUrl": "https://deafnavi.com/",
   "appBaseUrl": "https://deafnavi.com/app/v1/",
   "refresh": {
@@ -29,8 +29,8 @@
       "rawJsonUrl": "https://deafnavi.com/articles.json",
       "iosCompatibleUrl": "https://deafnavi.com/app/v1/ios-news-v2.json",
       "legacyIosCompatibleUrl": "https://deafnavi.com/app/v1/ios-news-v1.json",
-      "count": 455,
-      "sourceGeneratedAt": "2026-12-13T03:12:35Z",
+      "count": 454,
+      "sourceGeneratedAt": "2026-12-14T00:26:49Z",
       "categories": [
         {
           "id": "all",
@@ -121,8 +121,8 @@
       "rawJsonUrl": "https://deafnavi.com/articles-world.json",
       "iosCompatibleUrl": "https://deafnavi.com/app/v1/ios-world-jp-v2.json",
       "legacyIosCompatibleUrl": "https://deafnavi.com/app/v1/ios-world-jp-v1.json",
-      "count": 594,
-      "sourceGeneratedAt": "2026-12-13T09:06:14Z",
+      "count": 596,
+      "sourceGeneratedAt": "2026-12-14T00:49:28Z",
       "language": "ja-JP",
       "regions": [
         {
@@ -208,8 +208,8 @@
         "japanesePostEdit": {
           "checked": 0,
           "updated": 0,
-          "cached": 141,
-          "skipped": 353,
+          "cached": 139,
+          "skipped": 359,
           "failed": 0,
           "enabled": true,
           "fallback": {
@@ -217,8 +217,8 @@
             "failures": 1,
             "circuitOpen": true
           },
-          "pending": 353,
-          "retainedPrevious": 108
+          "pending": 359,
+          "retainedPrevious": 113
         }
       }
     },
@@ -228,8 +228,8 @@
       "rawJsonUrl": "https://deafnavi.com/articles-world.json",
       "iosCompatibleUrl": "https://deafnavi.com/app/v1/ios-world-original-v2.json",
       "legacyIosCompatibleUrl": "https://deafnavi.com/app/v1/ios-world-original-v1.json",
-      "count": 594,
-      "sourceGeneratedAt": "2026-12-13T09:06:14Z",
+      "count": 596,
+      "sourceGeneratedAt": "2026-12-14T00:49:28Z",
       "language": "und",
       "regions": [
         {
@@ -314,8 +314,8 @@
       "title": "Deaf Navi World Multilingual",
       "url": "https://deafnavi.com/app/v1/world-multilingual.json",
       "rawJsonUrl": "https://deafnavi.com/articles-world.json",
-      "count": 594,
-      "sourceGeneratedAt": "2026-12-13T09:06:14Z",
+      "count": 596,
+      "sourceGeneratedAt": "2026-12-14T00:49:28Z",
       "defaultLocale": "ja-JP",
       "regions": [
         {
