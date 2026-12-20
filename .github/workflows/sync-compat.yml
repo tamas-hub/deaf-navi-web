@@ -18,18 +18,23 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
-      - name: Sync public compatibility files
-        run: npm run sync
-      - name: Verify redirect and API compatibility
-        run: npm test
-      - name: Commit updates
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Stage validated public compatibility files
+        run: node .github/compat/sync-compat.mjs
+      - name: Verify redirects, snapshot and sync regressions
         run: |
-          if git diff --quiet; then
+          node .github/compat/verify.mjs
+          node --test .github/compat/compat-sync.test.mjs
+      - name: Publish validated updates in a single commit
+        run: |
+          node --input-type=module -e 'import { FILES } from "./.github/compat/compat-snapshot.mjs"; import { execFileSync } from "node:child_process"; execFileSync("git", ["add", "--", ...FILES], {stdio:"inherit"});'
+          if git diff --cached --quiet; then
             echo "No compatibility updates."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- articles*.json feed*.xml sitemap*.xml app/v1 '*.html' archive otomado
           git commit -m "chore: sync legacy compatibility files"
           git push
