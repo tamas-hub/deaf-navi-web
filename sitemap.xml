@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://deafnavi.com/</loc>
-    <lastmod>2026-12-24T09:12:04.159Z</lastmod>
+    <lastmod>2026-12-25T00:26:09.469Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -928,6 +928,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://deafnavi.com/events/koshigaya-shuwa-no-mori-marche-2026-12-26/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://deafnavi.com/events/toho-kashihara-kusuriya-bouhi-no-hihou-2026-12-26/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -1049,11 +1054,6 @@
   </url>
   <url>
     <loc>https://deafnavi.com/events/morioka-step-sign-2027-01-23/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://deafnavi.com/events/nara-tomigaoka-colorful-2027-01-23/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1198,7 +1198,7 @@
   </url>
   <url>
     <loc>https://deafnavi.com/sitemap.html</loc>
-    <lastmod>2026-12-24T09:12:04.159Z</lastmod>
+    <lastmod>2026-12-25T00:26:09.469Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
