@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://deafnavi.com/</loc>
-    <lastmod>2026-12-26T09:12:43.289Z</lastmod>
+    <lastmod>2026-12-27T00:25:04.857Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -928,11 +928,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://deafnavi.com/events/toho-kashihara-kusuriya-bouhi-no-hihou-2026-12-26/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://deafnavi.com/events/tokushima-moa-writing-talk-2026-12-26/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -954,21 +949,6 @@
   </url>
   <url>
     <loc>https://deafnavi.com/events/clarte-suita-2027-01-04/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://deafnavi.com/events/oioi-online-sign-course-2027-01-05/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://deafnavi.com/events/oioi-online-sign-course-2027-01-06/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://deafnavi.com/events/oioi-online-sign-course-2027-01-08/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1053,6 +1033,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://deafnavi.com/events/koriyama-sign-kids-2027-01-23/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://deafnavi.com/events/morioka-step-sign-2027-01-23/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -1073,11 +1058,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://deafnavi.com/events/siaf-sign-tour-2027-01-24/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://deafnavi.com/events/asahikawa-suehiro-kids-sign-class-2027-01-30/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -1094,11 +1074,6 @@
   </url>
   <url>
     <loc>https://deafnavi.com/events/sendai-cocoron-ud-2027-01-30/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://deafnavi.com/events/siaf-sign-tour-2027-01-30/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1178,7 +1153,7 @@
   </url>
   <url>
     <loc>https://deafnavi.com/sitemap.html</loc>
-    <lastmod>2026-12-26T09:12:43.289Z</lastmod>
+    <lastmod>2026-12-27T00:25:04.857Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
