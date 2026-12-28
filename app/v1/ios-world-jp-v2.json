@@ -265,7 +265,7 @@
     "summary": "シャルキーヤの大学歯科病院が、ろう者・難聴者の治療のために週1日を設定。",
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkb1E5OUNPc2g4cU5FOEdQcHJISEZaaEcyRWtuTjZvTDN5MjdZVjJOeDM5aEVhbDdFdndvaEpSTm9NTlk2c3Qw?oc=5",
     "publishedAt": "2026-12-23T20:26:00Z",
-    "sourceName": "صحيفة سبق الإلكترونية",
+    "sourceName": "سبق",
     "sourceURL": "https://sabq.org",
     "category": "general"
   },
@@ -490,36 +490,6 @@
     "category": "medical"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85Y3ZtWnpPUHNqa2ZfcnVxYUF5Yk5DbW42WGxnOFpwN0lGbEtXN3kxYzFodGZiRjVhUGpiWWhGd3BVTUNmeWxJNUpidng4VTJXSWdrMFVvN052dUo2VnNRU0xDVV85WnNIQWc?oc=5",
-    "title": "火星特例時、AIスーラー・字幕で聴覚障害者災害避難支援",
-    "summary": "火星特例時、AIスーラー・字幕で聴覚障害者災害避難支援",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85Y3ZtWnpPUHNqa2ZfcnVxYUF5Yk5DbW42WGxnOFpwN0lGbEtXN3kxYzFodGZiRjVhUGpiWWhGd3BVTUNmeWxJNUpidng4VTJXSWdrMFVvN052dUo2VnNRU0xDVV85WnNIQWc?oc=5",
-    "publishedAt": "2026-12-21T02:05:00Z",
-    "sourceName": "천지일보",
-    "sourceURL": "https://www.newscj.com",
-    "category": "accessibility"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTBfRS1ZUno3NkQxV25Fd2NLN2EzTGhhanItbkRLZm9lOHc4YktGbzYwVEtqV0N5WHZLa2hVVGJXTmFYb2xrc3pDNUVlMmpJa2VsZDlfaTkwcTIzQXBhcmhBbnRWOWNjQ1FnbGVtTUx5Q0JLRV9kTi1XZnJxc2trWWtRTERiU3IzUDB1MXRZQWs3N1EySHdQa0JFTllabFhib1lIZjU5bGVvb2VmZEpic2wzQUNONUtyZjBpMENXR0M?oc=5",
-    "title": "難聴を持つミュージカル俳優がスポットライトを浴びるまでの道のりを語る",
-    "summary": "難聴を持つミュージカル俳優がスポットライトを浴びるまでの道のりを語る",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTBfRS1ZUno3NkQxV25Fd2NLN2EzTGhhanItbkRLZm9lOHc4YktGbzYwVEtqV0N5WHZLa2hVVGJXTmFYb2xrc3pDNUVlMmpJa2VsZDlfaTkwcTIzQXBhcmhBbnRWOWNjQ1FnbGVtTUx5Q0JLRV9kTi1XZnJxc2trWWtRTERiU3IzUDB1MXRZQWs3N1EySHdQa0JFTllabFhib1lIZjU5bGVvb2VmZEpic2wzQUNONUtyZjBpMENXR0M?oc=5",
-    "publishedAt": "2026-12-21T01:24:51Z",
-    "sourceName": "Young Post",
-    "sourceURL": "https://www.scmp.com",
-    "category": "medical"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVDZTbmlfUWxUeXNBSXlaWklXY1pmMGd2SGlWMU9NZjYxQlpZWllCeFNhakpsbm41a25vRWVZa0o4QlRtSUJLVkctUmdCSkpXZ1VRM0FhSHVpQQ?oc=5",
-    "title": "華城市キム・セヒ主務官、聴覚障害者避難を助ける「AIスーアガイド」で行安部長官賞",
-    "summary": "華城市キム・セヒ主務官、聴覚障害者避難を助ける「AIスーアガイド」で行安部長官賞",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVDZTbmlfUWxUeXNBSXlaWklXY1pmMGd2SGlWMU9NZjYxQlpZWllCeFNhakpsbm41a25vRWVZa0o4QlRtSUJLVkctUmdCSkpXZ1VRM0FhSHVpQQ?oc=5",
-    "publishedAt": "2026-12-20T22:18:01Z",
-    "sourceName": "데일리엔뉴스",
-    "sourceURL": "https://dailyn.net",
-    "category": "accessibility"
-  },
-  {
     "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWVEzbmZiQXNuNnMwaVFlQVVFckxORmJBSEc4UDN1bGpyU0hvUF9weFN5eHhPWWszVkM0OVN1Z0x6eVBieFExNlVBUWFET3pXakhCUTE5MmdwVmdTMERUSnd3VzN0SHlVTHJoY3FSSVZOOWpqN19yRzVhdVotYWZzLWUwS0dsRC1hcTV3X2QxOVQ2d2I3MlJIWlE4cTJkY2s?oc=5",
     "title": "請願 · カールトン大学におけるアメリカ手話教育へのアクセスを保護する - カナダ、オタワ",
     "summary": "請願 · カールトン大学におけるアメリカ手話教育へのアクセスを保護する - カナダ、オタワ",
@@ -560,13 +530,13 @@
     "category": "general"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdmdQV2VUWFVUSTdtYl9HV1piWHBZcWVFQ3VXZDU2NnhncTJXeWJHbGRldzZkLXQxVm5tT3ZXNlktZk8xdWZqQnN3d25JU1dsMFBmemFqTDdsWnZJUEV4TDNnYU55NW53Wm96NFVUZFdXWWxfaFMyUEl2OUluZFRONFhlbUJuN0FOM0E?oc=5",
-    "title": "ゲイロード・パシフィック、リゾートの障害者宿泊施設違反の可能性に関するサンディエゴビルの報告を受け、聴覚障害のある子供がついにASL通訳を受け取ることになり家族に謝罪",
-    "summary": "ゲイロード・パシフィック、リゾートの障害者宿泊施設違反の可能性に関するサンディエゴビルの報告を受け、聴覚障害のある子供がついにASL通訳を受け取ることになり家族に謝罪",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdmdQV2VUWFVUSTdtYl9HV1piWHBZcWVFQ3VXZDU2NnhncTJXeWJHbGRldzZkLXQxVm5tT3ZXNlktZk8xdWZqQnN3d25JU1dsMFBmemFqTDdsWnZJUEV4TDNnYU55NW53Wm96NFVUZFdXWWxfaFMyUEl2OUluZFRONFhlbUJuN0FOM0E?oc=5",
-    "publishedAt": "2026-12-20T12:16:46Z",
-    "sourceName": "SanDiegoVille",
-    "sourceURL": "https://www.sandiegoville.com",
+    "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85Y3ZtWnpPUHNqa2ZfcnVxYUF5Yk5DbW42WGxnOFpwN0lGbEtXN3kxYzFodGZiRjVhUGpiWWhGd3BVTUNmeWxJNUpidng4VTJXSWdrMFVvN052dUo2VnNRU0xDVV85WnNIQWc?oc=5",
+    "title": "火星特例時、AIスーラー・字幕で聴覚障害者災害避難支援",
+    "summary": "火星特例時、AIスーラー・字幕で聴覚障害者災害避難支援",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85Y3ZtWnpPUHNqa2ZfcnVxYUF5Yk5DbW42WGxnOFpwN0lGbEtXN3kxYzFodGZiRjVhUGpiWWhGd3BVTUNmeWxJNUpidng4VTJXSWdrMFVvN052dUo2VnNRU0xDVV85WnNIQWc?oc=5",
+    "publishedAt": "2026-12-21T02:05:00Z",
+    "sourceName": "천지일보",
+    "sourceURL": "https://www.newscj.com",
     "category": "accessibility"
   },
   {
@@ -610,14 +580,14 @@
     "category": "accessibility"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGRma3hJT0VsZU51ZFhkcUNTbVhJTDcyQjgyWE1DSFN2ZXV1UXoydXhSR2V3OUNTTXEwcEpKdloyUjlHTUhGSGhwaGRzTExmRGZTWlFEWWtrTTBWaTA4U3dVV3NEWHNhdmRhV3VaNnlKUW1SSVg4MkJCYUstTXNSN1pWdmIwcDJndmw1UHNrLUpmcTVPcVBmVHExcm1sYzVJdUs0LUlfTmZFd2hXZ1E?oc=5",
-    "title": "チリ市長ユルドゥズは聴覚障害者と面会した",
-    "summary": "チリ市長ユルドゥズは聴覚障害者と面会した",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGRma3hJT0VsZU51ZFhkcUNTbVhJTDcyQjgyWE1DSFN2ZXV1UXoydXhSR2V3OUNTTXEwcEpKdloyUjlHTUhGSGhwaGRzTExmRGZTWlFEWWtrTTBWaTA4U3dVV3NEWHNhdmRhV3VaNnlKUW1SSVg4MkJCYUstTXNSN1pWdmIwcDJndmw1UHNrLUpmcTVPcVBmVHExcm1sYzVJdUs0LUlfTmZFd2hXZ1E?oc=5",
-    "publishedAt": "2026-12-20T07:31:21Z",
-    "sourceName": "Anka Haber",
-    "sourceURL": "https://ankahaber.net",
-    "category": "general"
+    "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTBfRS1ZUno3NkQxV25Fd2NLN2EzTGhhanItbkRLZm9lOHc4YktGbzYwVEtqV0N5WHZLa2hVVGJXTmFYb2xrc3pDNUVlMmpJa2VsZDlfaTkwcTIzQXBhcmhBbnRWOWNjQ1FnbGVtTUx5Q0JLRV9kTi1XZnJxc2trWWtRTERiU3IzUDB1MXRZQWs3N1EySHdQa0JFTllabFhib1lIZjU5bGVvb2VmZEpic2wzQUNONUtyZjBpMENXR0M?oc=5",
+    "title": "難聴を持つミュージカル俳優がスポットライトを浴びるまでの道のりを語る",
+    "summary": "難聴を持つミュージカル俳優がスポットライトを浴びるまでの道のりを語る",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTBfRS1ZUno3NkQxV25Fd2NLN2EzTGhhanItbkRLZm9lOHc4YktGbzYwVEtqV0N5WHZLa2hVVGJXTmFYb2xrc3pDNUVlMmpJa2VsZDlfaTkwcTIzQXBhcmhBbnRWOWNjQ1FnbGVtTUx5Q0JLRV9kTi1XZnJxc2trWWtRTERiU3IzUDB1MXRZQWs3N1EySHdQa0JFTllabFhib1lIZjU5bGVvb2VmZEpic2wzQUNONUtyZjBpMENXR0M?oc=5",
+    "publishedAt": "2026-12-21T01:24:51Z",
+    "sourceName": "Young Post",
+    "sourceURL": "https://www.scmp.com",
+    "category": "medical"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTk9fMGtTUjN1TTltQjdQM0hETFlURGVJVXlUN2wtckhfQkdpU3JueDFPdFNzbTZCaVp0TVYtTmp3SGFieHNVMDlRMXBkZG9vNUNoUEVNaGxmZlBFT1h1dnVuS1VYbW82YVpueDJlWFVNcEdBcl95SXZBYjJZZVMzUlZmS0EteTIyZnZ1YndoOTE1aWtLY0Nmd3hfVlJnS3BVdjFmSmRFeXFSN3pGUTZVdVJBalg5U2o2VUQ3Q3FJUTI3YTMwODI5SFhUcVh5emN1STAyZVJ6YVdJcVhHa19hN2NQRlVzUS1Jd24yZEF3UWdfQdIBkwJBVV95cUxNQkdhNmFYbEtXaHFEMVVva3lUekc0VmN3Y3FNblljZ0NfaHZoWXlKNTBVZ285bEd3WU5ZZEpLeWtQU0tZV2NmVjZBNXVoVnVkRjZhR3N0X2ZfTnduOTdJNGN0SDFwYlhhb002UmhMbjB4dnMxMWZKMnQ1bG1ZTG5YUF84NjZCamdLaGxNSF9OVzZvc256dzNjeloyb3lpY1hQRi1fckVuSEpYMGktNVZPQ1o2Q05oc2RqbVNyVHp4NnBQak45ejNDZmlwSkhZdFNPUlhDZ2JzWDdlUFdpdURxdTNDMjE1dF9ZX1YtbWl6SGJpTXJtakQ5UklzSmFRdDRYc0dKRTZSWlRGWVU3cmVLRDZQcw?oc=5",
@@ -660,14 +630,14 @@
     "category": "accessibility"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZW1CeVhhQW8yLW9KYzEyX050Ql8xUkxWdWZ5WXZ1d1RxWUlCTC1GbU5idzhfX3FmNnRBVWtaS0lGcEtkNF9rX2xuYVM0QUhHcXczbmNzLWw1UWw5ZXVOb0o4Q055U0NWeHBOLXBTRDIzRVppeTh1THVLWjBQVF9tWms5RGZZSTNDTjNzOXhDd1F1ZlplMlV5QjE5TXAxUUtiT1F2Z0ZVNnAtcGlWM1E0ZjR4VU9fQ3RtQjFud29NbFMycXdYNFFJd1kzRXc0Tk9Ic3c?oc=5",
-    "title": "CNA938 Rewind - ウェルネスアワー - Airpods 時代の難聴",
-    "summary": "CNA938 Rewind - ウェルネスアワー - Airpods 時代の難聴",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZW1CeVhhQW8yLW9KYzEyX050Ql8xUkxWdWZ5WXZ1d1RxWUlCTC1GbU5idzhfX3FmNnRBVWtaS0lGcEtkNF9rX2xuYVM0QUhHcXczbmNzLWw1UWw5ZXVOb0o4Q055U0NWeHBOLXBTRDIzRVppeTh1THVLWjBQVF9tWms5RGZZSTNDTjNzOXhDd1F1ZlplMlV5QjE5TXAxUUtiT1F2Z0ZVNnAtcGlWM1E0ZjR4VU9fQ3RtQjFud29NbFMycXdYNFFJd1kzRXc0Tk9Ic3c?oc=5",
-    "publishedAt": "2026-12-19T23:06:32Z",
-    "sourceName": "CNA",
-    "sourceURL": "https://www.channelnewsasia.com",
-    "category": "medical"
+    "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVDZTbmlfUWxUeXNBSXlaWklXY1pmMGd2SGlWMU9NZjYxQlpZWllCeFNhakpsbm41a25vRWVZa0o4QlRtSUJLVkctUmdCSkpXZ1VRM0FhSHVpQQ?oc=5",
+    "title": "華城市キム・セヒ主務官、聴覚障害者避難を助ける「AIスーアガイド」で行安部長官賞",
+    "summary": "華城市キム・セヒ主務官、聴覚障害者避難を助ける「AIスーアガイド」で行安部長官賞",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVDZTbmlfUWxUeXNBSXlaWklXY1pmMGd2SGlWMU9NZjYxQlpZWllCeFNhakpsbm41a25vRWVZa0o4QlRtSUJLVkctUmdCSkpXZ1VRM0FhSHVpQQ?oc=5",
+    "publishedAt": "2026-12-20T22:18:01Z",
+    "sourceName": "데일리엔뉴스",
+    "sourceURL": "https://dailyn.net",
+    "category": "accessibility"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSzJNQ0hGNlhOZEVtSkx6TzI4dkd4VnBCNUxBbzFYSDJPOWVrZVVEYms2RXBySWJBdDJrcWdxLW1WS1hBYnVYNUtZVU1sLWIwS1pUZEJtLVc2SWZ6bmZGMDBmb0hJYllIb0JzM3VfRVpRaWF3UXlYd1NSYUtsWGs4Zjg4aGgzakVSaWhwblNoVDNMc0lXRWpXdUg4Qk5vSHppOGhKSGRVTjFXRnhKNFVoWnpaNmpZOXA1?oc=5",
@@ -700,14 +670,14 @@
     "category": "culture"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUTAyUklqeW9faWktdU84WE9WQzdMeTlQcF9OMk5UbzlPZ1NKcWxGM3FkZWtiYkRGY3dQMDdvZTg5dm1Hckc2NjVTY3lBQlF0X3drbFNPLVhNRThBZFFYdFVmbXp5YlRHVDZnY2VBaUgtSm5PbjRxcWRURGlJbXRET1NkODRkTFQtU2hnUU9VWmd2OVVRTVNHMFZocHZqRm8wSjZ5RktEZjJleWRXY1lKUUdxeFZHdllWaEFIQWNXX1dzZXNPZXZzSklfM2hTUm1SOElzZlBMdGZLcW5Ec1BfaWFoUTZqZWRoTGdUbFN5WU9ub3owZGVCMUZZeENDWU5VNU00MW5sOXBoQUJyTkpNQXRTY0Q?oc=5",
-    "title": "エルニーニョ・ディオスはヴァジェの盲聾児研究所で予想されていた：カリでは130人の幼児がクリスマスと年末を祝った",
-    "summary": "エルニーニョ・ディオスはヴァジェの盲聾児研究所で予想されていた：カリでは130人の幼児がクリスマスと年末を祝った",
-    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUTAyUklqeW9faWktdU84WE9WQzdMeTlQcF9OMk5UbzlPZ1NKcWxGM3FkZWtiYkRGY3dQMDdvZTg5dm1Hckc2NjVTY3lBQlF0X3drbFNPLVhNRThBZFFYdFVmbXp5YlRHVDZnY2VBaUgtSm5PbjRxcWRURGlJbXRET1NkODRkTFQtU2hnUU9VWmd2OVVRTVNHMFZocHZqRm8wSjZ5RktEZjJleWRXY1lKUUdxeFZHdllWaEFIQWNXX1dzZXNPZXZzSklfM2hTUm1SOElzZlBMdGZLcW5Ec1BfaWFoUTZqZWRoTGdUbFN5WU9ub3owZGVCMUZZeENDWU5VNU00MW5sOXBoQUJyTkpNQXRTY0Q?oc=5",
-    "publishedAt": "2026-12-19T22:06:31Z",
-    "sourceName": "El Tiempo",
-    "sourceURL": "https://www.eltiempo.com",
-    "category": "general"
+    "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdmdQV2VUWFVUSTdtYl9HV1piWHBZcWVFQ3VXZDU2NnhncTJXeWJHbGRldzZkLXQxVm5tT3ZXNlktZk8xdWZqQnN3d25JU1dsMFBmemFqTDdsWnZJUEV4TDNnYU55NW53Wm96NFVUZFdXWWxfaFMyUEl2OUluZFRONFhlbUJuN0FOM0E?oc=5",
+    "title": "ゲイロード・パシフィック、リゾートの障害者宿泊施設違反の可能性に関するサンディエゴビルの報告を受け、聴覚障害のある子供がついにASL通訳を受け取ることになり家族に謝罪",
+    "summary": "ゲイロード・パシフィック、リゾートの障害者宿泊施設違反の可能性に関するサンディエゴビルの報告を受け、聴覚障害のある子供がついにASL通訳を受け取ることになり家族に謝罪",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdmdQV2VUWFVUSTdtYl9HV1piWHBZcWVFQ3VXZDU2NnhncTJXeWJHbGRldzZkLXQxVm5tT3ZXNlktZk8xdWZqQnN3d25JU1dsMFBmemFqTDdsWnZJUEV4TDNnYU55NW53Wm96NFVUZFdXWWxfaFMyUEl2OUluZFRONFhlbUJuN0FOM0E?oc=5",
+    "publishedAt": "2026-12-20T12:16:46Z",
+    "sourceName": "SanDiegoVille",
+    "sourceURL": "https://www.sandiegoville.com",
+    "category": "accessibility"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00M2tKeGdyVjN4WEFfUjNWUGFaTHJtVmpPX3B0X3BGcjNndTYtSWJ6Xy1vM19ldDM2c2hYNnRUM3F4MXVMRVlWbTMyWUZJQVl0WjVaWmFuMkJ2Q0d1V2FPREdRQmxVQ1NaZjNNbUZB?oc=5",
@@ -740,14 +710,14 @@
     "category": "technology"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQT0JnRjFWT3JTYU9Rem9INktDTmtMRkFMRW9zU0VMNXdvNkQybjB6LV8xUkNtamZKLVNfeVRkTmVYVkJzWWlsQmgtOFY0Q2tfUEtjcTcyaG0xU1l5Mnk1MHB5ZW5WZDdiZ3U4SGp4S3FNbE1LMTBrOV9rRW9VWXlhLXFoX29ueFNPZ0M2NEIwVGRQVmVpVXRBMWdmMVVoQVNEMmoyeU9wMkpsN0JIZE5abkpIZzFFSmZURUwwMjhSWHpqMGNJazRkMEpRM2NFM0gyS2pFa1V6WmhrRHpYWVlXNFQ5VGZTaGVEejZXZ054ekJqdTA1YnZnZWhOcVlzMFpMLUVoR3hqOUgzZTVvdGMzQk9MMVNzSmt6cm9MRDhha3NlQmZ5eFozQkdRQVpMYlRjeEZ2ZDNqbVVGM2RwbTNWRNIBxgJBVV95cUxOOWRsTVlDY2JGVWNHMkJmWW5yOTNnU1lvc013ZjlsOGVLVmNkVUJ6eFA3alU3WTdETGZVUzRYV21XaGRJaUtXbEJjc1BSZXNDVEZiR1JVZkRsMVp4TFN3WVExLXgzNEtPXzZCa3dyZDlVMFlIODB4ZmlLYXpmVmc1dU1yVFhKMnBZQWpwZmVWYmZ1eUdUSkN5LTB1VzVVXzBUNzVvaGY4bnhhUHdlb3B3djJWNUJ1bE9HYmY0ajZydm00SzUwYXRVV3FnUjhrNDFPanY5dkRuTDdkcDJISzF6UzVWYXB2MjlDaDY4NUZqc1hsSUJvOEljUmYxbjVFWjBfVDNrN0NqdFgzQWxWdVQ2ZVhUb2dvbmFkRURyMkRxRURNY1hidU0xek01NXJRUGJya3ZycVFqSmltZlFvRmdoSGkzbGZ6UQ?oc=5",
-    "title": "手話を学んだココという名前のゴリラは、1984 年に子猫と深い絆を築きました。車の後にK",
-    "summary": "手話を学んだココという名前のゴリラは、1984 年に子猫と深い絆を築きました。車の後にK",
-    "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQT0JnRjFWT3JTYU9Rem9INktDTmtMRkFMRW9zU0VMNXdvNkQybjB6LV8xUkNtamZKLVNfeVRkTmVYVkJzWWlsQmgtOFY0Q2tfUEtjcTcyaG0xU1l5Mnk1MHB5ZW5WZDdiZ3U4SGp4S3FNbE1LMTBrOV9rRW9VWXlhLXFoX29ueFNPZ0M2NEIwVGRQVmVpVXRBMWdmMVVoQVNEMmoyeU9wMkpsN0JIZE5abkpIZzFFSmZURUwwMjhSWHpqMGNJazRkMEpRM2NFM0gyS2pFa1V6WmhrRHpYWVlXNFQ5VGZTaGVEejZXZ054ekJqdTA1YnZnZWhOcVlzMFpMLUVoR3hqOUgzZTVvdGMzQk9MMVNzSmt6cm9MRDhha3NlQmZ5eFozQkdRQVpMYlRjeEZ2ZDNqbVVGM2RwbTNWRNIBxgJBVV95cUxOOWRsTVlDY2JGVWNHMkJmWW5yOTNnU1lvc013ZjlsOGVLVmNkVUJ6eFA3alU3WTdETGZVUzRYV21XaGRJaUtXbEJjc1BSZXNDVEZiR1JVZkRsMVp4TFN3WVExLXgzNEtPXzZCa3dyZDlVMFlIODB4ZmlLYXpmVmc1dU1yVFhKMnBZQWpwZmVWYmZ1eUdUSkN5LTB1VzVVXzBUNzVvaGY4bnhhUHdlb3B3djJWNUJ1bE9HYmY0ajZydm00SzUwYXRVV3FnUjhrNDFPanY5dkRuTDdkcDJISzF6UzVWYXB2MjlDaDY4NUZqc1hsSUJvOEljUmYxbjVFWjBfVDNrN0NqdFgzQWxWdVQ2ZVhUb2dvbmFkRURyMkRxRURNY1hidU0xek01NXJRUGJya3ZycVFqSmltZlFvRmdoSGkzbGZ6UQ?oc=5",
-    "publishedAt": "2026-12-19T20:10:00Z",
-    "sourceName": "The Times of India",
-    "sourceURL": "https://timesofindia.indiatimes.com",
-    "category": "accessibility"
+    "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGRma3hJT0VsZU51ZFhkcUNTbVhJTDcyQjgyWE1DSFN2ZXV1UXoydXhSR2V3OUNTTXEwcEpKdloyUjlHTUhGSGhwaGRzTExmRGZTWlFEWWtrTTBWaTA4U3dVV3NEWHNhdmRhV3VaNnlKUW1SSVg4MkJCYUstTXNSN1pWdmIwcDJndmw1UHNrLUpmcTVPcVBmVHExcm1sYzVJdUs0LUlfTmZFd2hXZ1E?oc=5",
+    "title": "チリ市長ユルドゥズは聴覚障害者と面会した",
+    "summary": "チリ市長ユルドゥズは聴覚障害者と面会した",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGRma3hJT0VsZU51ZFhkcUNTbVhJTDcyQjgyWE1DSFN2ZXV1UXoydXhSR2V3OUNTTXEwcEpKdloyUjlHTUhGSGhwaGRzTExmRGZTWlFEWWtrTTBWaTA4U3dVV3NEWHNhdmRhV3VaNnlKUW1SSVg4MkJCYUstTXNSN1pWdmIwcDJndmw1UHNrLUpmcTVPcVBmVHExcm1sYzVJdUs0LUlfTmZFd2hXZ1E?oc=5",
+    "publishedAt": "2026-12-20T07:31:21Z",
+    "sourceName": "Anka Haber",
+    "sourceURL": "https://ankahaber.net",
+    "category": "general"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yYjJrQ0c5OU45a25pay1UemhGVzB1U1g1d1dDSkVSOGlYTUt5T3E0MHVvWU1xYTJsSHRjMGlOemJpZDkwT2dsR3ZRZFF4dE50RS11bDNoTEtiTk1EVkRpUDRESDVyRERUYkxGaXVtZlVwQkdPcWZuZjhfbndKdw?oc=5",
@@ -780,14 +750,14 @@
     "category": "accessibility"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSWpXS0o0elBsLUFzS0FwZ0pOUUJaZzZJUjlCZzNwbU1IYTlFcGJHeVpJcW14MlUtRE05VC1CX3FoTnNnbWwwemtVVFRjY1F6eHNKdFdTUDVWMl83VEJnUzVUUktYMkdRbW9CNUUzeEozM0FOZ0pjUmNsTlR2MU9LRFZxbTJxQlpEaklKOVc1TlhLUEFUSTZFX1ZoNzJYeDlTZlBRcWRtenIwNXREUkt3MC1vSUlMTFk5R3h4SWtVVFVBeU90SjRWWjlWM25TTE5ZQWlHZVI2TkRyWHkzRFRMMUE0WjIxWTlHYm9ZcA?oc=5",
-    "title": "San Rafaelの駐車管理監視員が手話研修を修了",
-    "summary": "インクルージョンの推進に向け、San Rafaelの駐車管理監視員が手話でコミュニケーションを取るための研修を修了しました。",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSWpXS0o0elBsLUFzS0FwZ0pOUUJaZzZJUjlCZzNwbU1IYTlFcGJHeVpJcW14MlUtRE05VC1CX3FoTnNnbWwwemtVVFRjY1F6eHNKdFdTUDVWMl83VEJnUzVUUktYMkdRbW9CNUUzeEozM0FOZ0pjUmNsTlR2MU9LRFZxbTJxQlpEaklKOVc1TlhLUEFUSTZFX1ZoNzJYeDlTZlBRcWRtenIwNXREUkt3MC1vSUlMTFk5R3h4SWtVVFVBeU90SjRWWjlWM25TTE5ZQWlHZVI2TkRyWHkzRFRMMUE0WjIxWTlHYm9ZcA?oc=5",
-    "publishedAt": "2026-12-19T19:47:40Z",
-    "sourceName": "Municipalidad de San Rafael",
-    "sourceURL": "https://www.sanrafael.gov.ar",
-    "category": "accessibility"
+    "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZW1CeVhhQW8yLW9KYzEyX050Ql8xUkxWdWZ5WXZ1d1RxWUlCTC1GbU5idzhfX3FmNnRBVWtaS0lGcEtkNF9rX2xuYVM0QUhHcXczbmNzLWw1UWw5ZXVOb0o4Q055U0NWeHBOLXBTRDIzRVppeTh1THVLWjBQVF9tWms5RGZZSTNDTjNzOXhDd1F1ZlplMlV5QjE5TXAxUUtiT1F2Z0ZVNnAtcGlWM1E0ZjR4VU9fQ3RtQjFud29NbFMycXdYNFFJd1kzRXc0Tk9Ic3c?oc=5",
+    "title": "CNA938 Rewind - ウェルネスアワー - Airpods 時代の難聴",
+    "summary": "CNA938 Rewind - ウェルネスアワー - Airpods 時代の難聴",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZW1CeVhhQW8yLW9KYzEyX050Ql8xUkxWdWZ5WXZ1d1RxWUlCTC1GbU5idzhfX3FmNnRBVWtaS0lGcEtkNF9rX2xuYVM0QUhHcXczbmNzLWw1UWw5ZXVOb0o4Q055U0NWeHBOLXBTRDIzRVppeTh1THVLWjBQVF9tWms5RGZZSTNDTjNzOXhDd1F1ZlplMlV5QjE5TXAxUUtiT1F2Z0ZVNnAtcGlWM1E0ZjR4VU9fQ3RtQjFud29NbFMycXdYNFFJd1kzRXc0Tk9Ic3c?oc=5",
+    "publishedAt": "2026-12-19T23:06:32Z",
+    "sourceName": "CNA",
+    "sourceURL": "https://www.channelnewsasia.com",
+    "category": "medical"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYV9jTm9QLUkwMHR2Ml9tSFZqTXZ3aXBFUGdMeVFFeE45d0p0eGR3TFoybi15WjlpWUJQeTcwM1lQZU9SakNFZlgydEVXd2VJV1J1RHpjNXJQS2NoQUxka3V2TmpVU2lVOHpNaUwyVy12SVNBWC00bjBSYUJfQjEwUmFWb2UtcVFPNXo0TU40bDRibS1hSGE0OFR5b1BwWlNfZURPdngteTdIckh1a3BoMndFOWd0dmotY0JZY2F5cldiRFlvTnRR?oc=5",
@@ -810,14 +780,14 @@
     "category": "accessibility"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5aTNLTUlJeDVzcTNOaEtkeWd2czRmdkZzekZYaW5CejY1eDlZc21UZnVfakZqSEtHQ1dKNFdTd09Kc3hLXzExVlhpVEVBLTZZaF9jNTRoMjUxSFJBRVhYeUdqSm1VNEk?oc=5",
-    "title": "温かい職場: 聴覚障害のある同僚のために手話を学びます",
-    "summary": "温かい職場: 聴覚障害のある同僚のために手話を学びます",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5aTNLTUlJeDVzcTNOaEtkeWd2czRmdkZzekZYaW5CejY1eDlZc21UZnVfakZqSEtHQ1dKNFdTd09Kc3hLXzExVlhpVEVBLTZZaF9jNTRoMjUxSFJBRVhYeUdqSm1VNEk?oc=5",
-    "publishedAt": "2026-12-19T02:21:48Z",
-    "sourceName": "人間福報電子報",
-    "sourceURL": "https://www.merit-times.com.tw",
-    "category": "accessibility"
+    "id": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUTAyUklqeW9faWktdU84WE9WQzdMeTlQcF9OMk5UbzlPZ1NKcWxGM3FkZWtiYkRGY3dQMDdvZTg5dm1Hckc2NjVTY3lBQlF0X3drbFNPLVhNRThBZFFYdFVmbXp5YlRHVDZnY2VBaUgtSm5PbjRxcWRURGlJbXRET1NkODRkTFQtU2hnUU9VWmd2OVVRTVNHMFZocHZqRm8wSjZ5RktEZjJleWRXY1lKUUdxeFZHdllWaEFIQWNXX1dzZXNPZXZzSklfM2hTUm1SOElzZlBMdGZLcW5Ec1BfaWFoUTZqZWRoTGdUbFN5WU9ub3owZGVCMUZZeENDWU5VNU00MW5sOXBoQUJyTkpNQXRTY0Q?oc=5",
+    "title": "エルニーニョ・ディオスはヴァジェの盲聾児研究所で予想されていた：カリでは130人の幼児がクリスマスと年末を祝った",
+    "summary": "エルニーニョ・ディオスはヴァジェの盲聾児研究所で予想されていた：カリでは130人の幼児がクリスマスと年末を祝った",
+    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUTAyUklqeW9faWktdU84WE9WQzdMeTlQcF9OMk5UbzlPZ1NKcWxGM3FkZWtiYkRGY3dQMDdvZTg5dm1Hckc2NjVTY3lBQlF0X3drbFNPLVhNRThBZFFYdFVmbXp5YlRHVDZnY2VBaUgtSm5PbjRxcWRURGlJbXRET1NkODRkTFQtU2hnUU9VWmd2OVVRTVNHMFZocHZqRm8wSjZ5RktEZjJleWRXY1lKUUdxeFZHdllWaEFIQWNXX1dzZXNPZXZzSklfM2hTUm1SOElzZlBMdGZLcW5Ec1BfaWFoUTZqZWRoTGdUbFN5WU9ub3owZGVCMUZZeENDWU5VNU00MW5sOXBoQUJyTkpNQXRTY0Q?oc=5",
+    "publishedAt": "2026-12-19T22:06:31Z",
+    "sourceName": "El Tiempo",
+    "sourceURL": "https://www.eltiempo.com",
+    "category": "general"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdzBKbGtLR05zSzlLbU9zZXE4dE96YVRPX3JnNFlKbjctNTFLQkR3SW1LSGtxS1Yxd2Q5c1RBY09QRUtsdzBCWmNyQ3JXenV6RURiWmlJLWZfWmVDNEVqSTIyY1RPLUtWSEQ1bmVRVlpxUGp3M2xDZmpKTEc1MWF5enlvbWdwYXVkeWpUUVJma3N0R3BscjFnT0N6am11eG95eERBalRmWlhUWl9GNWJSQ0xWNnZhaUh5WVAtWDZlMHJTcWhjbGhaN0hUclRmVlRhcmctZmVtOE9kNGtUNEdLMW9wbnFkNnp4YnpMc0l2RGpoN0FjWXA1ZEJhQnVISk0?oc=5",
@@ -840,14 +810,14 @@
     "category": "accessibility"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SZ0YxTnc0SmN2ZVJ1STJqSU5wY1E5MWpqcTR1bHJQeEowa1VFTjZGd2hxenNidjJxTEFoQzFENlVNcTNpbHlsRlAzbkp1WkhKVjBTLTdVQ0NDZlpKeUhFQmpWeE5LclBoNnozNzRUd01WMHFBUHkzTlZlZDBodw?oc=5",
-    "title": "DPL 技術レビュー | Sonos Ace Ultra: どこにいてもサウンドを自宅に届けるヘッドフォン",
-    "summary": "DPL 技術レビュー | Sonos Ace Ultra: どこにいてもサウンドを自宅に届けるヘッドフォン",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SZ0YxTnc0SmN2ZVJ1STJqSU5wY1E5MWpqcTR1bHJQeEowa1VFTjZGd2hxenNidjJxTEFoQzFENlVNcTNpbHlsRlAzbkp1WkhKVjBTLTdVQ0NDZlpKeUhFQmpWeE5LclBoNnozNzRUd01WMHFBUHkzTlZlZDBodw?oc=5",
-    "publishedAt": "2026-12-18T23:04:51Z",
-    "sourceName": "DPL News",
-    "sourceURL": "https://dplnews.com",
-    "category": "medical"
+    "id": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQT0JnRjFWT3JTYU9Rem9INktDTmtMRkFMRW9zU0VMNXdvNkQybjB6LV8xUkNtamZKLVNfeVRkTmVYVkJzWWlsQmgtOFY0Q2tfUEtjcTcyaG0xU1l5Mnk1MHB5ZW5WZDdiZ3U4SGp4S3FNbE1LMTBrOV9rRW9VWXlhLXFoX29ueFNPZ0M2NEIwVGRQVmVpVXRBMWdmMVVoQVNEMmoyeU9wMkpsN0JIZE5abkpIZzFFSmZURUwwMjhSWHpqMGNJazRkMEpRM2NFM0gyS2pFa1V6WmhrRHpYWVlXNFQ5VGZTaGVEejZXZ054ekJqdTA1YnZnZWhOcVlzMFpMLUVoR3hqOUgzZTVvdGMzQk9MMVNzSmt6cm9MRDhha3NlQmZ5eFozQkdRQVpMYlRjeEZ2ZDNqbVVGM2RwbTNWRNIBxgJBVV95cUxOOWRsTVlDY2JGVWNHMkJmWW5yOTNnU1lvc013ZjlsOGVLVmNkVUJ6eFA3alU3WTdETGZVUzRYV21XaGRJaUtXbEJjc1BSZXNDVEZiR1JVZkRsMVp4TFN3WVExLXgzNEtPXzZCa3dyZDlVMFlIODB4ZmlLYXpmVmc1dU1yVFhKMnBZQWpwZmVWYmZ1eUdUSkN5LTB1VzVVXzBUNzVvaGY4bnhhUHdlb3B3djJWNUJ1bE9HYmY0ajZydm00SzUwYXRVV3FnUjhrNDFPanY5dkRuTDdkcDJISzF6UzVWYXB2MjlDaDY4NUZqc1hsSUJvOEljUmYxbjVFWjBfVDNrN0NqdFgzQWxWdVQ2ZVhUb2dvbmFkRURyMkRxRURNY1hidU0xek01NXJRUGJya3ZycVFqSmltZlFvRmdoSGkzbGZ6UQ?oc=5",
+    "title": "手話を学んだココという名前のゴリラは、1984 年に子猫と深い絆を築きました。車の後にK",
+    "summary": "手話を学んだココという名前のゴリラは、1984 年に子猫と深い絆を築きました。車の後にK",
+    "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQT0JnRjFWT3JTYU9Rem9INktDTmtMRkFMRW9zU0VMNXdvNkQybjB6LV8xUkNtamZKLVNfeVRkTmVYVkJzWWlsQmgtOFY0Q2tfUEtjcTcyaG0xU1l5Mnk1MHB5ZW5WZDdiZ3U4SGp4S3FNbE1LMTBrOV9rRW9VWXlhLXFoX29ueFNPZ0M2NEIwVGRQVmVpVXRBMWdmMVVoQVNEMmoyeU9wMkpsN0JIZE5abkpIZzFFSmZURUwwMjhSWHpqMGNJazRkMEpRM2NFM0gyS2pFa1V6WmhrRHpYWVlXNFQ5VGZTaGVEejZXZ054ekJqdTA1YnZnZWhOcVlzMFpMLUVoR3hqOUgzZTVvdGMzQk9MMVNzSmt6cm9MRDhha3NlQmZ5eFozQkdRQVpMYlRjeEZ2ZDNqbVVGM2RwbTNWRNIBxgJBVV95cUxOOWRsTVlDY2JGVWNHMkJmWW5yOTNnU1lvc013ZjlsOGVLVmNkVUJ6eFA3alU3WTdETGZVUzRYV21XaGRJaUtXbEJjc1BSZXNDVEZiR1JVZkRsMVp4TFN3WVExLXgzNEtPXzZCa3dyZDlVMFlIODB4ZmlLYXpmVmc1dU1yVFhKMnBZQWpwZmVWYmZ1eUdUSkN5LTB1VzVVXzBUNzVvaGY4bnhhUHdlb3B3djJWNUJ1bE9HYmY0ajZydm00SzUwYXRVV3FnUjhrNDFPanY5dkRuTDdkcDJISzF6UzVWYXB2MjlDaDY4NUZqc1hsSUJvOEljUmYxbjVFWjBfVDNrN0NqdFgzQWxWdVQ2ZVhUb2dvbmFkRURyMkRxRURNY1hidU0xek01NXJRUGJya3ZycVFqSmltZlFvRmdoSGkzbGZ6UQ?oc=5",
+    "publishedAt": "2026-12-19T20:10:00Z",
+    "sourceName": "The Times of India",
+    "sourceURL": "https://timesofindia.indiatimes.com",
+    "category": "accessibility"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQzlmS3cwWDVJWmdOdWE1NEpqdTJVZ2lJZllWeFg1Tzh6bGZDNEkxbEZWSXNfb01KQ2lfSlpZS1VQMGdHRW5QVlh6SHJmd3JJY1RtRWI4RGhuZ1VKeU0wUE95OFR0SkdVcF9SRTlGa1doeVdIVGIyTDJVMmRyZ2F2YnlDd1VlelQ4ZmdpNWZVV2tJWWdITkJjZ2trcFptbnRaZXVocnByeHRUUVRjZnVUWmF5V3VfUlY0WF9DcmRCclBZbFpWY0tIV0x6NFZkbUtiZFJkSUo1ckxpQ3JCRHd0YThWdE1pLThSMlNsWEY5UWUxRE5IZGkta9IBmgJBVV95cUxPYmNNQjdQcUVDS0J6N1lZNlBWNVFQeldjZHlfVUZDa1d5ajZ6bEVSeGQ2c0xLdnVEeTBwYlVkQVRoQURwZnIxUlFxLUxuRW9HQnVmVEJRWkEzdGlXQ2VfbTVMTGpabk52SmpTT1Y4dTg2VUlvODF6WGNCY0tNME54RkZSLWVTM3pqbFR6N3lpZWRrZGNfeDdodld3NFE2cnQ1NDRzdGNzcVhFMHhySWpIRGtEbVZxVzF1VVdoenBaeHVQbjlZTVh0d2RlQzVkVnNmNWViUDR3U1plQ1BWT2JFaXJOQlFFd2pZQkFQTWc0Ti1YbFA2OHZxaUJsWDJ6UUNWaDlwOXBYOG4wTTlmVm0xa21uQkY1ZXZtaVE?oc=5",
@@ -868,6 +838,36 @@
     "sourceName": "maville.com",
     "sourceURL": "https://laval.maville.com",
     "category": "general"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSWpXS0o0elBsLUFzS0FwZ0pOUUJaZzZJUjlCZzNwbU1IYTlFcGJHeVpJcW14MlUtRE05VC1CX3FoTnNnbWwwemtVVFRjY1F6eHNKdFdTUDVWMl83VEJnUzVUUktYMkdRbW9CNUUzeEozM0FOZ0pjUmNsTlR2MU9LRFZxbTJxQlpEaklKOVc1TlhLUEFUSTZFX1ZoNzJYeDlTZlBRcWRtenIwNXREUkt3MC1vSUlMTFk5R3h4SWtVVFVBeU90SjRWWjlWM25TTE5ZQWlHZVI2TkRyWHkzRFRMMUE0WjIxWTlHYm9ZcA?oc=5",
+    "title": "San Rafaelの駐車管理監視員が手話研修を修了",
+    "summary": "インクルージョンの推進に向け、San Rafaelの駐車管理監視員が手話でコミュニケーションを取るための研修を修了しました。",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSWpXS0o0elBsLUFzS0FwZ0pOUUJaZzZJUjlCZzNwbU1IYTlFcGJHeVpJcW14MlUtRE05VC1CX3FoTnNnbWwwemtVVFRjY1F6eHNKdFdTUDVWMl83VEJnUzVUUktYMkdRbW9CNUUzeEozM0FOZ0pjUmNsTlR2MU9LRFZxbTJxQlpEaklKOVc1TlhLUEFUSTZFX1ZoNzJYeDlTZlBRcWRtenIwNXREUkt3MC1vSUlMTFk5R3h4SWtVVFVBeU90SjRWWjlWM25TTE5ZQWlHZVI2TkRyWHkzRFRMMUE0WjIxWTlHYm9ZcA?oc=5",
+    "publishedAt": "2026-12-19T19:47:40Z",
+    "sourceName": "Municipalidad de San Rafael",
+    "sourceURL": "https://www.sanrafael.gov.ar",
+    "category": "accessibility"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5aTNLTUlJeDVzcTNOaEtkeWd2czRmdkZzekZYaW5CejY1eDlZc21UZnVfakZqSEtHQ1dKNFdTd09Kc3hLXzExVlhpVEVBLTZZaF9jNTRoMjUxSFJBRVhYeUdqSm1VNEk?oc=5",
+    "title": "温かい職場: 聴覚障害のある同僚のために手話を学びます",
+    "summary": "温かい職場: 聴覚障害のある同僚のために手話を学びます",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5aTNLTUlJeDVzcTNOaEtkeWd2czRmdkZzekZYaW5CejY1eDlZc21UZnVfakZqSEtHQ1dKNFdTd09Kc3hLXzExVlhpVEVBLTZZaF9jNTRoMjUxSFJBRVhYeUdqSm1VNEk?oc=5",
+    "publishedAt": "2026-12-19T02:21:48Z",
+    "sourceName": "人間福報電子報",
+    "sourceURL": "https://www.merit-times.com.tw",
+    "category": "accessibility"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SZ0YxTnc0SmN2ZVJ1STJqSU5wY1E5MWpqcTR1bHJQeEowa1VFTjZGd2hxenNidjJxTEFoQzFENlVNcTNpbHlsRlAzbkp1WkhKVjBTLTdVQ0NDZlpKeUhFQmpWeE5LclBoNnozNzRUd01WMHFBUHkzTlZlZDBodw?oc=5",
+    "title": "DPL 技術レビュー | Sonos Ace Ultra: どこにいてもサウンドを自宅に届けるヘッドフォン",
+    "summary": "DPL 技術レビュー | Sonos Ace Ultra: どこにいてもサウンドを自宅に届けるヘッドフォン",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SZ0YxTnc0SmN2ZVJ1STJqSU5wY1E5MWpqcTR1bHJQeEowa1VFTjZGd2hxenNidjJxTEFoQzFENlVNcTNpbHlsRlAzbkp1WkhKVjBTLTdVQ0NDZlpKeUhFQmpWeE5LclBoNnozNzRUd01WMHFBUHkzTlZlZDBodw?oc=5",
+    "publishedAt": "2026-12-18T23:04:51Z",
+    "sourceName": "DPL News",
+    "sourceURL": "https://dplnews.com",
+    "category": "medical"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPR0o2bkQ5b3pzMzVocF8yVmRoQ0hvX3RTMUpicEp6R3RHOWhYRDBYd1pHb1JpWW9yQmFKdHdHNWdQZF9kZThZT1ZwTnZ4Q1p5RkNyaUNOR2pDTl9fWWkzRGFvRGQ3MDJjZDNTX2xvUktZS2lqejQ2cVgzY2xfaDBoUmgyTExLNG9aejJzUjlSS2NNem5LclNhSVFVOWljc09mVGFJOXNod3RXUVNZZFNqVVhab0NOdlJackZYNkgzenAyX3FkMHZUazVlWFppUzZ6THZBTVVlX0RGTmM4c2JlVGhpRHc5T2NvNnNTVGoyd2JCRVFNX2tFQ2dtUWhRQlhZWGlmU2tqNEJHX3NaWHRhQnFuYmJXUQ?oc=5",
@@ -3260,36 +3260,6 @@
     "category": "general"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRDFjdHpFcW0tT3hXS2ZrUTF2QjM4OW91dHJFd1RNc0R5QWtlcHBKOHFWMHZHOXhWNnBKWHRfMWVVdGNUWFJndmtoczY4VXpMWnUwMmRudUltaU5Xbkk1bXBjY25WcXNpSjZSckZVQ0FUZTgwcV96X3VIYW0zMVYzdDBNdk92UVQ5aHJIVEcxLUFoRzZoMERrcWRaQk1MeTVrWEhLenJSNWc3Wjd1dElQMmtUNl9kZUNMbFdRVmk5cDJpeC1qS19pTDBjRFRTaFFpS2pfeGhuZ2pxdF91ZDVjUXEyWnVWV2FWR0ptTHB30gHzAUFVX3lxTE9QSHZnY2VEQy1ZaTZneWpzZE0zSHhiX2xsNWFqb3NQRkpldk9jUGVoemRaVFpQZGxISkh0SWQ4UTF2Y3N3aXpMUjR6X0lLY0I2YThqOHJrNWhhZEtDQzBOZlJuSW9CSkZMSDFwblB3MUttV2F5elZMRHZFVVNGY1hvRzVRU1Bicmc5VkhSeE5YazVTc1E0OUhTMllxb2JXSWVoc1dSYWs3SFIyczZfMlJVX3k5Y0gxeG9pdVZNNmFaeVdEU2xpQmZiUUFGN3JCZnZQR2tzZ0R5TVlTS1VnR3gzQmFpb3ZfTjZMV05DQ3k4aEVPYw?oc=5",
-    "title": "ハリー・ポッターの魔法がローマのソルディ・ギャラリーでクリスマスを彩る",
-    "summary": "ハリー・ポッターの魔法がローマのソルディ・ギャラリーでクリスマスを彩る",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRDFjdHpFcW0tT3hXS2ZrUTF2QjM4OW91dHJFd1RNc0R5QWtlcHBKOHFWMHZHOXhWNnBKWHRfMWVVdGNUWFJndmtoczY4VXpMWnUwMmRudUltaU5Xbkk1bXBjY25WcXNpSjZSckZVQ0FUZTgwcV96X3VIYW0zMVYzdDBNdk92UVQ5aHJIVEcxLUFoRzZoMERrcWRaQk1MeTVrWEhLenJSNWc3Wjd1dElQMmtUNl9kZUNMbFdRVmk5cDJpeC1qS19pTDBjRFRTaFFpS2pfeGhuZ2pxdF91ZDVjUXEyWnVWV2FWR0ptTHB30gHzAUFVX3lxTE9QSHZnY2VEQy1ZaTZneWpzZE0zSHhiX2xsNWFqb3NQRkpldk9jUGVoemRaVFpQZGxISkh0SWQ4UTF2Y3N3aXpMUjR6X0lLY0I2YThqOHJrNWhhZEtDQzBOZlJuSW9CSkZMSDFwblB3MUttV2F5elZMRHZFVVNGY1hvRzVRU1Bicmc5VkhSeE5YazVTc1E0OUhTMllxb2JXSWVoc1dSYWs3SFIyczZfMlJVX3k5Y0gxeG9pdVZNNmFaeVdEU2xpQmZiUUFGN3JCZnZQR2tzZ0R5TVlTS1VnR3gzQmFpb3ZfTjZMV05DQ3k4aEVPYw?oc=5",
-    "publishedAt": "2026-11-28T08:00:00Z",
-    "sourceName": "ANSA",
-    "sourceURL": "https://www.ansa.it",
-    "category": "general"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaFpNQXFuM2h6UGZvQjFaNkVQaU1EZ01PeW53eWwxUHRnT3p0RldOSVZMMWNwOEdFV0QtTDMxNGNtNkRKMVo3RUdjMVNlU19pMHp5RUdYVTQtZWhob3NaUUNnUFMzLThkM3JqTnUyTURCdGE0eGoyN0k0Zi0wT1E3U0pxU0xwdVl5YkFqem4yWG9NZm55NDNzeGZId05uNmUzZkJjOEFmTG1zOW9SMkd1ZFVmampUSHlfMjNpdzBsWEI5NmM?oc=5",
-    "title": "Kontañ kaoz: 聴覚障害者と手話の世界",
-    "summary": "Kontañ kaoz: 聴覚障害者と手話の世界",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaFpNQXFuM2h6UGZvQjFaNkVQaU1EZ01PeW53eWwxUHRnT3p0RldOSVZMMWNwOEdFV0QtTDMxNGNtNkRKMVo3RUdjMVNlU19pMHp5RUdYVTQtZWhob3NaUUNnUFMzLThkM3JqTnUyTURCdGE0eGoyN0k0Zi0wT1E3U0pxU0xwdVl5YkFqem4yWG9NZm55NDNzeGZId05uNmUzZkJjOEFmTG1zOW9SMkd1ZFVmampUSHlfMjNpdzBsWEI5NmM?oc=5",
-    "publishedAt": "2026-11-28T04:24:26Z",
-    "sourceName": "Quimper Bretagne Occidentale",
-    "sourceURL": "https://www.quimper-bretagne-occidentale.bzh",
-    "category": "accessibility"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmdNYXhWYlJxbXJtUWdMMFJjYUJPTmJfNU15Q2lGRlF4Z0xxSlZvOXpQeDRwNDhObm1tMEJqU29CSmJTVzduQXlYNGdkWmIwWndOdFhxWHVZa21zT2ZDbEpOdVdxUWM4OFNGOF96ZWZ6WUFuUWVDZTFiRHUwMG9PLWF5UC1wSThtVFlQOUZ6eFpIYXF1ei13aEZvU1FfS3VvQmZiMlR3?oc=5",
-    "title": "スペインの聴覚学が市場を拡大: 補聴器普及率が 45.7% に上昇",
-    "summary": "スペインの聴覚学が市場を拡大: 補聴器普及率が 45.7% に上昇",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmdNYXhWYlJxbXJtUWdMMFJjYUJPTmJfNU15Q2lGRlF4Z0xxSlZvOXpQeDRwNDhObm1tMEJqU29CSmJTVzduQXlYNGdkWmIwWndOdFhxWHVZa21zT2ZDbEpOdVdxUWM4OFNGOF96ZWZ6WUFuUWVDZTFiRHUwMG9PLWF5UC1wSThtVFlQOUZ6eFpIYXF1ei13aEZvU1FfS3VvQmZiMlR3?oc=5",
-    "publishedAt": "2026-11-27T15:11:13Z",
-    "sourceName": "Modaengafas.com",
-    "sourceURL": "https://modaengafas.com",
-    "category": "medical"
-  },
-  {
     "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVFF6LUdKNTh3VnRJdU1SSktLQTFTUW5sbjJ5Tmlva1ZwZ183dVFrbG9ZMVcyZ1FSWmVVaFF3bDRqQzRxMTE2N01jZkdYUEhsb1pMc2t3SmZlMEhGallocFBUMHpTRFJ0UUNaZUEwWGJkVFc1T1FQeXNYV3dueE1nb3c3WnY5bjZVM3U5RnhfUVNYNG0yYkh6SHdxWkJhd0ZURm1MT1pkOWhHTS1KVy1iWHVpc0RVU3ZfbWdZbS1KaF9oMDZxdk14anQ1ZGV0MXdsQWp3VXZvSDRLX1c1dHU3ZXVn?oc=5",
     "title": "聴覚障害者のガールフレンドに対するナイフ攻撃の疑い：裁判所は手話通訳者の起訴を延期 |マレーシア",
     "summary": "聴覚障害者のガールフレンドに対するナイフ攻撃の疑い：裁判所は手話通訳者の起訴を延期 |マレーシア",
@@ -3330,13 +3300,13 @@
     "category": "general"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQenIzZF8tSFYwZmpVRjBZOXB2akktUzFheGRCOFZzQlJaT0pXTkpmMDI4X3NhdzM1WV81cjVDcDYyQmhpSnhoTW03T2FIX3k1M1VVOTl1ZU50UTFIWmRob1FfQjNIU1NtdmpzcU9QUGViTEwwcTFqSkxRbVdib2d0UzNLRV9Fc3BBeklReXZ2QXV6MURkcjNsdHB2c0s5bWMxWGNFSHhBS2o0blNnMmxnRWlndWt2UlhTQ19Wb2FhNFhORUJUbUZtcXpIcUZrS0ZETkNVNWtvQUtfUlRDWVBOT09JbUpqNU1tY1JaajExMDJISzRidlVTVEZVTUhaMVVWTDd0TndiMTNZa0lsN0RKSndIcUtPSk1kcHhPaTkza3FSbU0zYl95MDNEMXFBQXpyVkZicDBsd1FJZVJo?oc=5",
-    "title": "バレンシアは、ろう者向けのアクセシビリティ オフィスを設立するために約 22,000 ユーロの補助金を出し、ろう者の若者の意思疎通の自律化に取り組んでいます。",
-    "summary": "バレンシアは、ろう者向けのアクセシビリティ オフィスを設立するために約 22,000 ユーロの補助金を出し、ろう者の若者の意思疎通の自律化に取り組んでいます。",
-    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQenIzZF8tSFYwZmpVRjBZOXB2akktUzFheGRCOFZzQlJaT0pXTkpmMDI4X3NhdzM1WV81cjVDcDYyQmhpSnhoTW03T2FIX3k1M1VVOTl1ZU50UTFIWmRob1FfQjNIU1NtdmpzcU9QUGViTEwwcTFqSkxRbVdib2d0UzNLRV9Fc3BBeklReXZ2QXV6MURkcjNsdHB2c0s5bWMxWGNFSHhBS2o0blNnMmxnRWlndWt2UlhTQ19Wb2FhNFhORUJUbUZtcXpIcUZrS0ZETkNVNWtvQUtfUlRDWVBOT09JbUpqNU1tY1JaajExMDJISzRidlVTVEZVTUhaMVVWTDd0TndiMTNZa0lsN0RKSndIcUtPSk1kcHhPaTkza3FSbU0zYl95MDNEMXFBQXpyVkZicDBsd1FJZVJo?oc=5",
-    "publishedAt": "2026-11-27T12:49:01Z",
-    "sourceName": "València Extra",
-    "sourceURL": "https://www.valenciaextra.com",
+    "id": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRDFjdHpFcW0tT3hXS2ZrUTF2QjM4OW91dHJFd1RNc0R5QWtlcHBKOHFWMHZHOXhWNnBKWHRfMWVVdGNUWFJndmtoczY4VXpMWnUwMmRudUltaU5Xbkk1bXBjY25WcXNpSjZSckZVQ0FUZTgwcV96X3VIYW0zMVYzdDBNdk92UVQ5aHJIVEcxLUFoRzZoMERrcWRaQk1MeTVrWEhLenJSNWc3Wjd1dElQMmtUNl9kZUNMbFdRVmk5cDJpeC1qS19pTDBjRFRTaFFpS2pfeGhuZ2pxdF91ZDVjUXEyWnVWV2FWR0ptTHB30gHzAUFVX3lxTE9QSHZnY2VEQy1ZaTZneWpzZE0zSHhiX2xsNWFqb3NQRkpldk9jUGVoemRaVFpQZGxISkh0SWQ4UTF2Y3N3aXpMUjR6X0lLY0I2YThqOHJrNWhhZEtDQzBOZlJuSW9CSkZMSDFwblB3MUttV2F5elZMRHZFVVNGY1hvRzVRU1Bicmc5VkhSeE5YazVTc1E0OUhTMllxb2JXSWVoc1dSYWs3SFIyczZfMlJVX3k5Y0gxeG9pdVZNNmFaeVdEU2xpQmZiUUFGN3JCZnZQR2tzZ0R5TVlTS1VnR3gzQmFpb3ZfTjZMV05DQ3k4aEVPYw?oc=5",
+    "title": "ハリー・ポッターの魔法がローマのソルディ・ギャラリーでクリスマスを彩る",
+    "summary": "ハリー・ポッターの魔法がローマのソルディ・ギャラリーでクリスマスを彩る",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRDFjdHpFcW0tT3hXS2ZrUTF2QjM4OW91dHJFd1RNc0R5QWtlcHBKOHFWMHZHOXhWNnBKWHRfMWVVdGNUWFJndmtoczY4VXpMWnUwMmRudUltaU5Xbkk1bXBjY25WcXNpSjZSckZVQ0FUZTgwcV96X3VIYW0zMVYzdDBNdk92UVQ5aHJIVEcxLUFoRzZoMERrcWRaQk1MeTVrWEhLenJSNWc3Wjd1dElQMmtUNl9kZUNMbFdRVmk5cDJpeC1qS19pTDBjRFRTaFFpS2pfeGhuZ2pxdF91ZDVjUXEyWnVWV2FWR0ptTHB30gHzAUFVX3lxTE9QSHZnY2VEQy1ZaTZneWpzZE0zSHhiX2xsNWFqb3NQRkpldk9jUGVoemRaVFpQZGxISkh0SWQ4UTF2Y3N3aXpMUjR6X0lLY0I2YThqOHJrNWhhZEtDQzBOZlJuSW9CSkZMSDFwblB3MUttV2F5elZMRHZFVVNGY1hvRzVRU1Bicmc5VkhSeE5YazVTc1E0OUhTMllxb2JXSWVoc1dSYWs3SFIyczZfMlJVX3k5Y0gxeG9pdVZNNmFaeVdEU2xpQmZiUUFGN3JCZnZQR2tzZ0R5TVlTS1VnR3gzQmFpb3ZfTjZMV05DQ3k4aEVPYw?oc=5",
+    "publishedAt": "2026-11-28T08:00:00Z",
+    "sourceName": "ANSA",
+    "sourceURL": "https://www.ansa.it",
     "category": "general"
   },
   {
@@ -3380,14 +3350,14 @@
     "category": "sports"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSkNweU1BSktCTW45WHRNQklKaDlZMFhoSlJDTHc1eG81dGxPODFaVGJYVHFxSGxLVGZ6dmFxTEtQbHVab2VBS1ZlTmd3TzJ3YU9aUmlTdVYySGlEeHM2YVhhNVhKY2dVZTB3bGtydWxLU0xBZVh5azhCNm1zY1B0blJxODI4eXBDYWZkMjhVRFVjVVJsREp3OW1kVEVpRDlOcjBrMG00M2w5d1NzVFBBX2theldpUnFVXzUyMVczQkJOWUpzb2NaUlhsUkg5Z1NwS0dRN0YwOUdxY19rTTBGYmt0cC1qdXBsMFFSdlNJSVJBTGFPRGc?oc=5",
-    "title": "廃棄物の分別収集は手話を話す：持続可能性と包括性の学校でプルアーズと協力",
-    "summary": "廃棄物の分別収集は手話を話す：持続可能性と包括性の学校でプルアーズと協力",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSkNweU1BSktCTW45WHRNQklKaDlZMFhoSlJDTHc1eG81dGxPODFaVGJYVHFxSGxLVGZ6dmFxTEtQbHVab2VBS1ZlTmd3TzJ3YU9aUmlTdVYySGlEeHM2YVhhNVhKY2dVZTB3bGtydWxLU0xBZVh5azhCNm1zY1B0blJxODI4eXBDYWZkMjhVRFVjVVJsREp3OW1kVEVpRDlOcjBrMG00M2w5d1NzVFBBX2theldpUnFVXzUyMVczQkJOWUpzb2NaUlhsUkg5Z1NwS0dRN0YwOUdxY19rTTBGYmt0cC1qdXBsMFFSdlNJSVJBTGFPRGc?oc=5",
-    "publishedAt": "2026-11-27T08:01:51Z",
-    "sourceName": "Greenreport.it",
-    "sourceURL": "https://www.greenreport.it",
-    "category": "education"
+    "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaFpNQXFuM2h6UGZvQjFaNkVQaU1EZ01PeW53eWwxUHRnT3p0RldOSVZMMWNwOEdFV0QtTDMxNGNtNkRKMVo3RUdjMVNlU19pMHp5RUdYVTQtZWhob3NaUUNnUFMzLThkM3JqTnUyTURCdGE0eGoyN0k0Zi0wT1E3U0pxU0xwdVl5YkFqem4yWG9NZm55NDNzeGZId05uNmUzZkJjOEFmTG1zOW9SMkd1ZFVmampUSHlfMjNpdzBsWEI5NmM?oc=5",
+    "title": "Kontañ kaoz: 聴覚障害者と手話の世界",
+    "summary": "Kontañ kaoz: 聴覚障害者と手話の世界",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaFpNQXFuM2h6UGZvQjFaNkVQaU1EZ01PeW53eWwxUHRnT3p0RldOSVZMMWNwOEdFV0QtTDMxNGNtNkRKMVo3RUdjMVNlU19pMHp5RUdYVTQtZWhob3NaUUNnUFMzLThkM3JqTnUyTURCdGE0eGoyN0k0Zi0wT1E3U0pxU0xwdVl5YkFqem4yWG9NZm55NDNzeGZId05uNmUzZkJjOEFmTG1zOW9SMkd1ZFVmampUSHlfMjNpdzBsWEI5NmM?oc=5",
+    "publishedAt": "2026-11-28T04:24:26Z",
+    "sourceName": "Quimper Bretagne Occidentale",
+    "sourceURL": "https://www.quimper-bretagne-occidentale.bzh",
+    "category": "accessibility"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcS1QdXlDZ1k1YjNhWFhRMHc2enpPNGJocXdBa2VLV3JBaUt4VThyMkxSU2VEb0RMQVpNaTBLWUxUdld1TzJwbHRERU5XbERJMkRyX1J2STAxY3lmWlFNRDd3NjRoc2N6N0poR09tdUczRi1OeG45U3RRV2diN0VUYjVseFhqUm40QVBaUXVpZE4yczRZWmxqWmlFV2o0bzJzTWtlM19LZzRXSnhhWlJybjlQbkF4SGYtd0dBUkYzbEd4aDVjdXZlVzlWQWMwM19nWXNKN29SMGZHa03SAeABQVVfeXFMTVROUkRJQU1LZWJmVmdmSnpmNDI0b0d0ZFEzTGdtcllWeFRweXdMaHp3U3ktZzBJbzJUVFZqTXJUbGRKTVV3bUIwcVRSay03WEIyajJkXzV2Rk43c250M2dtYlJycVNnNElIbk1IS3RkU0ROMEhRaERGUVBoSHB6RjZHemdleXBKYTA2MHREenJVbDV4ci00Y0dTQngtSGlBMUw2THp4bEUzWlRKSXRNT0M3WXgyc1YyX3o1VHBOOEkzbFI3MUpETzRwTGJXbkU0OVNOYXl6Rmk3MTNVWnA1TkM?oc=5",
@@ -3430,14 +3400,14 @@
     "category": "sports"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IdHVNLWh0NkUwWjhweTEzMTVodF9ZVU9VaVZnUDh6WlJSMUlwQUpEdTc5dnZyR2puNDFmckJLeHVlSWtVLV9TOEM3R0FwaVdQMGg2Z01KbC1CSmNJUXJTdHlxU3p2R3FtVnfSAW9BVV95cUxNNGYxTDFXYzFvS1pSNHg4endYMEphbUhtMG1pNzBidHdzREpZTks5eW4yd3M4YlpzSmdxWUlzUGNnOHo0aTRIcEx6ekV4cjdSOVhXMW9HUWg2NjQ3cnU2ZVNNZVNCTURiSmYxcTFva28?oc=5",
-    "title": "沈伯洋監督の「市民の夜」は35万人以上の視聴者を集めた。聴覚障害のある上司が現れ、花を渡し、手話で親指を立てた。",
-    "summary": "沈伯洋監督の「市民の夜」は35万人以上の視聴者を集めた。聴覚障害のある上司が現れ、花を渡し、手話で親指を立てた。",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IdHVNLWh0NkUwWjhweTEzMTVodF9ZVU9VaVZnUDh6WlJSMUlwQUpEdTc5dnZyR2puNDFmckJLeHVlSWtVLV9TOEM3R0FwaVdQMGg2Z01KbC1CSmNJUXJTdHlxU3p2R3FtVnfSAW9BVV95cUxNNGYxTDFXYzFvS1pSNHg4endYMEphbUhtMG1pNzBidHdzREpZTks5eW4yd3M4YlpzSmdxWUlzUGNnOHo0aTRIcEx6ekV4cjdSOVhXMW9HUWg2NjQ3cnU2ZVNNZVNCTURiSmYxcTFva28?oc=5",
-    "publishedAt": "2026-11-27T08:00:00Z",
-    "sourceName": "自由時報",
-    "sourceURL": "https://news.ltn.com.tw",
-    "category": "accessibility"
+    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmdNYXhWYlJxbXJtUWdMMFJjYUJPTmJfNU15Q2lGRlF4Z0xxSlZvOXpQeDRwNDhObm1tMEJqU29CSmJTVzduQXlYNGdkWmIwWndOdFhxWHVZa21zT2ZDbEpOdVdxUWM4OFNGOF96ZWZ6WUFuUWVDZTFiRHUwMG9PLWF5UC1wSThtVFlQOUZ6eFpIYXF1ei13aEZvU1FfS3VvQmZiMlR3?oc=5",
+    "title": "スペインの聴覚学が市場を拡大: 補聴器普及率が 45.7% に上昇",
+    "summary": "スペインの聴覚学が市場を拡大: 補聴器普及率が 45.7% に上昇",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmdNYXhWYlJxbXJtUWdMMFJjYUJPTmJfNU15Q2lGRlF4Z0xxSlZvOXpQeDRwNDhObm1tMEJqU29CSmJTVzduQXlYNGdkWmIwWndOdFhxWHVZa21zT2ZDbEpOdVdxUWM4OFNGOF96ZWZ6WUFuUWVDZTFiRHUwMG9PLWF5UC1wSThtVFlQOUZ6eFpIYXF1ei13aEZvU1FfS3VvQmZiMlR3?oc=5",
+    "publishedAt": "2026-11-27T15:11:13Z",
+    "sourceName": "Modaengafas.com",
+    "sourceURL": "https://modaengafas.com",
+    "category": "medical"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMGlKMVBxcHdVNVByWnV0bzNFX2dUZnQ4dXp6Y0czcjJjeGZVU2JrT2pFcnMxc1EyUm5lLWhMdWJQQ0J0SXU1ZHVfd19oRXE2Tk1HTVZGMGZtQnZVZWVrNkxpeXExRkp5ZnhTcUdiOHEtdkU2OWh5Q2ZEbHJvRzdLUjkxUldEeUZVVF9FdWdUbnNVTzl6TkptT2k2M2ZPU3RvY1VIYU55OVhBT1pKczFwRER6c0pQdm1fNk40dm5wUElzQzBvZXFLQmx4Q2NuMXdERGdkbm4tb9IB6wFBVV95cUxNc2k1bktrR3BTamFCeWpGN0xfcWJob3BCTWFRRVpjYnZPdUI0c0JSRjNfd0pUOFhadXZ2dUV2X1FDUmxEZHRZVFVQbUROTHpLZjYtV2wydFZtTDlFTW9vU2JQMEFVVG9JdTdjODhGb2NTcEJaY2VQWTltZ3pNb3VZODlaWkRlWEpHTk9EOWZqX3hDcWdtei1EbGp4Ym5VQkNhOUUzb0Q4SkdwMG95SzhvWHpkWHRlQ2Nnb1daZ0l3UUduUmVDUHBsakxyYVdhR3hhUlhtQl9HdFh6QkdXLWp4MHZSaFQ1dWhtbFNj?oc=5",
@@ -3470,14 +3440,14 @@
     "category": "education"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5vX3RRWkVKWFA5bXZSekRlUHljOEU5VFZmejZ3cVdGbWpJYk1RSWJINk8zUFBqbUFOVWtFclNYajZQMXJQS0pNNdIBTEFVX3lxTFBsLXlQdXBpZHpaNlhDWGFxTFdRcVd3TWlHbzNjVU1DMFdudThmZVRpNWJrQ2MyZnNRU1N6eVNLVXc1NGJDX0F2eWE5M0c?oc=5",
-    "title": "35万人が泣いた！聴覚障害のある花屋の店主が生放送で手話で花を贈りました。シェン・ボーヤンは振り返り、こっそり涙をぬぐった。",
-    "summary": "35万人が泣いた！聴覚障害のある花屋の店主が生放送で手話で花を贈りました。シェン・ボーヤンは振り返り、こっそり涙をぬぐった。",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5vX3RRWkVKWFA5bXZSekRlUHljOEU5VFZmejZ3cVdGbWpJYk1RSWJINk8zUFBqbUFOVWtFclNYajZQMXJQS0pNNdIBTEFVX3lxTFBsLXlQdXBpZHpaNlhDWGFxTFdRcVd3TWlHbzNjVU1DMFdudThmZVRpNWJrQ2MyZnNRU1N6eVNLVXc1NGJDX0F2eWE5M0c?oc=5",
-    "publishedAt": "2026-11-27T08:00:00Z",
-    "sourceName": "三立新聞",
-    "sourceURL": "https://www.setn.com",
-    "category": "accessibility"
+    "id": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQenIzZF8tSFYwZmpVRjBZOXB2akktUzFheGRCOFZzQlJaT0pXTkpmMDI4X3NhdzM1WV81cjVDcDYyQmhpSnhoTW03T2FIX3k1M1VVOTl1ZU50UTFIWmRob1FfQjNIU1NtdmpzcU9QUGViTEwwcTFqSkxRbVdib2d0UzNLRV9Fc3BBeklReXZ2QXV6MURkcjNsdHB2c0s5bWMxWGNFSHhBS2o0blNnMmxnRWlndWt2UlhTQ19Wb2FhNFhORUJUbUZtcXpIcUZrS0ZETkNVNWtvQUtfUlRDWVBOT09JbUpqNU1tY1JaajExMDJISzRidlVTVEZVTUhaMVVWTDd0TndiMTNZa0lsN0RKSndIcUtPSk1kcHhPaTkza3FSbU0zYl95MDNEMXFBQXpyVkZicDBsd1FJZVJo?oc=5",
+    "title": "バレンシアは、ろう者向けのアクセシビリティ オフィスを設立するために約 22,000 ユーロの補助金を出し、ろう者の若者の意思疎通の自律化に取り組んでいます。",
+    "summary": "バレンシアは、ろう者向けのアクセシビリティ オフィスを設立するために約 22,000 ユーロの補助金を出し、ろう者の若者の意思疎通の自律化に取り組んでいます。",
+    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQenIzZF8tSFYwZmpVRjBZOXB2akktUzFheGRCOFZzQlJaT0pXTkpmMDI4X3NhdzM1WV81cjVDcDYyQmhpSnhoTW03T2FIX3k1M1VVOTl1ZU50UTFIWmRob1FfQjNIU1NtdmpzcU9QUGViTEwwcTFqSkxRbVdib2d0UzNLRV9Fc3BBeklReXZ2QXV6MURkcjNsdHB2c0s5bWMxWGNFSHhBS2o0blNnMmxnRWlndWt2UlhTQ19Wb2FhNFhORUJUbUZtcXpIcUZrS0ZETkNVNWtvQUtfUlRDWVBOT09JbUpqNU1tY1JaajExMDJISzRidlVTVEZVTUhaMVVWTDd0TndiMTNZa0lsN0RKSndIcUtPSk1kcHhPaTkza3FSbU0zYl95MDNEMXFBQXpyVkZicDBsd1FJZVJo?oc=5",
+    "publishedAt": "2026-11-27T12:49:01Z",
+    "sourceName": "València Extra",
+    "sourceURL": "https://www.valenciaextra.com",
+    "category": "general"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGRpRW4yb1I3MjdGRGhRRVZqYkZfYXJubVc1NnoxMlhDeTA2Z29SeC0wcC1EVXA1dGc5OVM5d1Bzcm1nTnFlc1c1R1dvTEJKc3puSkZqN1M0aVpJbUh0WjYwc25GSFNLZXFQN29WSFBlZ01uZ1VnU3AybnB4czZDOVJoTG9Za0VoNElfQ0MxV2pORS1EWTJydTZQRC01MzBpLS1vTXpXZDgwWnBhR3F3b0dlaUxtZjBQ?oc=5",
@@ -3500,14 +3470,14 @@
     "category": "medical"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WZHlFSkFScU1DOVNVYmZjS2FFVDVlSXNEY3hRY0dzT1h5ZzU2aFF6RE1HTk9CSEtCX3ZQLWtSenU5QlNrbjJ3a0lGdUFBTU94MTJ6dW5Md29SRVlwTGfSAUtBVV95cUxQQk5YaEdrZ1FrRDg0bVg5Q2wwY3MtTF9fc0VNaEE3UktCSXliRzMyVGZKaUU1dEZsUURqa2d6Rk9iY1lJRUNfMTVORFU?oc=5",
-    "title": "シェン・ボーヤンは泣きそうになった！聴覚障害のある花屋の店主が現れ、興奮しながら手話で応援を表明",
-    "summary": "シェン・ボーヤンは泣きそうになった！聴覚障害のある花屋の店主が現れ、興奮しながら手話で応援を表明",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WZHlFSkFScU1DOVNVYmZjS2FFVDVlSXNEY3hRY0dzT1h5ZzU2aFF6RE1HTk9CSEtCX3ZQLWtSenU5QlNrbjJ3a0lGdUFBTU94MTJ6dW5Md29SRVlwTGfSAUtBVV95cUxQQk5YaEdrZ1FrRDg0bVg5Q2wwY3MtTF9fc0VNaEE3UktCSXliRzMyVGZKaUU1dEZsUURqa2d6Rk9iY1lJRUNfMTVORFU?oc=5",
-    "publishedAt": "2026-11-27T08:00:00Z",
-    "sourceName": "ETtoday新聞雲",
-    "sourceURL": "https://www.ettoday.net",
-    "category": "accessibility"
+    "id": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSkNweU1BSktCTW45WHRNQklKaDlZMFhoSlJDTHc1eG81dGxPODFaVGJYVHFxSGxLVGZ6dmFxTEtQbHVab2VBS1ZlTmd3TzJ3YU9aUmlTdVYySGlEeHM2YVhhNVhKY2dVZTB3bGtydWxLU0xBZVh5azhCNm1zY1B0blJxODI4eXBDYWZkMjhVRFVjVVJsREp3OW1kVEVpRDlOcjBrMG00M2w5d1NzVFBBX2theldpUnFVXzUyMVczQkJOWUpzb2NaUlhsUkg5Z1NwS0dRN0YwOUdxY19rTTBGYmt0cC1qdXBsMFFSdlNJSVJBTGFPRGc?oc=5",
+    "title": "廃棄物の分別収集は手話を話す：持続可能性と包括性の学校でプルアーズと協力",
+    "summary": "廃棄物の分別収集は手話を話す：持続可能性と包括性の学校でプルアーズと協力",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSkNweU1BSktCTW45WHRNQklKaDlZMFhoSlJDTHc1eG81dGxPODFaVGJYVHFxSGxLVGZ6dmFxTEtQbHVab2VBS1ZlTmd3TzJ3YU9aUmlTdVYySGlEeHM2YVhhNVhKY2dVZTB3bGtydWxLU0xBZVh5azhCNm1zY1B0blJxODI4eXBDYWZkMjhVRFVjVVJsREp3OW1kVEVpRDlOcjBrMG00M2w5d1NzVFBBX2theldpUnFVXzUyMVczQkJOWUpzb2NaUlhsUkg5Z1NwS0dRN0YwOUdxY19rTTBGYmt0cC1qdXBsMFFSdlNJSVJBTGFPRGc?oc=5",
+    "publishedAt": "2026-11-27T08:01:51Z",
+    "sourceName": "Greenreport.it",
+    "sourceURL": "https://www.greenreport.it",
+    "category": "education"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeEp2M2FIU0U3aEh6MmNyX2hkZ3YwcmFDZU5RZW1lTUhJdFZ0amxqMExHNTlSdEVLd1lTM2xBQ3pBOXp1cy1tM0FvNjlHelI0bWRUVFMzdGVUWEJ3S21mSkY4VlhweTBEYTE5TTVSN0VaTEtSYmpGeFpQUy1pc0dWUDBzSE1KNnU3UGpwd0loRC1pMUVxd2xjTkU1MmxuMTZNS2NtQUxySnVQUGxFaDJTT29aWFcyQ00?oc=5",
@@ -3530,13 +3500,13 @@
     "category": "medical"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yRnp1MjNxQjB3OVJGNkJJU2ZpZTRoaHR6bThFbEFISkx4dXNxdVhPbGVZYm4xRkwtZFFMSDFJWWw1WTIweDAtZ3VKbGYzeVZrXzlZZG12ODJEQjlt?oc=5",
-    "title": "ライブサプライズ！聴覚障害のある花屋の店主がシェン・ボーヤンさんを泣かせるために手話の祝福を添えて花を贈る |政治的焦点",
-    "summary": "ライブサプライズ！聴覚障害のある花屋の店主がシェン・ボーヤンさんを泣かせるために手話の祝福を添えて花を贈る |政治的焦点",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yRnp1MjNxQjB3OVJGNkJJU2ZpZTRoaHR6bThFbEFISkx4dXNxdVhPbGVZYm4xRkwtZFFMSDFJWWw1WTIweDAtZ3VKbGYzeVZrXzlZZG12ODJEQjlt?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IdHVNLWh0NkUwWjhweTEzMTVodF9ZVU9VaVZnUDh6WlJSMUlwQUpEdTc5dnZyR2puNDFmckJLeHVlSWtVLV9TOEM3R0FwaVdQMGg2Z01KbC1CSmNJUXJTdHlxU3p2R3FtVnfSAW9BVV95cUxNNGYxTDFXYzFvS1pSNHg4endYMEphbUhtMG1pNzBidHdzREpZTks5eW4yd3M4YlpzSmdxWUlzUGNnOHo0aTRIcEx6ekV4cjdSOVhXMW9HUWg2NjQ3cnU2ZVNNZVNCTURiSmYxcTFva28?oc=5",
+    "title": "沈伯洋監督の「市民の夜」は35万人以上の視聴者を集めた。聴覚障害のある上司が現れ、花を渡し、手話で親指を立てた。",
+    "summary": "沈伯洋監督の「市民の夜」は35万人以上の視聴者を集めた。聴覚障害のある上司が現れ、花を渡し、手話で親指を立てた。",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IdHVNLWh0NkUwWjhweTEzMTVodF9ZVU9VaVZnUDh6WlJSMUlwQUpEdTc5dnZyR2puNDFmckJLeHVlSWtVLV9TOEM3R0FwaVdQMGg2Z01KbC1CSmNJUXJTdHlxU3p2R3FtVnfSAW9BVV95cUxNNGYxTDFXYzFvS1pSNHg4endYMEphbUhtMG1pNzBidHdzREpZTks5eW4yd3M4YlpzSmdxWUlzUGNnOHo0aTRIcEx6ekV4cjdSOVhXMW9HUWg2NjQ3cnU2ZVNNZVNCTURiSmYxcTFva28?oc=5",
     "publishedAt": "2026-11-27T08:00:00Z",
-    "sourceName": "太報 TaiSounds",
-    "sourceURL": "https://www.taisounds.com",
+    "sourceName": "自由時報",
+    "sourceURL": "https://news.ltn.com.tw",
     "category": "accessibility"
   },
   {
@@ -3550,13 +3520,13 @@
     "category": "medical"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RNjVDOWZ1eHVsa21WcDkwMWJlbHZqa1J1V2lBWVd6by1mamUzcnBBTExNV2hleHJYS1FEajVqNUw3Y2tidzZmZW1VdTlKVzZjUkNycEdOUFNXdmZy?oc=5",
-    "title": "聴覚障害のある花屋さんが手話で花を贈ります！シェン・ボーヤンさんは生放送室で泣き崩れた",
-    "summary": "聴覚障害のある花屋さんが手話で花を贈ります！シェン・ボーヤンさんは生放送室で泣き崩れた",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RNjVDOWZ1eHVsa21WcDkwMWJlbHZqa1J1V2lBWVd6by1mamUzcnBBTExNV2hleHJYS1FEajVqNUw3Y2tidzZmZW1VdTlKVzZjUkNycEdOUFNXdmZy?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5vX3RRWkVKWFA5bXZSekRlUHljOEU5VFZmejZ3cVdGbWpJYk1RSWJINk8zUFBqbUFOVWtFclNYajZQMXJQS0pNNdIBTEFVX3lxTFBsLXlQdXBpZHpaNlhDWGFxTFdRcVd3TWlHbzNjVU1DMFdudThmZVRpNWJrQ2MyZnNRU1N6eVNLVXc1NGJDX0F2eWE5M0c?oc=5",
+    "title": "35万人が泣いた！聴覚障害のある花屋の店主が生放送で手話で花を贈りました。シェン・ボーヤンは振り返り、こっそり涙をぬぐった。",
+    "summary": "35万人が泣いた！聴覚障害のある花屋の店主が生放送で手話で花を贈りました。シェン・ボーヤンは振り返り、こっそり涙をぬぐった。",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5vX3RRWkVKWFA5bXZSekRlUHljOEU5VFZmejZ3cVdGbWpJYk1RSWJINk8zUFBqbUFOVWtFclNYajZQMXJQS0pNNdIBTEFVX3lxTFBsLXlQdXBpZHpaNlhDWGFxTFdRcVd3TWlHbzNjVU1DMFdudThmZVRpNWJrQ2MyZnNRU1N6eVNLVXc1NGJDX0F2eWE5M0c?oc=5",
     "publishedAt": "2026-11-27T08:00:00Z",
-    "sourceName": "鏡週刊Mirror Media",
-    "sourceURL": "https://www.mirrormedia.mg",
+    "sourceName": "三立新聞",
+    "sourceURL": "https://www.setn.com",
     "category": "accessibility"
   },
   {
@@ -3570,13 +3540,13 @@
     "category": "medical"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03UVUxOEJjTS13a2I2R2RQYlhucWlQZzRXcVpNcmRYNFBWMUo3akJWM2JSaFo5ODRsTUVEbEc0c0V4SVMySTYwMDNnUllIanZHWWlj?oc=5",
-    "title": "市民の夜の最も温かい映像！聴覚障害のある花市場のオーナーが沈博洋のスタッフに手話で告白し涙を流した - Mirror",
-    "summary": "市民の夜の最も温かい映像！聴覚障害のある花市場のオーナーが沈博洋のスタッフに手話で告白し涙を流した - Mirror",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03UVUxOEJjTS13a2I2R2RQYlhucWlQZzRXcVpNcmRYNFBWMUo3akJWM2JSaFo5ODRsTUVEbEc0c0V4SVMySTYwMDNnUllIanZHWWlj?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WZHlFSkFScU1DOVNVYmZjS2FFVDVlSXNEY3hRY0dzT1h5ZzU2aFF6RE1HTk9CSEtCX3ZQLWtSenU5QlNrbjJ3a0lGdUFBTU94MTJ6dW5Md29SRVlwTGfSAUtBVV95cUxQQk5YaEdrZ1FrRDg0bVg5Q2wwY3MtTF9fc0VNaEE3UktCSXliRzMyVGZKaUU1dEZsUURqa2d6Rk9iY1lJRUNfMTVORFU?oc=5",
+    "title": "シェン・ボーヤンは泣きそうになった！聴覚障害のある花屋の店主が現れ、興奮しながら手話で応援を表明",
+    "summary": "シェン・ボーヤンは泣きそうになった！聴覚障害のある花屋の店主が現れ、興奮しながら手話で応援を表明",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WZHlFSkFScU1DOVNVYmZjS2FFVDVlSXNEY3hRY0dzT1h5ZzU2aFF6RE1HTk9CSEtCX3ZQLWtSenU5QlNrbjJ3a0lGdUFBTU94MTJ6dW5Md29SRVlwTGfSAUtBVV95cUxQQk5YaEdrZ1FrRDg0bVg5Q2wwY3MtTF9fc0VNaEE3UktCSXliRzMyVGZKaUU1dEZsUURqa2d6Rk9iY1lJRUNfMTVORFU?oc=5",
     "publishedAt": "2026-11-27T08:00:00Z",
-    "sourceName": "鏡報",
-    "sourceURL": "https://www.mirrordaily.news",
+    "sourceName": "ETtoday新聞雲",
+    "sourceURL": "https://www.ettoday.net",
     "category": "accessibility"
   },
   {
@@ -3590,13 +3560,13 @@
     "category": "medical"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnpMbThVdmVLUDhLamRGbGhybHJQUDZDLWY1cTEwdmVHR1lLaUZWMjZFcEs2YndUcVM5WFFSSFZidkRUczgyMEpjcVphVFpaelJCQ1VpVmRPZGNpTjh3NmQ4ZUVIQVZjMHo2RHN4T1kyek9vQkRvS1hXLXoyVzZTUklpallwNFQ5MjlzSg?oc=5",
-    "title": "聴覚障害のある花市場の店主が手話で応援を表明！シェン・ボーヤンの目には涙があふれていた",
-    "summary": "聴覚障害のある花市場の店主が手話で応援を表明！シェン・ボーヤンの目には涙があふれていた",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnpMbThVdmVLUDhLamRGbGhybHJQUDZDLWY1cTEwdmVHR1lLaUZWMjZFcEs2YndUcVM5WFFSSFZidkRUczgyMEpjcVphVFpaelJCQ1VpVmRPZGNpTjh3NmQ4ZUVIQVZjMHo2RHN4T1kyek9vQkRvS1hXLXoyVzZTUklpallwNFQ5MjlzSg?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yRnp1MjNxQjB3OVJGNkJJU2ZpZTRoaHR6bThFbEFISkx4dXNxdVhPbGVZYm4xRkwtZFFMSDFJWWw1WTIweDAtZ3VKbGYzeVZrXzlZZG12ODJEQjlt?oc=5",
+    "title": "ライブサプライズ！聴覚障害のある花屋の店主がシェン・ボーヤンさんを泣かせるために手話の祝福を添えて花を贈る |政治的焦点",
+    "summary": "ライブサプライズ！聴覚障害のある花屋の店主がシェン・ボーヤンさんを泣かせるために手話の祝福を添えて花を贈る |政治的焦点",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yRnp1MjNxQjB3OVJGNkJJU2ZpZTRoaHR6bThFbEFISkx4dXNxdVhPbGVZYm4xRkwtZFFMSDFJWWw1WTIweDAtZ3VKbGYzeVZrXzlZZG12ODJEQjlt?oc=5",
     "publishedAt": "2026-11-27T08:00:00Z",
-    "sourceName": "PChome Online 新聞",
-    "sourceURL": "https://news.pchome.com.tw",
+    "sourceName": "太報 TaiSounds",
+    "sourceURL": "https://www.taisounds.com",
     "category": "accessibility"
   },
   {
@@ -3610,14 +3580,14 @@
     "category": "medical"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN1gxR09nSVMwODVFZG94R2NJb19fR25peVl3Qm9VRGtlVGtoaWdTOG5UcTBMbV9tVnhteFFreDA0ejVVd2hoZGV6WjR5YUItY2JKM3JNa1FIVGIyNGUtS0d1YVl5MDEtd29PMzRqVEtPUlZYbUtIcm0wRzBsSUpGNDlCeWF1WTJfdlNCcGJzWEhkdUhJUnE4d212eXVlQ2FHT2lGQnlkNnhoOG0yU2VOV2FFVXlBNEMxRHZNbFIyYUk4MU9sN2c0N1BObG45NUYxNzZQb1M3eHVXU2FZc2dyaw?oc=5",
-    "title": "ろう者牧会はサントゥアリオ・デ・ラ・シンタでの感謝のミサで創立25周年を祝う",
-    "summary": "ろう者牧会はサントゥアリオ・デ・ラ・シンタでの感謝のミサで創立25周年を祝う",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN1gxR09nSVMwODVFZG94R2NJb19fR25peVl3Qm9VRGtlVGtoaWdTOG5UcTBMbV9tVnhteFFreDA0ejVVd2hoZGV6WjR5YUItY2JKM3JNa1FIVGIyNGUtS0d1YVl5MDEtd29PMzRqVEtPUlZYbUtIcm0wRzBsSUpGNDlCeWF1WTJfdlNCcGJzWEhkdUhJUnE4d212eXVlQ2FHT2lGQnlkNnhoOG0yU2VOV2FFVXlBNEMxRHZNbFIyYUk4MU9sN2c0N1BObG45NUYxNzZQb1M3eHVXU2FZc2dyaw?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RNjVDOWZ1eHVsa21WcDkwMWJlbHZqa1J1V2lBWVd6by1mamUzcnBBTExNV2hleHJYS1FEajVqNUw3Y2tidzZmZW1VdTlKVzZjUkNycEdOUFNXdmZy?oc=5",
+    "title": "聴覚障害のある花屋さんが手話で花を贈ります！シェン・ボーヤンさんは生放送室で泣き崩れた",
+    "summary": "聴覚障害のある花屋さんが手話で花を贈ります！シェン・ボーヤンさんは生放送室で泣き崩れた",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RNjVDOWZ1eHVsa21WcDkwMWJlbHZqa1J1V2lBWVd6by1mamUzcnBBTExNV2hleHJYS1FEajVqNUw3Y2tidzZmZW1VdTlKVzZjUkNycEdOUFNXdmZy?oc=5",
     "publishedAt": "2026-11-27T08:00:00Z",
-    "sourceName": "Diócesis de Huelva",
-    "sourceURL": "https://diocesisdehuelva.es",
-    "category": "general"
+    "sourceName": "鏡週刊Mirror Media",
+    "sourceURL": "https://www.mirrormedia.mg",
+    "category": "accessibility"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdkFKcGFqSEpIbGhlc3U3RlJxZDlQU1plaGVlS2xHZHpFbGdiTFhrMkJHV3RkWDB2TlFmZi1jcGJldGRPSVhQaTlWTWs4WXNvNlZaZHVhU2l2UE16RFhSSmVucGlUVTg3VS1kaWJKdzhKVGRxQ2F1eV84UkhycWZJS3hQN1Mya0djbGo2OTJKQWQ3U1pjZ1JpeGJfZmJ4Z0l0czQzbmlISENJaVdl?oc=5",
@@ -3630,14 +3600,14 @@
     "category": "sports"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMijANBVV95cUxNMWpBZUJ1UkxwMC1aQzFMU1ZZUGRUc0VvWUdKYndFYmdZQXZzcWN6NjBWWXREVlBQUk1TVDE2cWRxUV9aMElfS21NU09mWUpzdGMydkt1ODNHN3pseTBOU0o2TlBuakdmWHJrNXplOXEtYXFXeGp5WFoyNmY1UzdNMnN4MnJQWldDN2ozc2NqNFMwZ2FqQjBZbzA1YUIxaVR0WUJWQzFzb3g3ZnFiUnp1cS1Pa1dIeVRmUnMyS1hSRVlzZE9zOUpaT256Ykw0Z0NzZXRPSmtoUWc3NG5jbWFTWkE5SUI5S1B6RU9wbmFKdWRhSjRScHBaVTh6RVdERUU3bk9oRDR0ZXhRanFDdkZrX25aM3c3TmZwMmV5SnFEWEJocVZBX1FNeDVuZ3A5Q3BOZnRWRVZFM3FpZ05RN2pnVmRmNHg4LTZYZ3ktY1h2b0tpVy1SY0lUY25RbUpEN1pGYmtpc0hQVUFsek5uLVhlRXZNNTVTOTN2OU00WV85MmVkc29OUzRuVXExSTk?oc=5",
-    "title": "ゴミの分別収集は手話を話します。サステナビリティとインクルージョンの学校で Plures と",
-    "summary": "ゴミの分別収集は手話を話します。サステナビリティとインクルージョンの学校で Plures と",
-    "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNMWpBZUJ1UkxwMC1aQzFMU1ZZUGRUc0VvWUdKYndFYmdZQXZzcWN6NjBWWXREVlBQUk1TVDE2cWRxUV9aMElfS21NU09mWUpzdGMydkt1ODNHN3pseTBOU0o2TlBuakdmWHJrNXplOXEtYXFXeGp5WFoyNmY1UzdNMnN4MnJQWldDN2ozc2NqNFMwZ2FqQjBZbzA1YUIxaVR0WUJWQzFzb3g3ZnFiUnp1cS1Pa1dIeVRmUnMyS1hSRVlzZE9zOUpaT256Ykw0Z0NzZXRPSmtoUWc3NG5jbWFTWkE5SUI5S1B6RU9wbmFKdWRhSjRScHBaVTh6RVdERUU3bk9oRDR0ZXhRanFDdkZrX25aM3c3TmZwMmV5SnFEWEJocVZBX1FNeDVuZ3A5Q3BOZnRWRVZFM3FpZ05RN2pnVmRmNHg4LTZYZ3ktY1h2b0tpVy1SY0lUY25RbUpEN1pGYmtpc0hQVUFsek5uLVhlRXZNNTVTOTN2OU00WV85MmVkc29OUzRuVXExSTk?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03UVUxOEJjTS13a2I2R2RQYlhucWlQZzRXcVpNcmRYNFBWMUo3akJWM2JSaFo5ODRsTUVEbEc0c0V4SVMySTYwMDNnUllIanZHWWlj?oc=5",
+    "title": "市民の夜の最も温かい映像！聴覚障害のある花市場のオーナーが沈博洋のスタッフに手話で告白し涙を流した - Mirror",
+    "summary": "市民の夜の最も温かい映像！聴覚障害のある花市場のオーナーが沈博洋のスタッフに手話で告白し涙を流した - Mirror",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03UVUxOEJjTS13a2I2R2RQYlhucWlQZzRXcVpNcmRYNFBWMUo3akJWM2JSaFo5ODRsTUVEbEc0c0V4SVMySTYwMDNnUllIanZHWWlj?oc=5",
     "publishedAt": "2026-11-27T08:00:00Z",
-    "sourceName": "Firenze e dintorni",
-    "sourceURL": "https://www.firenzedintorni.it",
-    "category": "education"
+    "sourceName": "鏡報",
+    "sourceURL": "https://www.mirrordaily.news",
+    "category": "accessibility"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHRuWFhhZVIxNXhLRW9qeGN1ZXZzdFNMRnliRG5LTXZVOUdrYTFXakpaamVGN2h1U3o2QlFYeWpoMFE5WmhtcUZMdUpUblZXNlF4cXZ6MlNaSkZLV0xVLU5rVW1XSW5TaTd2emZ1MUtLcUJWSk5sVzVZcGxXZjlnN1RoTTltUEdDNnJ0NkxVNmxVLTNoRURib1VCazg5VHI2LUZtOFd3?oc=5",
@@ -3648,6 +3618,36 @@
     "sourceName": "CBS News",
     "sourceURL": "https://www.cbsnews.com",
     "category": "culture"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnpMbThVdmVLUDhLamRGbGhybHJQUDZDLWY1cTEwdmVHR1lLaUZWMjZFcEs2YndUcVM5WFFSSFZidkRUczgyMEpjcVphVFpaelJCQ1VpVmRPZGNpTjh3NmQ4ZUVIQVZjMHo2RHN4T1kyek9vQkRvS1hXLXoyVzZTUklpallwNFQ5MjlzSg?oc=5",
+    "title": "聴覚障害のある花市場の店主が手話で応援を表明！シェン・ボーヤンの目には涙があふれていた",
+    "summary": "聴覚障害のある花市場の店主が手話で応援を表明！シェン・ボーヤンの目には涙があふれていた",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnpMbThVdmVLUDhLamRGbGhybHJQUDZDLWY1cTEwdmVHR1lLaUZWMjZFcEs2YndUcVM5WFFSSFZidkRUczgyMEpjcVphVFpaelJCQ1VpVmRPZGNpTjh3NmQ4ZUVIQVZjMHo2RHN4T1kyek9vQkRvS1hXLXoyVzZTUklpallwNFQ5MjlzSg?oc=5",
+    "publishedAt": "2026-11-27T08:00:00Z",
+    "sourceName": "PChome Online 新聞",
+    "sourceURL": "https://news.pchome.com.tw",
+    "category": "accessibility"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN1gxR09nSVMwODVFZG94R2NJb19fR25peVl3Qm9VRGtlVGtoaWdTOG5UcTBMbV9tVnhteFFreDA0ejVVd2hoZGV6WjR5YUItY2JKM3JNa1FIVGIyNGUtS0d1YVl5MDEtd29PMzRqVEtPUlZYbUtIcm0wRzBsSUpGNDlCeWF1WTJfdlNCcGJzWEhkdUhJUnE4d212eXVlQ2FHT2lGQnlkNnhoOG0yU2VOV2FFVXlBNEMxRHZNbFIyYUk4MU9sN2c0N1BObG45NUYxNzZQb1M3eHVXU2FZc2dyaw?oc=5",
+    "title": "ろう者牧会はサントゥアリオ・デ・ラ・シンタでの感謝のミサで創立25周年を祝う",
+    "summary": "ろう者牧会はサントゥアリオ・デ・ラ・シンタでの感謝のミサで創立25周年を祝う",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN1gxR09nSVMwODVFZG94R2NJb19fR25peVl3Qm9VRGtlVGtoaWdTOG5UcTBMbV9tVnhteFFreDA0ejVVd2hoZGV6WjR5YUItY2JKM3JNa1FIVGIyNGUtS0d1YVl5MDEtd29PMzRqVEtPUlZYbUtIcm0wRzBsSUpGNDlCeWF1WTJfdlNCcGJzWEhkdUhJUnE4d212eXVlQ2FHT2lGQnlkNnhoOG0yU2VOV2FFVXlBNEMxRHZNbFIyYUk4MU9sN2c0N1BObG45NUYxNzZQb1M3eHVXU2FZc2dyaw?oc=5",
+    "publishedAt": "2026-11-27T08:00:00Z",
+    "sourceName": "Diócesis de Huelva",
+    "sourceURL": "https://diocesisdehuelva.es",
+    "category": "general"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMijANBVV95cUxNMWpBZUJ1UkxwMC1aQzFMU1ZZUGRUc0VvWUdKYndFYmdZQXZzcWN6NjBWWXREVlBQUk1TVDE2cWRxUV9aMElfS21NU09mWUpzdGMydkt1ODNHN3pseTBOU0o2TlBuakdmWHJrNXplOXEtYXFXeGp5WFoyNmY1UzdNMnN4MnJQWldDN2ozc2NqNFMwZ2FqQjBZbzA1YUIxaVR0WUJWQzFzb3g3ZnFiUnp1cS1Pa1dIeVRmUnMyS1hSRVlzZE9zOUpaT256Ykw0Z0NzZXRPSmtoUWc3NG5jbWFTWkE5SUI5S1B6RU9wbmFKdWRhSjRScHBaVTh6RVdERUU3bk9oRDR0ZXhRanFDdkZrX25aM3c3TmZwMmV5SnFEWEJocVZBX1FNeDVuZ3A5Q3BOZnRWRVZFM3FpZ05RN2pnVmRmNHg4LTZYZ3ktY1h2b0tpVy1SY0lUY25RbUpEN1pGYmtpc0hQVUFsek5uLVhlRXZNNTVTOTN2OU00WV85MmVkc29OUzRuVXExSTk?oc=5",
+    "title": "ゴミの分別収集は手話を話します。サステナビリティとインクルージョンの学校で Plures と",
+    "summary": "ゴミの分別収集は手話を話します。サステナビリティとインクルージョンの学校で Plures と",
+    "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNMWpBZUJ1UkxwMC1aQzFMU1ZZUGRUc0VvWUdKYndFYmdZQXZzcWN6NjBWWXREVlBQUk1TVDE2cWRxUV9aMElfS21NU09mWUpzdGMydkt1ODNHN3pseTBOU0o2TlBuakdmWHJrNXplOXEtYXFXeGp5WFoyNmY1UzdNMnN4MnJQWldDN2ozc2NqNFMwZ2FqQjBZbzA1YUIxaVR0WUJWQzFzb3g3ZnFiUnp1cS1Pa1dIeVRmUnMyS1hSRVlzZE9zOUpaT256Ykw0Z0NzZXRPSmtoUWc3NG5jbWFTWkE5SUI5S1B6RU9wbmFKdWRhSjRScHBaVTh6RVdERUU3bk9oRDR0ZXhRanFDdkZrX25aM3c3TmZwMmV5SnFEWEJocVZBX1FNeDVuZ3A5Q3BOZnRWRVZFM3FpZ05RN2pnVmRmNHg4LTZYZ3ktY1h2b0tpVy1SY0lUY25RbUpEN1pGYmtpc0hQVUFsek5uLVhlRXZNNTVTOTN2OU00WV85MmVkc29OUzRuVXExSTk?oc=5",
+    "publishedAt": "2026-11-27T08:00:00Z",
+    "sourceName": "Firenze e dintorni",
+    "sourceURL": "https://www.firenzedintorni.it",
+    "category": "education"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QUWRnWjJOemhRZlhFMEZ5Y1p1UGVTWld5VkRleUl6bmE4dTNrQW1kd3lKczlqNXBaak5XbUNHOXhuTEpZSVhCX0VnVWUwOVFKdUk4Uktn?oc=5",
@@ -4520,26 +4520,6 @@
     "category": "accessibility"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSGNkUFp4bjlLTjZVUXdRUFlZdVMybEJ6REl6bFBBYnNRRmc1bW8wUGthTXFJQV9vdWdJazdPR2pacFd4X3hSZE0yRm4xMnJBNEpZTmJPcFhha3drRHNzb3JfbzE2d1JJSE9EUkFFUm1PVlc0OUhNLWVuUTczdVBzZ3BsUnJSZw?oc=5",
-    "title": "サクラメント州立大学のプログラムが、ろう学生の大学進学やキャリアの夢の実現を支援している。",
-    "summary": "サクラメント州立大学のプログラムが、ろう学生の大学進学やキャリアの夢の実現を支援している。",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSGNkUFp4bjlLTjZVUXdRUFlZdVMybEJ6REl6bFBBYnNRRmc1bW8wUGthTXFJQV9vdWdJazdPR2pacFd4X3hSZE0yRm4xMnJBNEpZTmJPcFhha3drRHNzb3JfbzE2d1JJSE9EUkFFUm1PVlc0OUhNLWVuUTczdVBzZ3BsUnJSZw?oc=5",
-    "publishedAt": "2026-09-29T07:00:00Z",
-    "sourceName": "CBS News",
-    "sourceURL": "https://www.cbsnews.com",
-    "category": "education"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMzVSQVQ5aTlSMEpMT00tQk9XYXNPcnlScTh3WDVjX3F4azNJUE5SLWpGSkxITEZYUXVpSDNHX1Z0X2NWdTk1aXN3dHVUR3p5NWJIT2IyM1Frclc1alpMTmp5Mjg3dHJWMXN3QVBfQVNjcWo5c2twOFpzLWxDTnQ4YUVGMV9oQThha1RBdHNwQ3AxeXlrRlQzTzNNQUtlMGdoVS1zejZqbEF1cU1DM0VJVnRxeHVGZmVsVEpXVlA2S2NOVlJ3VHlxUUZ4RWsyZThTdHlPWS11THNPMlU?oc=5",
-    "title": "聴覚障害のある生徒 2 人がデジタル辞書を構築し、誰もが SA 手話の学習を支援できるようにする",
-    "summary": "聴覚障害のある生徒 2 人がデジタル辞書を構築し、誰もが SA 手話の学習を支援できるようにする",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMzVSQVQ5aTlSMEpMT00tQk9XYXNPcnlScTh3WDVjX3F4azNJUE5SLWpGSkxITEZYUXVpSDNHX1Z0X2NWdTk1aXN3dHVUR3p5NWJIT2IyM1Frclc1alpMTmp5Mjg3dHJWMXN3QVBfQVNjcWo5c2twOFpzLWxDTnQ4YUVGMV9oQThha1RBdHNwQ3AxeXlrRlQzTzNNQUtlMGdoVS1zejZqbEF1cU1DM0VJVnRxeHVGZmVsVEpXVlA2S2NOVlJ3VHlxUUZ4RWsyZThTdHlPWS11THNPMlU?oc=5",
-    "publishedAt": "2026-09-29T07:00:00Z",
-    "sourceName": "News24",
-    "sourceURL": "https://www.news24.com",
-    "category": "accessibility"
-  },
-  {
     "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd3AwaHp5T2UtUnFKMDJmUE1KekM1LVdYVEpMa3FvZ3RTcDVuNThyVmh4UlNtNDVBWUxPaVp6M3hHMUEtZDdNY2xfNXU5d2lKbDZXeXNNaVM4U2JoOGh1SE9vOEdRdU43ZlBqNC1pNmhTRUZVbnR6MkpPZHBRTlp5U0I0ZHdLQ1ZnYThDMEtQcjhqbkNYeThfaEVUSmxGTzFFX3c?oc=5",
     "title": "カナダ代表のデフリンピック出場が危ぶまれる",
     "summary": "カナダ代表のデフリンピック出場が危ぶまれる",
@@ -4558,16 +4538,6 @@
     "sourceName": "RTE.ie",
     "sourceURL": "https://www.rte.ie",
     "category": "culture"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObUhpZDMwbnBTUDVaUGhUWG9FdTBJYldEWG45OG9nZnBOY2lYMkY5SHRVeGhVX1Q0QzBEX3FDVTFQUFUwajZldWY5TVFSTzl1SGFWdk9rYnltMVpjSFlIX0RxcXJvQ2t5R05idzVrTmJGdVVvQjNvSkZ5NDRBZnl1RzJqTmE0bzRtN0hXRzM4WnQ0MVEyOG5tbV8wZUhiaHNWYnR1Rl93VWVkZEpRWlVnSXBTOFBET3JlcXRkcm1LWnV0cnN3NUN3dHdZVVkzUdIB1AFBVV95cUxPa0EzVklEQ1FncFhzNExZM1lsNGtRQnhCOWI5MXRCaFRNbzNmalFpcGFFaHRtS0lZX0FzN0FuNWxOcVBISm1tYmVubHlpWEVFNlNISFpKRHNxY0JUd0NlNjlRTDhUM3NydjhvRlczR2RxM2U4QXRvdmY2eHQxdlpaNjlGeTZ5Q1dMd1M2MVZtQ0xOT3AyYm9jeHJHNTVvbDA0T2Fxc3Z1UGo0ci1CX25ZenZMaTVVcEFtc3NUVG9vckYxeWV3OG12TTFfRnJpN29BbThfUg?oc=5",
-    "title": "世界のさまざまな地域で使われている6つの手話を紹介する。",
-    "summary": "世界のさまざまな地域で使われている6つの手話を紹介する。",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObUhpZDMwbnBTUDVaUGhUWG9FdTBJYldEWG45OG9nZnBOY2lYMkY5SHRVeGhVX1Q0QzBEX3FDVTFQUFUwajZldWY5TVFSTzl1SGFWdk9rYnltMVpjSFlIX0RxcXJvQ2t5R05idzVrTmJGdVVvQjNvSkZ5NDRBZnl1RzJqTmE0bzRtN0hXRzM4WnQ0MVEyOG5tbV8wZUhiaHNWYnR1Rl93VWVkZEpRWlVnSXBTOFBET3JlcXRkcm1LWnV0cnN3NUN3dHdZVVkzUdIB1AFBVV95cUxPa0EzVklEQ1FncFhzNExZM1lsNGtRQnhCOWI5MXRCaFRNbzNmalFpcGFFaHRtS0lZX0FzN0FuNWxOcVBISm1tYmVubHlpWEVFNlNISFpKRHNxY0JUd0NlNjlRTDhUM3NydjhvRlczR2RxM2U4QXRvdmY2eHQxdlpaNjlGeTZ5Q1dMd1M2MVZtQ0xOT3AyYm9jeHJHNTVvbDA0T2Fxc3Z1UGo0ci1CX25ZenZMaTVVcEFtc3NUVG9vckYxeWV3OG12TTFfRnJpN29BbThfUg?oc=5",
-    "publishedAt": "2026-09-23T07:00:00Z",
-    "sourceName": "The Indian Express",
-    "sourceURL": "https://indianexpress.com",
-    "category": "accessibility"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9teUJLZkgycW5VUkpZTElQUGNWaXJpZnlTRGN0Wi1lV2d2V3lCUV9ib0VtUkhLb0s0ZWc5UTRRZDV2YVNYa3FHOEJscGlmblN1S3M0NWctaw?oc=5",
@@ -4590,6 +4560,16 @@
     "category": "accessibility"
   },
   {
+    "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSGNkUFp4bjlLTjZVUXdRUFlZdVMybEJ6REl6bFBBYnNRRmc1bW8wUGthTXFJQV9vdWdJazdPR2pacFd4X3hSZE0yRm4xMnJBNEpZTmJPcFhha3drRHNzb3JfbzE2d1JJSE9EUkFFUm1PVlc0OUhNLWVuUTczdVBzZ3BsUnJSZw?oc=5",
+    "title": "サクラメント州立大学のプログラムが、ろう学生の大学進学やキャリアの夢の実現を支援している。",
+    "summary": "サクラメント州立大学のプログラムが、ろう学生の大学進学やキャリアの夢の実現を支援している。",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSGNkUFp4bjlLTjZVUXdRUFlZdVMybEJ6REl6bFBBYnNRRmc1bW8wUGthTXFJQV9vdWdJazdPR2pacFd4X3hSZE0yRm4xMnJBNEpZTmJPcFhha3drRHNzb3JfbzE2d1JJSE9EUkFFUm1PVlc0OUhNLWVuUTczdVBzZ3BsUnJSZw?oc=5",
+    "publishedAt": "2026-09-29T07:00:00Z",
+    "sourceName": "CBS News",
+    "sourceURL": "https://www.cbsnews.com",
+    "category": "education"
+  },
+  {
     "id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcHJpTjJBMFhwbFI4OUdIMDJLUVZZYnAtSUM2MDVranhtaFZ6RnBFYjQtQ21lZzdTR01Hb2hpdDZOd3psQXFtbEhrSDlRRFRmOFZDYXRRV2kyVnRSUkxPUXdWdVdmWk9tR2JYX0w4VWVGNUFjbnF2aUhBbkFGUjlQVE9kY2RwWXc2eHlTXzV0UU1wbDVUaUVIbjhFbzkxam5BUElQU29rZ0RwMjM2dF9MMG9JRlFzRW13cGU1TFB5WTI4cmFPMVExZW1WS1hhUkFicnhhZXlHWGZqSm83UXVyOEN3TUNiWmFOangwNDduRdIB9AFBVV95cUxPZ1E4ZWFreGVxY3lndjRaWklTX05DUE55XzhTU0RBbHZ6Qzc5Wkp5QnVNSWpjbGhVVFhjY3lZWVZ6UEhnOXdDRE84MkRJcFZpN0F3cDZ4V2o5aUk4ckxQZEE2WkFMTm92UTlOWVZCREpXLTNHZklFQVdjWWtKQXRfOTNBWGtxTkoyT0EzRlVuNEtjSC1fLWtBVjBDTU1qRzZaY1JLZFBnajVpUFpDbDBKVnZBMFU4RWhCTmdpcXg4SUdPWXRpamhjS1p3bFRGZEdZTnBzbW5aNkgyRWNWRW1PQUsyQlRJSWx1S2xzbW1EQTdGN2Zz?oc=5",
     "title": "タタ・スチール財団が、ろう学生12人の全寮制学校への入学を実現した。",
     "summary": "タタ・スチール財団が、ろう学生12人の全寮制学校への入学を実現した。",
@@ -4608,16 +4588,6 @@
     "sourceName": "The Guardian",
     "sourceURL": "https://www.theguardian.com",
     "category": "culture"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNakUyWWE2R1NaVzRMTFdKS3B6bFdpY3c4LTRmYmRQRk5QX3dlRVFDT0tMVV9tMVpUVVhObVMxZmtzVnRkMmxUV2k3Q1U1WjFuellJYWY5bDY2Wm1wTVJGaWhGc0MxVFBpUHhkR3dzYWlmbnJkN1JHbHZEem9qTEgyaEdxOUI0NmRnUmYxMy1FVnlXM3V1Vk1KbDVTOEU0ZERGN2djd0lmWUpuUQ?oc=5",
-    "title": "活動家らが、すべての学校で手話を教えるよう求めている。",
-    "summary": "活動家らが、すべての学校で手話を教えるよう求めている。",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNakUyWWE2R1NaVzRMTFdKS3B6bFdpY3c4LTRmYmRQRk5QX3dlRVFDT0tMVV9tMVpUVVhObVMxZmtzVnRkMmxUV2k3Q1U1WjFuellJYWY5bDY2Wm1wTVJGaWhGc0MxVFBpUHhkR3dzYWlmbnJkN1JHbHZEem9qTEgyaEdxOUI0NmRnUmYxMy1FVnlXM3V1Vk1KbDVTOEU0ZERGN2djd0lmWUpuUQ?oc=5",
-    "publishedAt": "2026-09-20T07:00:00Z",
-    "sourceName": "Daily Monitor",
-    "sourceURL": "https://www.monitor.co.ug",
-    "category": "education"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUnF5WFFNVUFVZ1h4d21sS0dpQ0xHOGFabWViUGR1MWloUUcyNC1xNTRkeWJoUmItMHAwOHRlUlUyYWFkaWVPVkRwdDdRbU1ROFMwRGhfa2VaODVzMFpUM2ppQVFjejlZOGlVT3ZjcFNaRXBKdlllSmlHUlBXQUlDOE0xMA?oc=5",
@@ -4640,6 +4610,16 @@
     "category": "sports"
   },
   {
+    "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMzVSQVQ5aTlSMEpMT00tQk9XYXNPcnlScTh3WDVjX3F4azNJUE5SLWpGSkxITEZYUXVpSDNHX1Z0X2NWdTk1aXN3dHVUR3p5NWJIT2IyM1Frclc1alpMTmp5Mjg3dHJWMXN3QVBfQVNjcWo5c2twOFpzLWxDTnQ4YUVGMV9oQThha1RBdHNwQ3AxeXlrRlQzTzNNQUtlMGdoVS1zejZqbEF1cU1DM0VJVnRxeHVGZmVsVEpXVlA2S2NOVlJ3VHlxUUZ4RWsyZThTdHlPWS11THNPMlU?oc=5",
+    "title": "聴覚障害のある生徒 2 人がデジタル辞書を構築し、誰もが SA 手話の学習を支援できるようにする",
+    "summary": "聴覚障害のある生徒 2 人がデジタル辞書を構築し、誰もが SA 手話の学習を支援できるようにする",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMzVSQVQ5aTlSMEpMT00tQk9XYXNPcnlScTh3WDVjX3F4azNJUE5SLWpGSkxITEZYUXVpSDNHX1Z0X2NWdTk1aXN3dHVUR3p5NWJIT2IyM1Frclc1alpMTmp5Mjg3dHJWMXN3QVBfQVNjcWo5c2twOFpzLWxDTnQ4YUVGMV9oQThha1RBdHNwQ3AxeXlrRlQzTzNNQUtlMGdoVS1zejZqbEF1cU1DM0VJVnRxeHVGZmVsVEpXVlA2S2NOVlJ3VHlxUUZ4RWsyZThTdHlPWS11THNPMlU?oc=5",
+    "publishedAt": "2026-09-29T07:00:00Z",
+    "sourceName": "News24",
+    "sourceURL": "https://www.news24.com",
+    "category": "accessibility"
+  },
+  {
     "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ1JIZ2hWQWFubEZncWVGcXZleTNqanVaeWVBSmFzckZUMmo0eXhWLXh0Q2RVbjhuQjRnSE9OWDNhTlJCVDROVThYZFZTUEhoeXcwc2tJamJYYndkRHZWcWlqNkUxclJjLUwyQk9MeFNMaV94b3ZYQmU3WVBvTnlJNk1Fb1Z4eDZNNF93TWJvOTNLNGlZdHpidzAtdw?oc=5",
     "title": "アイルランド手話（ISL）が果たす重要な役割を動画で紹介する。",
     "summary": "アイルランド手話（ISL）が果たす重要な役割を動画で紹介する。",
@@ -4658,16 +4638,6 @@
     "sourceName": "The Japan Times",
     "sourceURL": "https://www.japantimes.co.jp",
     "category": "sports"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYUlRWDRkWlVwckpYejRzeURBajgzUXU1SGhTd0h6U2dPUjVOcWh2alM3X0VJTTZzTDhnM19rcWE5QkJMMVlSRWNFSElaaW95TS1iUmx0cElYYXgwUDJtTnZIdTF6ZzZXSUl5VUdjaFN0Y01PZzRON0VVQnNJakc0NWFTS1NkMzZYc2Q1YmI0RVhyTU9EWmdVWW5mYjcyME9TS2pubGcyVjQ?oc=5",
-    "title": "クローズド キャプション (字幕) にアクセス/削除するにはどうすればよいですか?",
-    "summary": "クローズド キャプション (字幕) にアクセス/削除するにはどうすればよいですか?",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYUlRWDRkWlVwckpYejRzeURBajgzUXU1SGhTd0h6U2dPUjVOcWh2alM3X0VJTTZzTDhnM19rcWE5QkJMMVlSRWNFSElaaW95TS1iUmx0cElYYXgwUDJtTnZIdTF6ZzZXSUl5VUdjaFN0Y01PZzRON0VVQnNJakc0NWFTS1NkMzZYc2Q1YmI0RVhyTU9EWmdVWW5mYjcyME9TS2pubGcyVjQ?oc=5",
-    "publishedAt": "2026-09-10T07:00:00Z",
-    "sourceName": "ABC Help",
-    "sourceURL": "https://help.abc.net.au",
-    "category": "accessibility"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qLWJoZjB2YXJCZXZOalBaNDNGN052eW1fZWt4VWdNdm90N0htWDZzWkduMWtFRTR5QzlmcXVaV0tJdF9nUGVCbHVIdDUzNjB0MEpnaHFfcjN3SlpnZzJV?oc=5",
@@ -4690,6 +4660,16 @@
     "category": "education"
   },
   {
+    "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObUhpZDMwbnBTUDVaUGhUWG9FdTBJYldEWG45OG9nZnBOY2lYMkY5SHRVeGhVX1Q0QzBEX3FDVTFQUFUwajZldWY5TVFSTzl1SGFWdk9rYnltMVpjSFlIX0RxcXJvQ2t5R05idzVrTmJGdVVvQjNvSkZ5NDRBZnl1RzJqTmE0bzRtN0hXRzM4WnQ0MVEyOG5tbV8wZUhiaHNWYnR1Rl93VWVkZEpRWlVnSXBTOFBET3JlcXRkcm1LWnV0cnN3NUN3dHdZVVkzUdIB1AFBVV95cUxPa0EzVklEQ1FncFhzNExZM1lsNGtRQnhCOWI5MXRCaFRNbzNmalFpcGFFaHRtS0lZX0FzN0FuNWxOcVBISm1tYmVubHlpWEVFNlNISFpKRHNxY0JUd0NlNjlRTDhUM3NydjhvRlczR2RxM2U4QXRvdmY2eHQxdlpaNjlGeTZ5Q1dMd1M2MVZtQ0xOT3AyYm9jeHJHNTVvbDA0T2Fxc3Z1UGo0ci1CX25ZenZMaTVVcEFtc3NUVG9vckYxeWV3OG12TTFfRnJpN29BbThfUg?oc=5",
+    "title": "世界のさまざまな地域で使われている6つの手話を紹介する。",
+    "summary": "世界のさまざまな地域で使われている6つの手話を紹介する。",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObUhpZDMwbnBTUDVaUGhUWG9FdTBJYldEWG45OG9nZnBOY2lYMkY5SHRVeGhVX1Q0QzBEX3FDVTFQUFUwajZldWY5TVFSTzl1SGFWdk9rYnltMVpjSFlIX0RxcXJvQ2t5R05idzVrTmJGdVVvQjNvSkZ5NDRBZnl1RzJqTmE0bzRtN0hXRzM4WnQ0MVEyOG5tbV8wZUhiaHNWYnR1Rl93VWVkZEpRWlVnSXBTOFBET3JlcXRkcm1LWnV0cnN3NUN3dHdZVVkzUdIB1AFBVV95cUxPa0EzVklEQ1FncFhzNExZM1lsNGtRQnhCOWI5MXRCaFRNbzNmalFpcGFFaHRtS0lZX0FzN0FuNWxOcVBISm1tYmVubHlpWEVFNlNISFpKRHNxY0JUd0NlNjlRTDhUM3NydjhvRlczR2RxM2U4QXRvdmY2eHQxdlpaNjlGeTZ5Q1dMd1M2MVZtQ0xOT3AyYm9jeHJHNTVvbDA0T2Fxc3Z1UGo0ci1CX25ZenZMaTVVcEFtc3NUVG9vckYxeWV3OG12TTFfRnJpN29BbThfUg?oc=5",
+    "publishedAt": "2026-09-23T07:00:00Z",
+    "sourceName": "The Indian Express",
+    "sourceURL": "https://indianexpress.com",
+    "category": "accessibility"
+  },
+  {
     "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdGx4emdlZUFUT0Z6b05rQXhJODJTVEtjUTUxZ213b182NUZvWDZ3dE5yUzhjb0xCYS1QUTBWbU5HS2ZFWEtGT3dGYmZlQzlrSEt1cGE0WXhzTEdvLWk0TGZjRXVkZnVwQkdzdW5DUmZMQ2xCUjlXRVhYUkpsX2wzR1hNakdieGF5c2R2cTRmY3YyQm90bzJSajhn?oc=5",
     "title": "AIやビデオ通訳の広がりが、地方都市でAuslan通訳の仕事に影響を及ぼしている。",
     "summary": "AIやビデオ通訳の広がりが、地方都市でAuslan通訳の仕事に影響を及ぼしている。",
@@ -4698,16 +4678,6 @@
     "sourceName": "ABC News & Headlines – Australian Broadcasting Corporation",
     "sourceURL": "https://www.abc.net.au",
     "category": "accessibility"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeVZGTHg2Yld4aFBlWmFXbXo0bXJxYWlwdjhQMExJRDNROTVSVXJnbjFtS3NJVDl4VW4tZEpNRFJFTmIzblNfUWhadW1RZlRMWFFPOEgxQlFGUlU0dnRjcDVvcUMzSVF4TmNNRVZXcFEyWVNqaWs1QkM1VlJXOURsQWUzNWF6VzEtdEVUblpDMFhCTmtBc0VHblVCYXdabUtfeVptd1pvV0FxcVQ2dzViS29IdUF6Z0xMcExCYWtWbw?oc=5",
-    "title": "Groove Armadaが、ダンス音楽によって起きた深刻な難聴と、その受け止めについて語りました。",
-    "summary": "Groove Armadaが、ダンス音楽によって起きた深刻な難聴と、その受け止めについて語りました。",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeVZGTHg2Yld4aFBlWmFXbXo0bXJxYWlwdjhQMExJRDNROTVSVXJnbjFtS3NJVDl4VW4tZEpNRFJFTmIzblNfUWhadW1RZlRMWFFPOEgxQlFGUlU0dnRjcDVvcUMzSVF4TmNNRVZXcFEyWVNqaWs1QkM1VlJXOURsQWUzNWF6VzEtdEVUblpDMFhCTmtBc0VHblVCYXdabUtfeVptd1pvV0FxcVQ2dzViS29IdUF6Z0xMcExCYWtWbw?oc=5",
-    "publishedAt": "2026-09-02T07:00:00Z",
-    "sourceName": "The Independent",
-    "sourceURL": "https://www.independent.co.uk",
-    "category": "medical"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpRVNvemdxSFA5V3dIRElOT05aQ2hHeUFuTEhNV29MOWhIUF9zXzdmOFNnVUNaQTJpX0pBUGowY1gxa29iVV9HamRaN0NwUXUxcTJxNXc5SzdIUQ?oc=5",
@@ -4740,6 +4710,16 @@
     "category": "medical"
   },
   {
+    "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNakUyWWE2R1NaVzRMTFdKS3B6bFdpY3c4LTRmYmRQRk5QX3dlRVFDT0tMVV9tMVpUVVhObVMxZmtzVnRkMmxUV2k3Q1U1WjFuellJYWY5bDY2Wm1wTVJGaWhGc0MxVFBpUHhkR3dzYWlmbnJkN1JHbHZEem9qTEgyaEdxOUI0NmRnUmYxMy1FVnlXM3V1Vk1KbDVTOEU0ZERGN2djd0lmWUpuUQ?oc=5",
+    "title": "活動家らが、すべての学校で手話を教えるよう求めている。",
+    "summary": "活動家らが、すべての学校で手話を教えるよう求めている。",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNakUyWWE2R1NaVzRMTFdKS3B6bFdpY3c4LTRmYmRQRk5QX3dlRVFDT0tMVV9tMVpUVVhObVMxZmtzVnRkMmxUV2k3Q1U1WjFuellJYWY5bDY2Wm1wTVJGaWhGc0MxVFBpUHhkR3dzYWlmbnJkN1JHbHZEem9qTEgyaEdxOUI0NmRnUmYxMy1FVnlXM3V1Vk1KbDVTOEU0ZERGN2djd0lmWUpuUQ?oc=5",
+    "publishedAt": "2026-09-20T07:00:00Z",
+    "sourceName": "Daily Monitor",
+    "sourceURL": "https://www.monitor.co.ug",
+    "category": "education"
+  },
+  {
     "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTjN0Zm5MaXFhUFVKeW00emZaN1NEd1Jta2tyVXBGYk1KNE9VaEtMUnp2dlZvcDItczRHNUppd1FCMGExeF9EWHNyUDkzeFhVSmh1Nkt5ajg3WTRmbmRZb3JYdVhTZ2RvVzREUktNd0V3d0tQSXNCTkRmN0dvSjhSNEw2SzlXTlJnYmtjNElHQTNUVUxhZzhuWVJnQUgxeUNySGJ6a213dUJ1c0lQajc5T1EyQnRrMTBSSkN6WU1hUWNQakUtUWJVWlpB0gHPAUFVX3lxTE9LM0kyNUdjMG1FMC1rOS1jS1gwbWlmU2F6UjZWR0NmeFYzMHgwZ2d3cFJRY1JOTFlMWXdWM3JfeGh3VzFIWnNULW5MN3RWZjI5aWxhNTBVWkw1STk5dEk3RVBrQzJyLU9IZGhBVHVyUnl2MWhZZUpOWG9RcTk5U2NDYmUwSmdnc0RTdWtrUFAxSHY2Z2p2SkJOakgxbFdjYlVaSWlZUVJJaGcyMTQ1aGtEaW5RNnpoVUJEaHBpajRoOHpLaWRLNzJGWXRxcEJFMA?oc=5",
     "title": "韓国最高裁は、障害のある観客に字幕と音声解説を提供することを支持しました。",
     "summary": "韓国最高裁は、障害のある観客に字幕と音声解説を提供することを支持しました。",
@@ -4748,16 +4728,6 @@
     "sourceName": "The Korea Times",
     "sourceURL": "https://www.koreatimes.co.kr",
     "category": "policy"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV2lIRHQ1ZjM2MUZ2TlFPc3VVdG1yRFZscVNuT0FLdFNqcGwybDVGRDFyeF9KeUJxUDRpSUxkNXpBN3UzR0libXZZa1hBOEVxTlYwNTEtR1l6bUlpY1F5dE8yRmxBRkw1SndlNG9lWXc1U2NjRl83TFV5RXdrLWxnWHRFOG5DSW1Ld0Y4azFpLTdfVHdiMWFQZ183ekJhbUE5NDg1YkhkbzZTcVNEazdqVHVSZ2xWek0xRXRwek14RkFkYzlyclg1ZWRzOWZxTXVtMUQ1N3hyMm5zVTZxd1k0SFBUN0w?oc=5",
-    "title": "矢部隆春選手、人工内耳装着30周年記念シドニーマラソン完走",
-    "summary": "矢部隆春選手、人工内耳装着30周年記念シドニーマラソン完走",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV2lIRHQ1ZjM2MUZ2TlFPc3VVdG1yRFZscVNuT0FLdFNqcGwybDVGRDFyeF9KeUJxUDRpSUxkNXpBN3UzR0libXZZa1hBOEVxTlYwNTEtR1l6bUlpY1F5dE8yRmxBRkw1SndlNG9lWXc1U2NjRl83TFV5RXdrLWxnWHRFOG5DSW1Ld0Y4azFpLTdfVHdiMWFQZ183ekJhbUE5NDg1YkhkbzZTcVNEazdqVHVSZ2xWek0xRXRwek14RkFkYzlyclg1ZWRzOWZxTXVtMUQ1N3hyMm5zVTZxd1k0SFBUN0w?oc=5",
-    "publishedAt": "2026-09-01T07:00:00Z",
-    "sourceName": "SBS",
-    "sourceURL": "https://www.sbs.com.au",
-    "category": "medical"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ0t2SGVvQlhDeHZkWU03QjhJSnRMZFcxakVXVjZhclhaamZudm1mNUhhNTdiRVRXSXJCNTc0bVFSajA2ZFVIREI5aS1CNWFsaHl1UkJ4eGI5VVpQelJfOTdnRlFhZTJVdUlVckRpM1UxbE1DRGpPRHVod0xPOTZYQWVBc3BVRG53U0JzOHRIUFdzMjZENFE?oc=5",
@@ -4790,14 +4760,14 @@
     "category": "sports"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbmFWNnNLY3RMeGtadGJ5LVFZbDVXaWxpZ1FmZHdyenBtV0hhQkwwZTlKM2FGSlFvRVBrVDJBUjVQTmVoN1R3enBQcjh1SEc4SmlmZzRia2JaSGpiUkpRZ0UtZ1JZLWk5cXoxVEY1dUxyWXBxOVg0ZTlBNE9sc2taU01taHVwdTRjYU5mZWdoMXJ6NTdGdTN1Q0x1QzNzQTA1V0d3aWowaw?oc=5",
-    "title": "難聴の6つの卑劣な兆候とそれに対してできること",
-    "summary": "難聴の6つの卑劣な兆候とそれに対してできること",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbmFWNnNLY3RMeGtadGJ5LVFZbDVXaWxpZ1FmZHdyenBtV0hhQkwwZTlKM2FGSlFvRVBrVDJBUjVQTmVoN1R3enBQcjh1SEc4SmlmZzRia2JaSGpiUkpRZ0UtZ1JZLWk5cXoxVEY1dUxyWXBxOVg0ZTlBNE9sc2taU01taHVwdTRjYU5mZWdoMXJ6NTdGdTN1Q0x1QzNzQTA1V0d3aWowaw?oc=5",
-    "publishedAt": "2026-08-29T07:00:00Z",
-    "sourceName": "The Washington Post",
-    "sourceURL": "https://www.washingtonpost.com",
-    "category": "medical"
+    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYUlRWDRkWlVwckpYejRzeURBajgzUXU1SGhTd0h6U2dPUjVOcWh2alM3X0VJTTZzTDhnM19rcWE5QkJMMVlSRWNFSElaaW95TS1iUmx0cElYYXgwUDJtTnZIdTF6ZzZXSUl5VUdjaFN0Y01PZzRON0VVQnNJakc0NWFTS1NkMzZYc2Q1YmI0RVhyTU9EWmdVWW5mYjcyME9TS2pubGcyVjQ?oc=5",
+    "title": "クローズド キャプション (字幕) にアクセス/削除するにはどうすればよいですか?",
+    "summary": "クローズド キャプション (字幕) にアクセス/削除するにはどうすればよいですか?",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYUlRWDRkWlVwckpYejRzeURBajgzUXU1SGhTd0h6U2dPUjVOcWh2alM3X0VJTTZzTDhnM19rcWE5QkJMMVlSRWNFSElaaW95TS1iUmx0cElYYXgwUDJtTnZIdTF6ZzZXSUl5VUdjaFN0Y01PZzRON0VVQnNJakc0NWFTS1NkMzZYc2Q1YmI0RVhyTU9EWmdVWW5mYjcyME9TS2pubGcyVjQ?oc=5",
+    "publishedAt": "2026-09-10T07:00:00Z",
+    "sourceName": "ABC Help",
+    "sourceURL": "https://help.abc.net.au",
+    "category": "accessibility"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXdoNml4bmROdWJSYk1ET1dxOE1MVURLZWhocVU1SEFCQUpSR2d1aExhaF9tSVJDWW15a2c5MFhONHFDa3NZRmFldFc5amxjZEhWbFNJUHM2dHZmaGkxV1NLc3Rnc0xlZm5JZC1BOURSRmdRdnZvQ21TajdqTEFSOHIyMmlIZDloM0kwaXNmOWk4SF9NTV9URkg5OHBob1V6NlFiUlBOZXNZbm5waGFrV2pUejhtRkRnT01sRE1BLW9jNE5hcmc?oc=5",
@@ -4840,14 +4810,14 @@
     "category": "sports"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNmM2LXdzSTZDbDVmT1htWnhtNXBNb3UtcjdheWdjVWNRdFdDOUJnOXBfbjN4Slh6X0dCdmlzLVhSSkk3VDU4MFRwbGFZa3FJdXIzbmhDTGVHeHB6Y01XMWp4M0V6blpkd3djNGpTRENiemRCZTZFMTJUZVNHN3psb3VMT0ZMLU9xbUtaOGcyQlo?oc=5",
-    "title": "Flysound、インイヤーデバイスを装着できないユーザー向けのオープンイヤーAI補聴器「B02」を発売",
-    "summary": "Flysound、インイヤーデバイスを装着できないユーザー向けのオープンイヤーAI補聴器「B02」を発売",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNmM2LXdzSTZDbDVmT1htWnhtNXBNb3UtcjdheWdjVWNRdFdDOUJnOXBfbjN4Slh6X0dCdmlzLVhSSkk3VDU4MFRwbGFZa3FJdXIzbmhDTGVHeHB6Y01XMWp4M0V6blpkd3djNGpTRENiemRCZTZFMTJUZVNHN3psb3VMT0ZMLU9xbUtaOGcyQlo?oc=5",
-    "publishedAt": "2026-08-28T07:00:00Z",
-    "sourceName": "Reuters",
-    "sourceURL": "https://www.reuters.com",
-    "category": "technology"
+    "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeVZGTHg2Yld4aFBlWmFXbXo0bXJxYWlwdjhQMExJRDNROTVSVXJnbjFtS3NJVDl4VW4tZEpNRFJFTmIzblNfUWhadW1RZlRMWFFPOEgxQlFGUlU0dnRjcDVvcUMzSVF4TmNNRVZXcFEyWVNqaWs1QkM1VlJXOURsQWUzNWF6VzEtdEVUblpDMFhCTmtBc0VHblVCYXdabUtfeVptd1pvV0FxcVQ2dzViS29IdUF6Z0xMcExCYWtWbw?oc=5",
+    "title": "Groove Armadaが、ダンス音楽によって起きた深刻な難聴と、その受け止めについて語りました。",
+    "summary": "Groove Armadaが、ダンス音楽によって起きた深刻な難聴と、その受け止めについて語りました。",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeVZGTHg2Yld4aFBlWmFXbXo0bXJxYWlwdjhQMExJRDNROTVSVXJnbjFtS3NJVDl4VW4tZEpNRFJFTmIzblNfUWhadW1RZlRMWFFPOEgxQlFGUlU0dnRjcDVvcUMzSVF4TmNNRVZXcFEyWVNqaWs1QkM1VlJXOURsQWUzNWF6VzEtdEVUblpDMFhCTmtBc0VHblVCYXdabUtfeVptd1pvV0FxcVQ2dzViS29IdUF6Z0xMcExCYWtWbw?oc=5",
+    "publishedAt": "2026-09-02T07:00:00Z",
+    "sourceName": "The Independent",
+    "sourceURL": "https://www.independent.co.uk",
+    "category": "medical"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZVN2MFlDOFVRRl92U2M0c1IySlJUWHRRcnJiOW01c0RCZDdBTTVfZzA2QUZLZjdvbnZwTWc5aTN5cmg3YmZHZXRJYm9NMEcyVU01eWI2WVdURnVPLVR3dElVZmJaNm41aXlTLTdCN09VYjd6TFVMQ0ZqVHFmZkNMYjZZdnY2clNNTk5uYmd2MXd6aFA2SmpkX1c2ZldDajU5ZWlfdU4yd0g3SVliR2xlZ0N0NWktSnFzRW1tNVlFUk0yWHpxZUg1ZFFpVzhqODRfZHJsTWpHZER5dHR4QWZHalNtMzJTRXFrdUpDdNIB7AFBVV95cUxNZURjaHM1bHJsMGgxTXpzaVo1c1FoSXpRSW9wUWRjUXhqczQwanhnanNwVzJwRkJzY1BOdzhZVHQxMTZyRzRwYTVwd2J5TXRFd3Q1OHI1WXJxYlU2SHJOSWhmc1B5WjNRczhHNjk4LW5DZGlJRl9KS0psOVV1VGFVWmRqaU5Za01JcEpZZ3pzZ0VLb3AxVXljbGVqeGl1dlh0NzNhYzhOR0lid1BJdy0xRmZSbzJxNm1OQUt4c2hhZk9rSEFXTGYyZGJpVFZNczJsWGpwV1pxZi1EWXdZNEpFZW1YQVBPVjNwMEVwbA?oc=5",
@@ -4890,14 +4860,14 @@
     "category": "medical"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUXpQVzNFVnpNTkVwUzd4OEZaX0w5UUZYdk02MUFxV2V2RUY5cGJQQWVPYzVHeFU1ekh1Z1ZtbGJ1VmJ0WUZSYzVIZFJHWmNpdHh3dkhBdzNnbEh1d2tIU3BzNWx3eWxlaHpxSGVUQnc0N2FOclFyZ2c4RzA4LXdyQXZROThnZU1ieW0xUERDeURObEtRdmljX0dZSHNXaXNyQTZLZUgxbjdZamlXR1dXVTcwUHcxanFM?oc=5",
-    "title": "スイスの補聴器専門企業ソノヴァが、AIを搭載した新製品を投入する。",
-    "summary": "スイスの補聴器専門企業ソノヴァが、AIを搭載した新製品を投入する。",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUXpQVzNFVnpNTkVwUzd4OEZaX0w5UUZYdk02MUFxV2V2RUY5cGJQQWVPYzVHeFU1ekh1Z1ZtbGJ1VmJ0WUZSYzVIZFJHWmNpdHh3dkhBdzNnbEh1d2tIU3BzNWx3eWxlaHpxSGVUQnc0N2FOclFyZ2c4RzA4LXdyQXZROThnZU1ieW0xUERDeURObEtRdmljX0dZSHNXaXNyQTZLZUgxbjdZamlXR1dXVTcwUHcxanFM?oc=5",
-    "publishedAt": "2026-08-24T07:00:00Z",
-    "sourceName": "SWI swissinfo.ch",
-    "sourceURL": "https://www.swissinfo.ch",
-    "category": "technology"
+    "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV2lIRHQ1ZjM2MUZ2TlFPc3VVdG1yRFZscVNuT0FLdFNqcGwybDVGRDFyeF9KeUJxUDRpSUxkNXpBN3UzR0libXZZa1hBOEVxTlYwNTEtR1l6bUlpY1F5dE8yRmxBRkw1SndlNG9lWXc1U2NjRl83TFV5RXdrLWxnWHRFOG5DSW1Ld0Y4azFpLTdfVHdiMWFQZ183ekJhbUE5NDg1YkhkbzZTcVNEazdqVHVSZ2xWek0xRXRwek14RkFkYzlyclg1ZWRzOWZxTXVtMUQ1N3hyMm5zVTZxd1k0SFBUN0w?oc=5",
+    "title": "矢部隆春選手、人工内耳装着30周年記念シドニーマラソン完走",
+    "summary": "矢部隆春選手、人工内耳装着30周年記念シドニーマラソン完走",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV2lIRHQ1ZjM2MUZ2TlFPc3VVdG1yRFZscVNuT0FLdFNqcGwybDVGRDFyeF9KeUJxUDRpSUxkNXpBN3UzR0libXZZa1hBOEVxTlYwNTEtR1l6bUlpY1F5dE8yRmxBRkw1SndlNG9lWXc1U2NjRl83TFV5RXdrLWxnWHRFOG5DSW1Ld0Y4azFpLTdfVHdiMWFQZ183ekJhbUE5NDg1YkhkbzZTcVNEazdqVHVSZ2xWek0xRXRwek14RkFkYzlyclg1ZWRzOWZxTXVtMUQ1N3hyMm5zVTZxd1k0SFBUN0w?oc=5",
+    "publishedAt": "2026-09-01T07:00:00Z",
+    "sourceName": "SBS",
+    "sourceURL": "https://www.sbs.com.au",
+    "category": "medical"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfcEJuZUs4TlpuQUtWR0hsdFZ6VjdkbkVhZ29zVlBJcVQ4eHJKWkFudEM2c3RvR1ZQcDVJNWhyaXAzLVNvdVNVeGwxRUJ0Tmh5MkVGbGJiWQ?oc=5",
@@ -4940,13 +4910,13 @@
     "category": "medical"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XS1lybFZ5OEFRaUhHWnNoOHFyV1NmTzg4elFiNDhHSWZ3c29QZmxNWkNocl9nbGFyLVNkb1FldkZuRXM0aG4wdmdwM0xvUUQyUXR5NDZLX1RIUQ?oc=5",
-    "title": "BTSスターV、ライブ配信中に難聴との戦いを明かす",
-    "summary": "BTSスターV、ライブ配信中に難聴との戦いを明かす",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XS1lybFZ5OEFRaUhHWnNoOHFyV1NmTzg4elFiNDhHSWZ3c29QZmxNWkNocl9nbGFyLVNkb1FldkZuRXM0aG4wdmdwM0xvUUQyUXR5NDZLX1RIUQ?oc=5",
-    "publishedAt": "2026-08-13T07:00:00Z",
-    "sourceName": "BBC",
-    "sourceURL": "https://www.bbc.com",
+    "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbmFWNnNLY3RMeGtadGJ5LVFZbDVXaWxpZ1FmZHdyenBtV0hhQkwwZTlKM2FGSlFvRVBrVDJBUjVQTmVoN1R3enBQcjh1SEc4SmlmZzRia2JaSGpiUkpRZ0UtZ1JZLWk5cXoxVEY1dUxyWXBxOVg0ZTlBNE9sc2taU01taHVwdTRjYU5mZWdoMXJ6NTdGdTN1Q0x1QzNzQTA1V0d3aWowaw?oc=5",
+    "title": "難聴の6つの卑劣な兆候とそれに対してできること",
+    "summary": "難聴の6つの卑劣な兆候とそれに対してできること",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbmFWNnNLY3RMeGtadGJ5LVFZbDVXaWxpZ1FmZHdyenBtV0hhQkwwZTlKM2FGSlFvRVBrVDJBUjVQTmVoN1R3enBQcjh1SEc4SmlmZzRia2JaSGpiUkpRZ0UtZ1JZLWk5cXoxVEY1dUxyWXBxOVg0ZTlBNE9sc2taU01taHVwdTRjYU5mZWdoMXJ6NTdGdTN1Q0x1QzNzQTA1V0d3aWowaw?oc=5",
+    "publishedAt": "2026-08-29T07:00:00Z",
+    "sourceName": "The Washington Post",
+    "sourceURL": "https://www.washingtonpost.com",
     "category": "medical"
   },
   {
@@ -4990,14 +4960,14 @@
     "category": "medical"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcDNVQ0pOWnlKRW15dUdReEk3SUpMVW5CbDNmTnAzRThQYmxRbmRTVGg1Wnl2WmFmOXBmUHhxUXRONnpjZktZblJoT1FyX3NRMUdZTUYzd2cycTRrc3VxMHl2ZHZhLU1CY3gzWUlOTElZY1VtMGM3VGRIaUllbFVKUk5xZVYzcG5UREVNSlYzRDVjcjBnazhzZm9SWWhYWkJsdzcxeGhJOG51aG8?oc=5",
-    "title": "BTSのメンバーが難聴の治療を受けていることを明かし、兵役中に症状が悪化したと語りました。",
-    "summary": "BTSのメンバーが難聴の治療を受けていることを明かし、兵役中に症状が悪化したと語りました。",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcDNVQ0pOWnlKRW15dUdReEk3SUpMVW5CbDNmTnAzRThQYmxRbmRTVGg1Wnl2WmFmOXBmUHhxUXRONnpjZktZblJoT1FyX3NRMUdZTUYzd2cycTRrc3VxMHl2ZHZhLU1CY3gzWUlOTElZY1VtMGM3VGRIaUllbFVKUk5xZVYzcG5UREVNSlYzRDVjcjBnazhzZm9SWWhYWkJsdzcxeGhJOG51aG8?oc=5",
-    "publishedAt": "2026-08-13T07:00:00Z",
-    "sourceName": "The Independent",
-    "sourceURL": "https://www.independent.co.uk",
-    "category": "medical"
+    "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNmM2LXdzSTZDbDVmT1htWnhtNXBNb3UtcjdheWdjVWNRdFdDOUJnOXBfbjN4Slh6X0dCdmlzLVhSSkk3VDU4MFRwbGFZa3FJdXIzbmhDTGVHeHB6Y01XMWp4M0V6blpkd3djNGpTRENiemRCZTZFMTJUZVNHN3psb3VMT0ZMLU9xbUtaOGcyQlo?oc=5",
+    "title": "Flysound、インイヤーデバイスを装着できないユーザー向けのオープンイヤーAI補聴器「B02」を発売",
+    "summary": "Flysound、インイヤーデバイスを装着できないユーザー向けのオープンイヤーAI補聴器「B02」を発売",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNmM2LXdzSTZDbDVmT1htWnhtNXBNb3UtcjdheWdjVWNRdFdDOUJnOXBfbjN4Slh6X0dCdmlzLVhSSkk3VDU4MFRwbGFZa3FJdXIzbmhDTGVHeHB6Y01XMWp4M0V6blpkd3djNGpTRENiemRCZTZFMTJUZVNHN3psb3VMT0ZMLU9xbUtaOGcyQlo?oc=5",
+    "publishedAt": "2026-08-28T07:00:00Z",
+    "sourceName": "Reuters",
+    "sourceURL": "https://www.reuters.com",
+    "category": "technology"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVTVlVEk5anh4MGpEQTJQcDhVejNVbV95X1VUUXRRVUlwQVJYY3ZzS0xFS2w5UDdEUGVLR19jeDJDVkpCQmJRajNyanBLQUM3RGpzVFhoTkk4Yl9iMjJUYkpvNW1sbUtiUE16UF9ReVREMGNkaV9VSDA0b1hfaGhUTDJoY1VYN0lWQll1ZVduSERmT1ZJWm9Sb181YmZoQ2FNZUFNS0FZLXNLZ1ZtX09CNDY1WUs4OGM?oc=5",
@@ -5040,14 +5010,14 @@
     "category": "policy"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR2R5UHQzR0VzcHVubEY3emhhaGx3eGU1c0MwaExPYkFYc2hGN2RscDhLRzNqSjhiU1VERjJjVlBCQzMtNFplTW5XNldrVFlicU90MmZpQjJvVzF5dW53dWtIV091YlZTQXB0WndXNmF0VFBjVGk3R2lNWTdydlFPWlY5RkswVkQ4ZWpKd1o1QVZQeFBzQlZIWXZxQjBtQmRHd1Bz?oc=5",
-    "title": "生まれつき難聴を抱えていた彼女は、ミュージカル劇場のステージで自分の声を見つけた",
-    "summary": "生まれつき難聴を抱えていた彼女は、ミュージカル劇場のステージで自分の声を見つけた",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR2R5UHQzR0VzcHVubEY3emhhaGx3eGU1c0MwaExPYkFYc2hGN2RscDhLRzNqSjhiU1VERjJjVlBCQzMtNFplTW5XNldrVFlicU90MmZpQjJvVzF5dW53dWtIV091YlZTQXB0WndXNmF0VFBjVGk3R2lNWTdydlFPWlY5RkswVkQ4ZWpKd1o1QVZQeFBzQlZIWXZxQjBtQmRHd1Bz?oc=5",
-    "publishedAt": "2026-07-25T07:00:00Z",
-    "sourceName": "CNA",
-    "sourceURL": "https://www.channelnewsasia.com",
-    "category": "medical"
+    "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUXpQVzNFVnpNTkVwUzd4OEZaX0w5UUZYdk02MUFxV2V2RUY5cGJQQWVPYzVHeFU1ekh1Z1ZtbGJ1VmJ0WUZSYzVIZFJHWmNpdHh3dkhBdzNnbEh1d2tIU3BzNWx3eWxlaHpxSGVUQnc0N2FOclFyZ2c4RzA4LXdyQXZROThnZU1ieW0xUERDeURObEtRdmljX0dZSHNXaXNyQTZLZUgxbjdZamlXR1dXVTcwUHcxanFM?oc=5",
+    "title": "スイスの補聴器専門企業ソノヴァが、AIを搭載した新製品を投入する。",
+    "summary": "スイスの補聴器専門企業ソノヴァが、AIを搭載した新製品を投入する。",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUXpQVzNFVnpNTkVwUzd4OEZaX0w5UUZYdk02MUFxV2V2RUY5cGJQQWVPYzVHeFU1ekh1Z1ZtbGJ1VmJ0WUZSYzVIZFJHWmNpdHh3dkhBdzNnbEh1d2tIU3BzNWx3eWxlaHpxSGVUQnc0N2FOclFyZ2c4RzA4LXdyQXZROThnZU1ieW0xUERDeURObEtRdmljX0dZSHNXaXNyQTZLZUgxbjdZamlXR1dXVTcwUHcxanFM?oc=5",
+    "publishedAt": "2026-08-24T07:00:00Z",
+    "sourceName": "SWI swissinfo.ch",
+    "sourceURL": "https://www.swissinfo.ch",
+    "category": "technology"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2dBaGdiM0hxZHpuU0ZWc0ZoLUlsSkZsandfM0Y2d1hZR2VoZTNYdEJNbnNySVY1VERpUGxUMmI2b3l2Zl9OcFBCTzN0N0dzLTFLYzhKOUo5R1R3YkNzUEpnSXNtNXppY1lwQUNldnhqWGR5Ml8ycGNVa3A3UHlhTVhZczJPMFpGaWkzbVR2MWVWRDBUb3FrMWwzT1RQQmFtZ3p4cWhyV09oQQ?oc=5",
@@ -5090,14 +5060,14 @@
     "category": "sports"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LOGN3TnRQeGxjNnZmaVhCMFVlU2oteHVHeWx1aDRINW5WaHJEV1R6Y1ZaQ1VBNkhPMkVnR0VTcEtZSm5KTlp5aTdKMHI0a0ljczVEcFpDcWVFUQ?oc=5",
-    "title": "デボン手話グループが農村部の孤立と闘うために設立",
-    "summary": "デボン手話グループが農村部の孤立と闘うために設立",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LOGN3TnRQeGxjNnZmaVhCMFVlU2oteHVHeWx1aDRINW5WaHJEV1R6Y1ZaQ1VBNkhPMkVnR0VTcEtZSm5KTlp5aTdKMHI0a0ljczVEcFpDcWVFUQ?oc=5",
-    "publishedAt": "2026-07-21T07:00:00Z",
+    "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XS1lybFZ5OEFRaUhHWnNoOHFyV1NmTzg4elFiNDhHSWZ3c29QZmxNWkNocl9nbGFyLVNkb1FldkZuRXM0aG4wdmdwM0xvUUQyUXR5NDZLX1RIUQ?oc=5",
+    "title": "BTSスターV、ライブ配信中に難聴との戦いを明かす",
+    "summary": "BTSスターV、ライブ配信中に難聴との戦いを明かす",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XS1lybFZ5OEFRaUhHWnNoOHFyV1NmTzg4elFiNDhHSWZ3c29QZmxNWkNocl9nbGFyLVNkb1FldkZuRXM0aG4wdmdwM0xvUUQyUXR5NDZLX1RIUQ?oc=5",
+    "publishedAt": "2026-08-13T07:00:00Z",
     "sourceName": "BBC",
     "sourceURL": "https://www.bbc.com",
-    "category": "accessibility"
+    "category": "medical"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2RaNVhndXhld19IcldGMFNlZFJEejRhUC1ZMmdPQU1reV8xZnFOS2hpUUZsbUkyU09JaDBnUEszWUJJekxieW9lbTNSdlNMTGZaNHJrTDUwbUNtZ0dmOEw0cUlSUUtkQ1dKekhZSDhtN3BIZUExR2dBeUpYUk5xLS1SVzBBXzg1NW1nTVJwUzhib00xRTR2ZVdpbS0wdF9C?oc=5",
@@ -5140,14 +5110,14 @@
     "category": "sports"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZXRkemp4YUdSRzBHbEJiUF9VcFd4dG04N202MUlZaUFEb0tCZTdEZUQxb2hOVVpmMFVMYVY3ZFFWdjR5U0NRWW11WjVrNHEzUEs0X2NvSUVNQ0tISjhHdnR0MFNCT2QyZWNqdjF4UThrUzhVQ2M5SzFyRUcydU0xaXdXbTk0dm1mMlE3akNiTlFuc3lHRlEwdm40VEdBekE5X1BWVThDMTN2T0QwV2IyeEJieDVUbWIzZ1N1TXBqTHRmQ1plbW16SXZPdHgtSG55eFhYQkJqaHlzUVE0a25hbFZzUG11WlBZNHl4RGVFUHRJYW9tRHRxamtIbEFZV09IZ3FPQ3JVdUbSAZcCQVVfeXFMTVBqT2xlanE0UHA0RnlpMWFGWkdCQmYzNFJ2Z2s0Tkx2dE84T0tQTG1sTE1RUDVRZjZLeExqQThVWTNubmtrMWxxUEJ0Tnk1LVJQQ3V1aENSSHk1ZnRUWFNsRnZ4T0duRE9ERGJXdzhPd3ByRjM3aXNrUlQyQ2NCUXRZeVdFd21BREhZdEh2R2MzNEdHMzg0dkdEXzRkWTF5ZGVFSEszS015eUlINFY2T0dJdUFQZk1vSUF6eC1zOXA0QUYxdm1helZ5TW4zOXYyTzdEUFh4OEJIYy1UcHZ4T25SNl8zRFhlR1AwNTBkd0RhOFR0MVZqN01xTUZiMFBGZGotbnI4bjdweXRKUDM1SlA2NFQ4UzZz?oc=5",
-    "title": "ルーラ氏が立ち上げ、右派がターゲットにしているプログラムを称賛した後、ミシェルさんは、聴覚障害者の議題はイデオロギーを超えたものであると語る",
-    "summary": "ルーラ氏が立ち上げ、右派がターゲットにしているプログラムを称賛した後、ミシェルさんは、聴覚障害者の議題はイデオロギーを超えたものであると語る",
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZXRkemp4YUdSRzBHbEJiUF9VcFd4dG04N202MUlZaUFEb0tCZTdEZUQxb2hOVVpmMFVMYVY3ZFFWdjR5U0NRWW11WjVrNHEzUEs0X2NvSUVNQ0tISjhHdnR0MFNCT2QyZWNqdjF4UThrUzhVQ2M5SzFyRUcydU0xaXdXbTk0dm1mMlE3akNiTlFuc3lHRlEwdm40VEdBekE5X1BWVThDMTN2T0QwV2IyeEJieDVUbWIzZ1N1TXBqTHRmQ1plbW16SXZPdHgtSG55eFhYQkJqaHlzUVE0a25hbFZzUG11WlBZNHl4RGVFUHRJYW9tRHRxamtIbEFZV09IZ3FPQ3JVdUbSAZcCQVVfeXFMTVBqT2xlanE0UHA0RnlpMWFGWkdCQmYzNFJ2Z2s0Tkx2dE84T0tQTG1sTE1RUDVRZjZLeExqQThVWTNubmtrMWxxUEJ0Tnk1LVJQQ3V1aENSSHk1ZnRUWFNsRnZ4T0duRE9ERGJXdzhPd3ByRjM3aXNrUlQyQ2NCUXRZeVdFd21BREhZdEh2R2MzNEdHMzg0dkdEXzRkWTF5ZGVFSEszS015eUlINFY2T0dJdUFQZk1vSUF6eC1zOXA0QUYxdm1helZ5TW4zOXYyTzdEUFh4OEJIYy1UcHZ4T25SNl8zRFhlR1AwNTBkd0RhOFR0MVZqN01xTUZiMFBGZGotbnI4bjdweXRKUDM1SlA2NFQ4UzZz?oc=5",
-    "publishedAt": "2026-07-05T07:00:00Z",
-    "sourceName": "O GLOBO",
-    "sourceURL": "https://oglobo.globo.com",
-    "category": "policy"
+    "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcDNVQ0pOWnlKRW15dUdReEk3SUpMVW5CbDNmTnAzRThQYmxRbmRTVGg1Wnl2WmFmOXBmUHhxUXRONnpjZktZblJoT1FyX3NRMUdZTUYzd2cycTRrc3VxMHl2ZHZhLU1CY3gzWUlOTElZY1VtMGM3VGRIaUllbFVKUk5xZVYzcG5UREVNSlYzRDVjcjBnazhzZm9SWWhYWkJsdzcxeGhJOG51aG8?oc=5",
+    "title": "BTSのメンバーが難聴の治療を受けていることを明かし、兵役中に症状が悪化したと語りました。",
+    "summary": "BTSのメンバーが難聴の治療を受けていることを明かし、兵役中に症状が悪化したと語りました。",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcDNVQ0pOWnlKRW15dUdReEk3SUpMVW5CbDNmTnAzRThQYmxRbmRTVGg1Wnl2WmFmOXBmUHhxUXRONnpjZktZblJoT1FyX3NRMUdZTUYzd2cycTRrc3VxMHl2ZHZhLU1CY3gzWUlOTElZY1VtMGM3VGRIaUllbFVKUk5xZVYzcG5UREVNSlYzRDVjcjBnazhzZm9SWWhYWkJsdzcxeGhJOG51aG8?oc=5",
+    "publishedAt": "2026-08-13T07:00:00Z",
+    "sourceName": "The Independent",
+    "sourceURL": "https://www.independent.co.uk",
+    "category": "medical"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWNIOEtBeVNkSG5JNUh2b1Q3c1Z6THFQOTNkYTdTS09mdWNaRkYyOG9HdmlTamJldHlXX0FlT3FtUVJodUI2blJhbEJkRGcxZnpxaWp2RjVzbUJqU0dSbzhlT3hYbkgxSUpyREpVanVTUnE3UV9FRzYtdURYTnJkdjRHS1hwTndybmYwSFRBU1hSMHpfRFlQNGpCNENaUW1qS2hiOXg0RWZwdzFnVDFr?oc=5",
@@ -5180,14 +5150,14 @@
     "category": "accessibility"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHBvRVdMTUdnUVliQUVScnpjenlfWVJxalRtYVpiUzRVdWwwdkc4bTBiRTBtNS1ocndzN0pVdTJOZFZVOVVvWG8zZFNVTTRRdEF6UWZVS1pOd0FHQ1Y2cEFHNVIwbWlNaG42TmlVRTdyZlNaTF9fWHZrM0pZMUlXSXY5allfWE9taGg2Vk1JWXZKT0dtQlA0MzdiLUhPaEtoNGFBcTJ1RkI?oc=5",
-    "title": "音声を手話に変換するAIロボットが紹介されている。",
-    "summary": "音声を手話に変換するAIロボットが紹介されている。",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHBvRVdMTUdnUVliQUVScnpjenlfWVJxalRtYVpiUzRVdWwwdkc4bTBiRTBtNS1ocndzN0pVdTJOZFZVOVVvWG8zZFNVTTRRdEF6UWZVS1pOd0FHQ1Y2cEFHNVIwbWlNaG42TmlVRTdyZlNaTF9fWHZrM0pZMUlXSXY5allfWE9taGg2Vk1JWXZKT0dtQlA0MzdiLUhPaEtoNGFBcTJ1RkI?oc=5",
-    "publishedAt": "2026-06-16T07:00:00Z",
-    "sourceName": "Daily Nation",
-    "sourceURL": "https://nation.africa",
-    "category": "accessibility"
+    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR2R5UHQzR0VzcHVubEY3emhhaGx3eGU1c0MwaExPYkFYc2hGN2RscDhLRzNqSjhiU1VERjJjVlBCQzMtNFplTW5XNldrVFlicU90MmZpQjJvVzF5dW53dWtIV091YlZTQXB0WndXNmF0VFBjVGk3R2lNWTdydlFPWlY5RkswVkQ4ZWpKd1o1QVZQeFBzQlZIWXZxQjBtQmRHd1Bz?oc=5",
+    "title": "生まれつき難聴を抱えていた彼女は、ミュージカル劇場のステージで自分の声を見つけた",
+    "summary": "生まれつき難聴を抱えていた彼女は、ミュージカル劇場のステージで自分の声を見つけた",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR2R5UHQzR0VzcHVubEY3emhhaGx3eGU1c0MwaExPYkFYc2hGN2RscDhLRzNqSjhiU1VERjJjVlBCQzMtNFplTW5XNldrVFlicU90MmZpQjJvVzF5dW53dWtIV091YlZTQXB0WndXNmF0VFBjVGk3R2lNWTdydlFPWlY5RkswVkQ4ZWpKd1o1QVZQeFBzQlZIWXZxQjBtQmRHd1Bz?oc=5",
+    "publishedAt": "2026-07-25T07:00:00Z",
+    "sourceName": "CNA",
+    "sourceURL": "https://www.channelnewsasia.com",
+    "category": "medical"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeWhxQk1hZUZ3NlVKRGlqZFRlcDRkNWQ3ZnFJWVM5bHdxVDktQzM5WUhRbGJCWnh2VTk0WVZEVThhbjVrYm5HMXgzSVBuc2N4ckhZZTNYcjA4RjVTVl92cnVSeTM1OTV5cWhkSHhCRWVvZ3RVUlRsUkg4UEhacld6dDlYUTRlMmQ2UUpuNFQ0TXNWTS1DZDVJcUdqUTdBcWtSYkhENklvbUtKenhnVXlfa2FMZzNySWxONm5vM21RNVFpRElmZ2VMX0FLVExzWG95RVFXUVo0R0N6LXQ2?oc=5",
@@ -5220,14 +5190,14 @@
     "category": "medical"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLXBDbEl4Q1RueUNkdTVJWXlUMTNUMUdUMlVMVmpQUllUSkl5M2JjR2hOOXpTR2h3anlEUGhIODlYTWU2bnc5RTZMcGhBNmhKWnBnb0hrZVFjSHgtVUllby1WRllhSVJkdVl4NTFZa1NYaW5lTVl4QXM2V1dMU2djWlFiUGE1UGpnUTZUZXYwMWJUMlVHSl92akw3a0N4STRYaFVFOS1DbHFmcG1ubFhtaThCa0lYODI2OUotRklBSlBYVk5FYlYwTE83YXliYksxQ0x0d050VllaRk82bkgwYkxoaFVnVlF5SVg4?oc=5",
-    "title": "ジェイソン・ウーラットさんが、難聴を経て歌う喜びを見つけ、ミュージカル『ライオン・キング Jr.』でソロを務めた。",
-    "summary": "ジェイソン・ウーラットさんが、難聴を経て歌う喜びを見つけ、ミュージカル『ライオン・キング Jr.』でソロを務めた。",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLXBDbEl4Q1RueUNkdTVJWXlUMTNUMUdUMlVMVmpQUllUSkl5M2JjR2hOOXpTR2h3anlEUGhIODlYTWU2bnc5RTZMcGhBNmhKWnBnb0hrZVFjSHgtVUllby1WRllhSVJkdVl4NTFZa1NYaW5lTVl4QXM2V1dMU2djWlFiUGE1UGpnUTZUZXYwMWJUMlVHSl92akw3a0N4STRYaFVFOS1DbHFmcG1ubFhtaThCa0lYODI2OUotRklBSlBYVk5FYlYwTE83YXliYksxQ0x0d050VllaRk82bkgwYkxoaFVnVlF5SVg4?oc=5",
-    "publishedAt": "2026-06-16T07:00:00Z",
-    "sourceName": "News24",
-    "sourceURL": "https://www.news24.com",
-    "category": "medical"
+    "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LOGN3TnRQeGxjNnZmaVhCMFVlU2oteHVHeWx1aDRINW5WaHJEV1R6Y1ZaQ1VBNkhPMkVnR0VTcEtZSm5KTlp5aTdKMHI0a0ljczVEcFpDcWVFUQ?oc=5",
+    "title": "デボン手話グループが農村部の孤立と闘うために設立",
+    "summary": "デボン手話グループが農村部の孤立と闘うために設立",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LOGN3TnRQeGxjNnZmaVhCMFVlU2oteHVHeWx1aDRINW5WaHJEV1R6Y1ZaQ1VBNkhPMkVnR0VTcEtZSm5KTlp5aTdKMHI0a0ljczVEcFpDcWVFUQ?oc=5",
+    "publishedAt": "2026-07-21T07:00:00Z",
+    "sourceName": "BBC",
+    "sourceURL": "https://www.bbc.com",
+    "category": "accessibility"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmVCbk9FVnNKS1ZUMkI4aWJ2dEQyUkQwelk2bUlfc1FUdGhFZGtZa1hKY3BMQTF0MGxvbjFiSlU2MkdsSVdOcmU2S2JTakM1c0lPNHB6d1dJTGhUdmRUWEZHSFRUamx3VWJZQmhHYlFmRVlvXy0ya0NreXhKR3Y1YmlReUlQS2FwTUh0MDB4RzYzeVIyUFhUMXRtay14bnVTcHIzd0pBcjJSUQ?oc=5",
@@ -5260,14 +5230,14 @@
     "category": "education"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbVVQY0R2MWNPVlVYbUtGT3p0TjlDQTVqVV80NjVYQUJ5RkxZak41U3l5S1BZS280bngwX3NNalhUVXpoNWhfaDNORHZ5Xzh4NmNQYkY2ZGdadFR1Smppb2ZxZ0lvcGVPdTV5X0FHemV2SFJGYnFLSmdrZjBjc2xTZFNQSXFGZlR2QV82Wkg0d29rMFM4R2t6ckt1aWVvZWo4WDVhdzRPdl9WNGczN2p4MWNhd2ZwTEI1R3dr?oc=5",
-    "title": "STEM 科目を手話で教えるロボットを訓練する Norah Kimathi 氏を紹介します",
-    "summary": "STEM 科目を手話で教えるロボットを訓練する Norah Kimathi 氏を紹介します",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbVVQY0R2MWNPVlVYbUtGT3p0TjlDQTVqVV80NjVYQUJ5RkxZak41U3l5S1BZS280bngwX3NNalhUVXpoNWhfaDNORHZ5Xzh4NmNQYkY2ZGdadFR1Smppb2ZxZ0lvcGVPdTV5X0FHemV2SFJGYnFLSmdrZjBjc2xTZFNQSXFGZlR2QV82Wkg0d29rMFM4R2t6ckt1aWVvZWo4WDVhdzRPdl9WNGczN2p4MWNhd2ZwTEI1R3dr?oc=5",
-    "publishedAt": "2026-06-12T07:00:00Z",
-    "sourceName": "Daily Nation",
-    "sourceURL": "https://nation.africa",
-    "category": "accessibility"
+    "id": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZXRkemp4YUdSRzBHbEJiUF9VcFd4dG04N202MUlZaUFEb0tCZTdEZUQxb2hOVVpmMFVMYVY3ZFFWdjR5U0NRWW11WjVrNHEzUEs0X2NvSUVNQ0tISjhHdnR0MFNCT2QyZWNqdjF4UThrUzhVQ2M5SzFyRUcydU0xaXdXbTk0dm1mMlE3akNiTlFuc3lHRlEwdm40VEdBekE5X1BWVThDMTN2T0QwV2IyeEJieDVUbWIzZ1N1TXBqTHRmQ1plbW16SXZPdHgtSG55eFhYQkJqaHlzUVE0a25hbFZzUG11WlBZNHl4RGVFUHRJYW9tRHRxamtIbEFZV09IZ3FPQ3JVdUbSAZcCQVVfeXFMTVBqT2xlanE0UHA0RnlpMWFGWkdCQmYzNFJ2Z2s0Tkx2dE84T0tQTG1sTE1RUDVRZjZLeExqQThVWTNubmtrMWxxUEJ0Tnk1LVJQQ3V1aENSSHk1ZnRUWFNsRnZ4T0duRE9ERGJXdzhPd3ByRjM3aXNrUlQyQ2NCUXRZeVdFd21BREhZdEh2R2MzNEdHMzg0dkdEXzRkWTF5ZGVFSEszS015eUlINFY2T0dJdUFQZk1vSUF6eC1zOXA0QUYxdm1helZ5TW4zOXYyTzdEUFh4OEJIYy1UcHZ4T25SNl8zRFhlR1AwNTBkd0RhOFR0MVZqN01xTUZiMFBGZGotbnI4bjdweXRKUDM1SlA2NFQ4UzZz?oc=5",
+    "title": "ルーラ氏が立ち上げ、右派がターゲットにしているプログラムを称賛した後、ミシェルさんは、聴覚障害者の議題はイデオロギーを超えたものであると語る",
+    "summary": "ルーラ氏が立ち上げ、右派がターゲットにしているプログラムを称賛した後、ミシェルさんは、聴覚障害者の議題はイデオロギーを超えたものであると語る",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZXRkemp4YUdSRzBHbEJiUF9VcFd4dG04N202MUlZaUFEb0tCZTdEZUQxb2hOVVpmMFVMYVY3ZFFWdjR5U0NRWW11WjVrNHEzUEs0X2NvSUVNQ0tISjhHdnR0MFNCT2QyZWNqdjF4UThrUzhVQ2M5SzFyRUcydU0xaXdXbTk0dm1mMlE3akNiTlFuc3lHRlEwdm40VEdBekE5X1BWVThDMTN2T0QwV2IyeEJieDVUbWIzZ1N1TXBqTHRmQ1plbW16SXZPdHgtSG55eFhYQkJqaHlzUVE0a25hbFZzUG11WlBZNHl4RGVFUHRJYW9tRHRxamtIbEFZV09IZ3FPQ3JVdUbSAZcCQVVfeXFMTVBqT2xlanE0UHA0RnlpMWFGWkdCQmYzNFJ2Z2s0Tkx2dE84T0tQTG1sTE1RUDVRZjZLeExqQThVWTNubmtrMWxxUEJ0Tnk1LVJQQ3V1aENSSHk1ZnRUWFNsRnZ4T0duRE9ERGJXdzhPd3ByRjM3aXNrUlQyQ2NCUXRZeVdFd21BREhZdEh2R2MzNEdHMzg0dkdEXzRkWTF5ZGVFSEszS015eUlINFY2T0dJdUFQZk1vSUF6eC1zOXA0QUYxdm1helZ5TW4zOXYyTzdEUFh4OEJIYy1UcHZ4T25SNl8zRFhlR1AwNTBkd0RhOFR0MVZqN01xTUZiMFBGZGotbnI4bjdweXRKUDM1SlA2NFQ4UzZz?oc=5",
+    "publishedAt": "2026-07-05T07:00:00Z",
+    "sourceName": "O GLOBO",
+    "sourceURL": "https://oglobo.globo.com",
+    "category": "policy"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTmFBVkpqWG5TTDVpNjFPVnlSbXRfODE3QWp3M29JMzBydDdGVlR6Q0N3SHZ4WDVfMVQtTkRmQlBQMlp3SzVsQWcyY09fRmh3TTNqWWF2WkhkY0hSaVFwYy1tbkVTU09adVBCRXN5R2dLcHJESmpoMXdLU3hZY3JLQU5qUzd3QlJOZHp3c2hfbVlpZUkyX0NRdVdSd1czVEItLXAyb25GSURRUlBNeWdNR0RpbHYzTmRQQmNXRGxQYw?oc=5",
@@ -5300,14 +5270,14 @@
     "category": "accessibility"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWlU5YXJjUzhpajhZUGlHQURMTExfS2x3NDNDRVMtMUF0VXJ4RmJXSVFVQ01QQ1ZrMDdDZllKNGhJVWNEc1B3bkFkb3ZHaHRra0xtQ3FWT1J6M0FIS0JsVTUwVjdicTNDdWJJZUs3MUd1UlJjSDhZakFoZXM0WDkxM2VfNW1naGRNWmM5TmRwamYxUG5VQU1ZTXBSQlBsb25XREtuUm5EWDhSVWJxOWNqZWZWS2UwMnBSZVJGLVo2VWpUdDFjT0VsSWdoYWpPZlFWbkxjNi1CZ0lyQVl3UllR?oc=5",
-    "title": "聴覚障害者を雇用するこのコーヒーショップは、10年で50万時間に到達し、英国にも広がりました。",
-    "summary": "聴覚障害者を雇用するこのコーヒーショップは、10年で50万時間に到達し、英国にも広がりました。",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWlU5YXJjUzhpajhZUGlHQURMTExfS2x3NDNDRVMtMUF0VXJ4RmJXSVFVQ01QQ1ZrMDdDZllKNGhJVWNEc1B3bkFkb3ZHaHRra0xtQ3FWT1J6M0FIS0JsVTUwVjdicTNDdWJJZUs3MUd1UlJjSDhZakFoZXM0WDkxM2VfNW1naGRNWmM5TmRwamYxUG5VQU1ZTXBSQlBsb25XREtuUm5EWDhSVWJxOWNqZWZWS2UwMnBSZVJGLVo2VWpUdDFjT0VsSWdoYWpPZlFWbkxjNi1CZ0lyQVl3UllR?oc=5",
-    "publishedAt": "2026-06-11T07:00:00Z",
-    "sourceName": "News24",
-    "sourceURL": "https://www.news24.com",
-    "category": "culture"
+    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHBvRVdMTUdnUVliQUVScnpjenlfWVJxalRtYVpiUzRVdWwwdkc4bTBiRTBtNS1ocndzN0pVdTJOZFZVOVVvWG8zZFNVTTRRdEF6UWZVS1pOd0FHQ1Y2cEFHNVIwbWlNaG42TmlVRTdyZlNaTF9fWHZrM0pZMUlXSXY5allfWE9taGg2Vk1JWXZKT0dtQlA0MzdiLUhPaEtoNGFBcTJ1RkI?oc=5",
+    "title": "音声を手話に変換するAIロボットが紹介されている。",
+    "summary": "音声を手話に変換するAIロボットが紹介されている。",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHBvRVdMTUdnUVliQUVScnpjenlfWVJxalRtYVpiUzRVdWwwdkc4bTBiRTBtNS1ocndzN0pVdTJOZFZVOVVvWG8zZFNVTTRRdEF6UWZVS1pOd0FHQ1Y2cEFHNVIwbWlNaG42TmlVRTdyZlNaTF9fWHZrM0pZMUlXSXY5allfWE9taGg2Vk1JWXZKT0dtQlA0MzdiLUhPaEtoNGFBcTJ1RkI?oc=5",
+    "publishedAt": "2026-06-16T07:00:00Z",
+    "sourceName": "Daily Nation",
+    "sourceURL": "https://nation.africa",
+    "category": "accessibility"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMkdaVllKWVBlby1oV2F2THROVnZJVmRzUkhZRjQzUVFxV2dSM0xkWF8xbmZ0SUg3VXVtak5ubEpUM2VHMTFIbGRnZE5UV2RvcUJVRG5lakYzR2xKdmFWVDdRMnpSSndCc1FadkNURW9iaDlaVjgwSkRFVFpjRG81Um5MOXZkTXI1aEFVdHZucjVhS2pjVmM3Y2VGWGt3NEFVejZJTHJhTjQ3Q0k?oc=5",
@@ -5330,14 +5300,14 @@
     "category": "culture"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBudzl3WVh6NTNfOXRka3dFOEVmXy1FaU10T0ZOZXBSUjM0MU91QmRYTmh1dkdJbGkyRFpKaHRGNExIU2pqeVRnRS1xNTdIZm9NTjNjc2d5X3UtcUxLeFNwMlNwX1MydnYyVUpGRDVURGtRZmNFd0NkMnRCVjI?oc=5",
-    "title": "沈黙の愛：聴覚障害のある子供たちを一人で育てるケニアの女性たち",
-    "summary": "沈黙の愛：聴覚障害のある子供たちを一人で育てるケニアの女性たち",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBudzl3WVh6NTNfOXRka3dFOEVmXy1FaU10T0ZOZXBSUjM0MU91QmRYTmh1dkdJbGkyRFpKaHRGNExIU2pqeVRnRS1xNTdIZm9NTjNjc2d5X3UtcUxLeFNwMlNwX1MydnYyVUpGRDVURGtRZmNFd0NkMnRCVjI?oc=5",
-    "publishedAt": "2026-06-05T07:00:00Z",
-    "sourceName": "Daily Nation",
-    "sourceURL": "https://nation.africa",
-    "category": "education"
+    "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLXBDbEl4Q1RueUNkdTVJWXlUMTNUMUdUMlVMVmpQUllUSkl5M2JjR2hOOXpTR2h3anlEUGhIODlYTWU2bnc5RTZMcGhBNmhKWnBnb0hrZVFjSHgtVUllby1WRllhSVJkdVl4NTFZa1NYaW5lTVl4QXM2V1dMU2djWlFiUGE1UGpnUTZUZXYwMWJUMlVHSl92akw3a0N4STRYaFVFOS1DbHFmcG1ubFhtaThCa0lYODI2OUotRklBSlBYVk5FYlYwTE83YXliYksxQ0x0d050VllaRk82bkgwYkxoaFVnVlF5SVg4?oc=5",
+    "title": "ジェイソン・ウーラットさんが、難聴を経て歌う喜びを見つけ、ミュージカル『ライオン・キング Jr.』でソロを務めた。",
+    "summary": "ジェイソン・ウーラットさんが、難聴を経て歌う喜びを見つけ、ミュージカル『ライオン・キング Jr.』でソロを務めた。",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLXBDbEl4Q1RueUNkdTVJWXlUMTNUMUdUMlVMVmpQUllUSkl5M2JjR2hOOXpTR2h3anlEUGhIODlYTWU2bnc5RTZMcGhBNmhKWnBnb0hrZVFjSHgtVUllby1WRllhSVJkdVl4NTFZa1NYaW5lTVl4QXM2V1dMU2djWlFiUGE1UGpnUTZUZXYwMWJUMlVHSl92akw3a0N4STRYaFVFOS1DbHFmcG1ubFhtaThCa0lYODI2OUotRklBSlBYVk5FYlYwTE83YXliYksxQ0x0d050VllaRk82bkgwYkxoaFVnVlF5SVg4?oc=5",
+    "publishedAt": "2026-06-16T07:00:00Z",
+    "sourceName": "News24",
+    "sourceURL": "https://www.news24.com",
+    "category": "medical"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOHpMUk1ZTDlpN25lM19iem04bnQ3c19ZWGVNQ1pod3poWUNtQUZQVHZzcW1GZm5sY2pEZmR5NE52d29iZXdjM2QzNFhBQ2VzRzRUUmt2N3dQSmVTTkdIaEw5RmlPdklMdV9tZ2czYlRGWkxwMWJQWkJOVXk3Y2xnUE1OU3VXWS1UV0ladF96b3cxd3lscHhzY25SY1FkNTFPelg2UW9pNWwyZXg5RWxHSFhR?oc=5",
@@ -5360,11 +5330,11 @@
     "category": "accessibility"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTHAwWl9uRVNmR2R2NUpLS2NtZEpQRDktWnNQaGtaOTNHQUgyc1FNZHlwVTh1NzREcnRpa1ppS3JHSGc3bjBBMzZrbTdPbjl2TmxpbHNjQURpS0ZtTE1zVUNYYzg0S1NPMU1BZkloMXJCQk1pWF84bEtRYmRLTUFkc1BUOHNQamwxTFpMRk1TWHliN3hDOG1jdi16UElDUQ?oc=5",
-    "title": "ナクルMCAが手話通訳者雇用の動議を可決",
-    "summary": "ナクルMCAが手話通訳者雇用の動議を可決",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTHAwWl9uRVNmR2R2NUpLS2NtZEpQRDktWnNQaGtaOTNHQUgyc1FNZHlwVTh1NzREcnRpa1ppS3JHSGc3bjBBMzZrbTdPbjl2TmxpbHNjQURpS0ZtTE1zVUNYYzg0S1NPMU1BZkloMXJCQk1pWF84bEtRYmRLTUFkc1BUOHNQamwxTFpMRk1TWHliN3hDOG1jdi16UElDUQ?oc=5",
-    "publishedAt": "2026-06-05T07:00:00Z",
+    "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbVVQY0R2MWNPVlVYbUtGT3p0TjlDQTVqVV80NjVYQUJ5RkxZak41U3l5S1BZS280bngwX3NNalhUVXpoNWhfaDNORHZ5Xzh4NmNQYkY2ZGdadFR1Smppb2ZxZ0lvcGVPdTV5X0FHemV2SFJGYnFLSmdrZjBjc2xTZFNQSXFGZlR2QV82Wkg0d29rMFM4R2t6ckt1aWVvZWo4WDVhdzRPdl9WNGczN2p4MWNhd2ZwTEI1R3dr?oc=5",
+    "title": "STEM 科目を手話で教えるロボットを訓練する Norah Kimathi 氏を紹介します",
+    "summary": "STEM 科目を手話で教えるロボットを訓練する Norah Kimathi 氏を紹介します",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbVVQY0R2MWNPVlVYbUtGT3p0TjlDQTVqVV80NjVYQUJ5RkxZak41U3l5S1BZS280bngwX3NNalhUVXpoNWhfaDNORHZ5Xzh4NmNQYkY2ZGdadFR1Smppb2ZxZ0lvcGVPdTV5X0FHemV2SFJGYnFLSmdrZjBjc2xTZFNQSXFGZlR2QV82Wkg0d29rMFM4R2t6ckt1aWVvZWo4WDVhdzRPdl9WNGczN2p4MWNhd2ZwTEI1R3dr?oc=5",
+    "publishedAt": "2026-06-12T07:00:00Z",
     "sourceName": "Daily Nation",
     "sourceURL": "https://nation.africa",
     "category": "accessibility"
@@ -5390,14 +5360,14 @@
     "category": "culture"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEpMNWdqVjhjRHFHR09UOVU1NmFVS2ZIREdxNUx2eTAxczQwMDJqTnpSREVVaXdDUlJlT0ltLXBUMmlteHBGWDY2UV9sVXgtaU1zRmRGX21nQjROcTF1dkhLdWVUaURoTlYxckpkYUVDQjhyMWgxdnBFS0h0S2NvR05idzRqdFg2RGhpV1d2ekhiRVF3ZzlfU3lSc0ZEeGxydnRLWGZrX25fZw?oc=5",
-    "title": "IEBCは投票所に手話通訳を置くよう要請",
-    "summary": "IEBCは投票所に手話通訳を置くよう要請",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEpMNWdqVjhjRHFHR09UOVU1NmFVS2ZIREdxNUx2eTAxczQwMDJqTnpSREVVaXdDUlJlT0ltLXBUMmlteHBGWDY2UV9sVXgtaU1zRmRGX21nQjROcTF1dkhLdWVUaURoTlYxckpkYUVDQjhyMWgxdnBFS0h0S2NvR05idzRqdFg2RGhpV1d2ekhiRVF3ZzlfU3lSc0ZEeGxydnRLWGZrX25fZw?oc=5",
-    "publishedAt": "2026-06-05T07:00:00Z",
-    "sourceName": "Daily Nation",
-    "sourceURL": "https://nation.africa",
-    "category": "accessibility"
+    "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWlU5YXJjUzhpajhZUGlHQURMTExfS2x3NDNDRVMtMUF0VXJ4RmJXSVFVQ01QQ1ZrMDdDZllKNGhJVWNEc1B3bkFkb3ZHaHRra0xtQ3FWT1J6M0FIS0JsVTUwVjdicTNDdWJJZUs3MUd1UlJjSDhZakFoZXM0WDkxM2VfNW1naGRNWmM5TmRwamYxUG5VQU1ZTXBSQlBsb25XREtuUm5EWDhSVWJxOWNqZWZWS2UwMnBSZVJGLVo2VWpUdDFjT0VsSWdoYWpPZlFWbkxjNi1CZ0lyQVl3UllR?oc=5",
+    "title": "聴覚障害者を雇用するこのコーヒーショップは、10年で50万時間に到達し、英国にも広がりました。",
+    "summary": "聴覚障害者を雇用するこのコーヒーショップは、10年で50万時間に到達し、英国にも広がりました。",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWlU5YXJjUzhpajhZUGlHQURMTExfS2x3NDNDRVMtMUF0VXJ4RmJXSVFVQ01QQ1ZrMDdDZllKNGhJVWNEc1B3bkFkb3ZHaHRra0xtQ3FWT1J6M0FIS0JsVTUwVjdicTNDdWJJZUs3MUd1UlJjSDhZakFoZXM0WDkxM2VfNW1naGRNWmM5TmRwamYxUG5VQU1ZTXBSQlBsb25XREtuUm5EWDhSVWJxOWNqZWZWS2UwMnBSZVJGLVo2VWpUdDFjT0VsSWdoYWpPZlFWbkxjNi1CZ0lyQVl3UllR?oc=5",
+    "publishedAt": "2026-06-11T07:00:00Z",
+    "sourceName": "News24",
+    "sourceURL": "https://www.news24.com",
+    "category": "culture"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU0Jic1dDOWl5UDRzTEpIUkJYVmViaFJyRzNzd0w1QTV0TGZYWWZPTy1rR2dVa2ptaVBfV3ZOd1AzcVVCT2hKV0xnRTFjUnF1UXRoMHNXV2xaU3p5bFlVc0xRbkR6N0lxUWtzX0JtcVY2V0lJUHM1R291ZFltT0xOcXduZFhYNUlTUUFrLW5oZlZGT3NmWGdrcXhvTUJKQmNDN2hwQU5LdDVpZTA?oc=5",
@@ -5420,14 +5390,14 @@
     "category": "education"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdWVZbkx0OGRGNlhLb2djZGh6a3hVeklaakJCTjZ0YjVLSm5tUG9JVjJkd29qTkMwZ0pWQjQ1RVI3TktzekhEakxzMEdMZ1VYQk1USmlETFBOMUJDUU56aVY4S21TSE1fQzJ1anhzYjJhdDZzYnhQZzZvZC1vcVZwQUFJMU1fNnNZRGtQdW42Q1F3SU5uLVdpNVJRcXQ4MFJJSVV5cUdKRWxvUVI5MHhubDlULTJ4OWs?oc=5",
-    "title": "ジュディ・キフンバ: 家事手伝いから一流の手話通訳者へ",
-    "summary": "ジュディ・キフンバ: 家事手伝いから一流の手話通訳者へ",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdWVZbkx0OGRGNlhLb2djZGh6a3hVeklaakJCTjZ0YjVLSm5tUG9JVjJkd29qTkMwZ0pWQjQ1RVI3TktzekhEakxzMEdMZ1VYQk1USmlETFBOMUJDUU56aVY4S21TSE1fQzJ1anhzYjJhdDZzYnhQZzZvZC1vcVZwQUFJMU1fNnNZRGtQdW42Q1F3SU5uLVdpNVJRcXQ4MFJJSVV5cUdKRWxvUVI5MHhubDlULTJ4OWs?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBudzl3WVh6NTNfOXRka3dFOEVmXy1FaU10T0ZOZXBSUjM0MU91QmRYTmh1dkdJbGkyRFpKaHRGNExIU2pqeVRnRS1xNTdIZm9NTjNjc2d5X3UtcUxLeFNwMlNwX1MydnYyVUpGRDVURGtRZmNFd0NkMnRCVjI?oc=5",
+    "title": "沈黙の愛：聴覚障害のある子供たちを一人で育てるケニアの女性たち",
+    "summary": "沈黙の愛：聴覚障害のある子供たちを一人で育てるケニアの女性たち",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBudzl3WVh6NTNfOXRka3dFOEVmXy1FaU10T0ZOZXBSUjM0MU91QmRYTmh1dkdJbGkyRFpKaHRGNExIU2pqeVRnRS1xNTdIZm9NTjNjc2d5X3UtcUxLeFNwMlNwX1MydnYyVUpGRDVURGtRZmNFd0NkMnRCVjI?oc=5",
     "publishedAt": "2026-06-05T07:00:00Z",
     "sourceName": "Daily Nation",
     "sourceURL": "https://nation.africa",
-    "category": "accessibility"
+    "category": "education"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNVV4a3hacFY4Z09HaVc5RXJ4aHdicXR1dXlaQk5Ra29oYTJQWHVNNThNOFRuVm5rYVFrMGxtZWwyejNSc29RTHhfaEpFeXZfS3Y5WjJrZjlWZw?oc=5",
@@ -5440,14 +5410,14 @@
     "category": "policy"
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUFd2MDlLQm9lTVdySlp4M1F4aUcyVDZGOFNfVFI2QXItVUZmUkxhdkg4Sk1hcVBnRlF6VThRSTFwRmxad0RqSGhfeDhpYzUybkRudDR4RlhOdTNURFM1VG5Vb3gwZFhLMTFhMURUbHA0dWRmT19sX3ZVejZCeXF2VUdrQTVFRFNiZXpiXzktcXl3X2pubTQxeDkycU02QQ?oc=5",
-    "title": "ろう者のための学校がさらに必要",
-    "summary": "ろう者のための学校がさらに必要",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUFd2MDlLQm9lTVdySlp4M1F4aUcyVDZGOFNfVFI2QXItVUZmUkxhdkg4Sk1hcVBnRlF6VThRSTFwRmxad0RqSGhfeDhpYzUybkRudDR4RlhOdTNURFM1VG5Vb3gwZFhLMTFhMURUbHA0dWRmT19sX3ZVejZCeXF2VUdrQTVFRFNiZXpiXzktcXl3X2pubTQxeDkycU02QQ?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTHAwWl9uRVNmR2R2NUpLS2NtZEpQRDktWnNQaGtaOTNHQUgyc1FNZHlwVTh1NzREcnRpa1ppS3JHSGc3bjBBMzZrbTdPbjl2TmxpbHNjQURpS0ZtTE1zVUNYYzg0S1NPMU1BZkloMXJCQk1pWF84bEtRYmRLTUFkc1BUOHNQamwxTFpMRk1TWHliN3hDOG1jdi16UElDUQ?oc=5",
+    "title": "ナクルMCAが手話通訳者雇用の動議を可決",
+    "summary": "ナクルMCAが手話通訳者雇用の動議を可決",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTHAwWl9uRVNmR2R2NUpLS2NtZEpQRDktWnNQaGtaOTNHQUgyc1FNZHlwVTh1NzREcnRpa1ppS3JHSGc3bjBBMzZrbTdPbjl2TmxpbHNjQURpS0ZtTE1zVUNYYzg0S1NPMU1BZkloMXJCQk1pWF84bEtRYmRLTUFkc1BUOHNQamwxTFpMRk1TWHliN3hDOG1jdi16UElDUQ?oc=5",
     "publishedAt": "2026-06-05T07:00:00Z",
     "sourceName": "Daily Nation",
     "sourceURL": "https://nation.africa",
-    "category": "education"
+    "category": "accessibility"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWNMMk94TTlmRlBCWjZpbm12cnhjbXBOVEdla3gtZnJLSlY0bm51NldTRU9PcllfMUc1bTJEaExYcmplMHBnRmFKVDl6UHRpZFFUS01DV2w3U3NsMXcyZVk4Nkp3UmhEN08zcjJuWlgyb1JuUUJQbFdIRnJrNllFUHp3YVFxblc4cDZiR0RTZWZHNzVjUEhGdkpsaDJ2QzBfUTU4Qw?oc=5",
@@ -5458,6 +5428,36 @@
     "sourceName": "RTE.ie",
     "sourceURL": "https://www.rte.ie",
     "category": "accessibility"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEpMNWdqVjhjRHFHR09UOVU1NmFVS2ZIREdxNUx2eTAxczQwMDJqTnpSREVVaXdDUlJlT0ltLXBUMmlteHBGWDY2UV9sVXgtaU1zRmRGX21nQjROcTF1dkhLdWVUaURoTlYxckpkYUVDQjhyMWgxdnBFS0h0S2NvR05idzRqdFg2RGhpV1d2ekhiRVF3ZzlfU3lSc0ZEeGxydnRLWGZrX25fZw?oc=5",
+    "title": "IEBCは投票所に手話通訳を置くよう要請",
+    "summary": "IEBCは投票所に手話通訳を置くよう要請",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEpMNWdqVjhjRHFHR09UOVU1NmFVS2ZIREdxNUx2eTAxczQwMDJqTnpSREVVaXdDUlJlT0ltLXBUMmlteHBGWDY2UV9sVXgtaU1zRmRGX21nQjROcTF1dkhLdWVUaURoTlYxckpkYUVDQjhyMWgxdnBFS0h0S2NvR05idzRqdFg2RGhpV1d2ekhiRVF3ZzlfU3lSc0ZEeGxydnRLWGZrX25fZw?oc=5",
+    "publishedAt": "2026-06-05T07:00:00Z",
+    "sourceName": "Daily Nation",
+    "sourceURL": "https://nation.africa",
+    "category": "accessibility"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdWVZbkx0OGRGNlhLb2djZGh6a3hVeklaakJCTjZ0YjVLSm5tUG9JVjJkd29qTkMwZ0pWQjQ1RVI3TktzekhEakxzMEdMZ1VYQk1USmlETFBOMUJDUU56aVY4S21TSE1fQzJ1anhzYjJhdDZzYnhQZzZvZC1vcVZwQUFJMU1fNnNZRGtQdW42Q1F3SU5uLVdpNVJRcXQ4MFJJSVV5cUdKRWxvUVI5MHhubDlULTJ4OWs?oc=5",
+    "title": "ジュディ・キフンバ: 家事手伝いから一流の手話通訳者へ",
+    "summary": "ジュディ・キフンバ: 家事手伝いから一流の手話通訳者へ",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdWVZbkx0OGRGNlhLb2djZGh6a3hVeklaakJCTjZ0YjVLSm5tUG9JVjJkd29qTkMwZ0pWQjQ1RVI3TktzekhEakxzMEdMZ1VYQk1USmlETFBOMUJDUU56aVY4S21TSE1fQzJ1anhzYjJhdDZzYnhQZzZvZC1vcVZwQUFJMU1fNnNZRGtQdW42Q1F3SU5uLVdpNVJRcXQ4MFJJSVV5cUdKRWxvUVI5MHhubDlULTJ4OWs?oc=5",
+    "publishedAt": "2026-06-05T07:00:00Z",
+    "sourceName": "Daily Nation",
+    "sourceURL": "https://nation.africa",
+    "category": "accessibility"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUFd2MDlLQm9lTVdySlp4M1F4aUcyVDZGOFNfVFI2QXItVUZmUkxhdkg4Sk1hcVBnRlF6VThRSTFwRmxad0RqSGhfeDhpYzUybkRudDR4RlhOdTNURFM1VG5Vb3gwZFhLMTFhMURUbHA0dWRmT19sX3ZVejZCeXF2VUdrQTVFRFNiZXpiXzktcXl3X2pubTQxeDkycU02QQ?oc=5",
+    "title": "ろう者のための学校がさらに必要",
+    "summary": "ろう者のための学校がさらに必要",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUFd2MDlLQm9lTVdySlp4M1F4aUcyVDZGOFNfVFI2QXItVUZmUkxhdkg4Sk1hcVBnRlF6VThRSTFwRmxad0RqSGhfeDhpYzUybkRudDR4RlhOdTNURFM1VG5Vb3gwZFhLMTFhMURUbHA0dWRmT19sX3ZVejZCeXF2VUdrQTVFRFNiZXpiXzktcXl3X2pubTQxeDkycU02QQ?oc=5",
+    "publishedAt": "2026-06-05T07:00:00Z",
+    "sourceName": "Daily Nation",
+    "sourceURL": "https://nation.africa",
+    "category": "education"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUUYxLVN2aVl4UThEUTctNW9kV1RJeU5sVDVDVS1uMmE0a0NNSkNqS29jV01sRUFKUmJ0cmJLdnpJRTRJTEdyQmo0SHBlNGFQaG8yUzNkUEozYndfTHNiN3JZSzRPTzR0WWNkMkFTOGdIWmJMLWFlcmszZ19FazNJWFJQckg1ZEQ0emZEcXpERFdkcThSeTlSNF9nb2ZtclR2NlR4VEdBOXBNeDNFTEhvcXlhWXZXNG1xa2Rwek1yYm56M3FmQ1p3d1RGeTQ?oc=5",

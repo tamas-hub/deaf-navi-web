@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:27:24.134Z",
+  "generatedAt": "2026-12-28T09:14:10.262Z",
   "variant": "world",
   "count": 599,
   "regions": {
@@ -21,8 +21,8 @@
   },
   "quality": {
     "version": "world-v6",
-    "rawCount": 9,
-    "dedupedCount": 9,
+    "rawCount": 10,
+    "dedupedCount": 10,
     "selectedCount": 599,
     "maxArticles": 600,
     "minScore": 8,
@@ -75,9 +75,8 @@
         },
         {
           "sourceName": "Deafblind International",
-          "status": 304,
-          "accepted": 1,
-          "revalidated": true
+          "status": 200,
+          "accepted": 1
         },
         {
           "sourceName": "Deafblind UK",
@@ -96,63 +95,58 @@
         "configured": 324,
         "planned": 132,
         "deferred": 192,
-        "requested": 0,
-        "succeeded": 0,
+        "requested": 2,
+        "succeeded": 1,
         "empty": 0,
-        "failed": 0,
-        "rateLimited": 0,
-        "skipped": 132,
-        "accepted": 0,
+        "failed": 1,
+        "rateLimited": 1,
+        "skipped": 130,
+        "accepted": 1,
         "recent": {
           "planned": 36,
-          "succeeded": 0
+          "succeeded": 1
         },
-        "stopReason": "cooldown",
-        "retryAt": "2026-12-28T00:40:57.983Z",
+        "stopReason": "http-429",
+        "retryAt": "2026-12-28T09:44:08.441Z",
         "covered24h": 324,
         "warmingUp": true
       }
     },
-    "lastSuccessfulSearch": "2026-12-28T00:11:05.171Z",
+    "lastSuccessfulSearch": "2026-12-28T09:14:10.242Z",
     "regionMinArticles": 50,
     "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
     "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
     "japanesePostEdit": {
-      "checked": 1,
-      "updated": 1,
+      "checked": 0,
+      "updated": 0,
       "cached": 3,
-      "failed": 0,
-      "enabled": true,
       "sharing": {
-        "checked": 2,
+        "checked": 1,
         "manual": 0,
-        "automatic": 1,
+        "automatic": 0,
         "sensitive": 1,
         "source": 0,
         "review": 0,
         "account": 0
       },
-      "approved": 1,
       "skipped": 1,
-      "attemptsPerBatch": 1,
-      "stopReason": null,
-      "minCoverage": 0.85,
+      "failed": 0,
+      "enabled": true,
+      "stopReason": "exact-text-review-required",
       "fallback": {
-        "requested": 0,
-        "requests": 0,
-        "failures": 0,
-        "rateLimited": 0,
+        "requested": 1,
+        "requests": 1,
+        "failures": 1,
+        "rateLimited": 1,
         "circuitOpen": true,
-        "reason": "cooldown",
-        "retryAt": "2026-12-28T02:10:58.494Z",
-        "consecutiveLimits": 2,
+        "reason": "http-429",
+        "retryAt": "2026-12-28T13:14:08.735Z",
+        "consecutiveLimits": 4,
         "lastSuccessAt": null,
-        "deferred": 2
+        "deferred": 0
       },
       "reconciliationRequired": 0,
-      "retired": {
-        "publication-hold": 1
-      },
+      "retired": {},
       "pending": 1,
       "retainedPrevious": 589
     },
@@ -161,9 +155,9 @@
     "japanesePostEditFailOnLowCoverage": false,
     "japanesePostEditCoverage": 0.24040066777963273,
     "freshnessCounts": {
-      "last7d": 51,
-      "last30d": 328,
-      "last90d": 454
+      "last7d": 48,
+      "last30d": 325,
+      "last90d": 451
     },
     "regionCounts": {
       "middle_east_africa": 28,
@@ -204,7 +198,7 @@
       "에이블뉴스": 7,
       "SRF": 1,
       "한국철도일보": 2,
-      "صحيفة سبق الإلكترونية": 2,
+      "سبق": 1,
       "Howl.link": 1,
       "The Guardian Nigeria News": 2,
       "Municipalidad de San Rafael": 2,
@@ -225,39 +219,39 @@
       "The Independent": 10,
       "RTE.ie": 5,
       "Hearing Health Foundation": 2,
-      "천지일보": 1,
-      "Young Post": 2,
-      "데일리엔뉴스": 1,
       "Change.org": 1,
       "Radio France": 1,
       "公視新聞": 10,
       "magazine GEO": 1,
-      "SanDiegoVille": 2,
+      "천지일보": 1,
       "Madrid Informa": 1,
       "ADN Radio": 1,
       "Egypt Independent": 2,
-      "Anka Haber": 1,
+      "Young Post": 2,
       "La Cuarta": 2,
       "Sud Ouest": 1,
       "경남뉴스통신": 1,
-      "CNA": 7,
+      "데일리엔뉴스": 1,
       "EntrepreNerd": 1,
       "franceinfo": 3,
-      "El Tiempo": 1,
+      "CNA": 7,
+      "SanDiegoVille": 2,
       "Tiempo de San Juan": 1,
       "Diario de Ibiza": 1,
       "Yahoo Finance": 1,
-      "The Times of India": 5,
+      "Anka Haber": 1,
       "Novedades de Campeche": 1,
       "Periódico de Ibiza y Formentera": 1,
       "쿠키뉴스": 1,
       "Revista Caretas": 1,
       "Telecolore": 1,
-      "人間福報電子報": 1,
+      "El Tiempo": 1,
       "TheSuburban.com": 1,
       "Affaritaliani": 1,
-      "DPL News": 1,
+      "The Times of India": 5,
       "maville.com": 2,
+      "人間福報電子報": 1,
+      "DPL News": 1,
       "lanouvellerepublique.fr": 1,
       "Prefeitura de Santarém": 1,
       "Freie Presse": 1,
@@ -424,37 +418,37 @@
       "Handicap.fr": 2,
       "Servimedia": 1,
       "Oberhessische Presse": 1,
-      "Quimper Bretagne Occidentale": 1,
       "The Vibes": 1,
       "Agenzia Dire": 2,
       "W Radio": 1,
       "Ouragan.cd": 1,
-      "València Extra": 1,
       "Debate": 1,
       "Comitato Italiano Paralimpico": 1,
       "The Star": 1,
       "Modern Ghana": 1,
-      "Greenreport.it": 1,
+      "Quimper Bretagne Occidentale": 1,
       "C5N": 1,
       "전북도민일보": 1,
       "Punch Newspapers": 2,
       "El Espectador": 1,
       "Morocco World News": 1,
-      "三立新聞": 1,
+      "València Extra": 1,
       "EWTN News": 1,
       "The Age": 2,
+      "Greenreport.it": 1,
       "Quadratín Tabasco": 1,
       "South China Morning Post": 2,
-      "太報 TaiSounds": 1,
       "La Verdad de Tamaulipas": 1,
-      "鏡週刊Mirror Media": 1,
+      "三立新聞": 1,
       "Pisapapeles": 1,
-      "鏡報": 1,
       "LifeBoxset": 1,
+      "太報 TaiSounds": 1,
       "EFE Comunica": 1,
-      "Diócesis de Huelva": 1,
+      "鏡週刊Mirror Media": 1,
       "The Globe and Mail": 2,
+      "鏡報": 1,
       "CBS News": 2,
+      "Diócesis de Huelva": 1,
       "Il Giorno": 1,
       "Le Télégramme": 1,
       "Agência Goiás de Notícias": 1,
@@ -466,6 +460,7 @@
       "Herald.co.zw": 1,
       "Al Jazeera": 2,
       "صحيفة الحقيقة الإلكترونية": 1,
+      "صحيفة سبق الإلكترونية": 1,
       "Tuko News": 1,
       "الحراك الإخباري": 1,
       "壹蘋新聞網": 1,
@@ -505,16 +500,16 @@
       "allAfrica.com": 3,
       "The Korea Herald": 3,
       "The Japan Times": 3,
-      "ABC Help": 1,
       "CBC": 2,
       "Los Angeles Times": 1,
       "The Korea Times": 2,
-      "SBS": 2,
       "Daily Nation": 40,
-      "Reuters": 1,
+      "ABC Help": 1,
       "Sky News": 1,
-      "SWI swissinfo.ch": 2,
+      "SBS": 2,
       "AP News": 1,
+      "Reuters": 1,
+      "SWI swissinfo.ch": 2,
       "Taipei Times": 1,
       "thenationalnews.com": 1,
       "Arab News": 1,
@@ -530,11 +525,11 @@
     "thumbnails": {
       "articles": 599,
       "attempted": 0,
-      "cached": 467,
+      "cached": 449,
       "acquired": 0,
       "missing": 0,
       "failed": 0,
-      "deferred": 132,
+      "deferred": 150,
       "withImage": 345,
       "googleStopped": true
     },
@@ -1442,7 +1437,7 @@
       "summary": "シャルキーヤの大学歯科病院が、ろう者・難聴者の治療のために週1日を設定。",
       "originalTitle": "مستشفى الأسنان الجامعي بالشرقية يخصص يوما أسبوعيا لعلاج الصم وضعاف السمع",
       "originalSummary": "مستشفى الأسنان الجامعي بالشرقية يخصص يوما أسبوعيا لعلاج الصم وضعاف السمع",
-      "sourceName": "صحيفة سبق الإلكترونية",
+      "sourceName": "سبق",
       "sourceUrl": "https://sabq.org",
       "publishedAt": "2026-12-23T20:26:00.000Z",
       "region": "unknown",
@@ -2211,100 +2206,6 @@
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85Y3ZtWnpPUHNqa2ZfcnVxYUF5Yk5DbW42WGxnOFpwN0lGbEtXN3kxYzFodGZiRjVhUGpiWWhGd3BVTUNmeWxJNUpidng4VTJXSWdrMFVvN052dUo2VnNRU0xDVV85WnNIQWc?oc=5",
-      "title": "火星特例時、AIスーラー・字幕で聴覚障害者災害避難支援",
-      "summary": "火星特例時、AIスーラー・字幕で聴覚障害者災害避難支援",
-      "originalTitle": "화성특례시, AI 수어·자막으로 청각장애인 재난 대피 지원",
-      "originalSummary": "화성특례시, AI 수어·자막으로 청각장애인 재난 대피 지원",
-      "sourceName": "천지일보",
-      "sourceUrl": "https://www.newscj.com",
-      "publishedAt": "2026-12-21T02:05:00.000Z",
-      "region": "unknown",
-      "regionLabel": "地域未確認",
-      "regionEvidence": {
-        "method": "source-text-v1",
-        "status": "unconfirmed",
-        "mentions": []
-      },
-      "discoveryRegion": "asia_oceania",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 23,
-      "curationSignals": [
-        "청각장애",
-        "수어",
-        "multilingual"
-      ],
-      "sourceDomain": "newscj.com",
-      "sourcePriority": 50,
-      "sourceMode": "regional-fresh",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTBfRS1ZUno3NkQxV25Fd2NLN2EzTGhhanItbkRLZm9lOHc4YktGbzYwVEtqV0N5WHZLa2hVVGJXTmFYb2xrc3pDNUVlMmpJa2VsZDlfaTkwcTIzQXBhcmhBbnRWOWNjQ1FnbGVtTUx5Q0JLRV9kTi1XZnJxc2trWWtRTERiU3IzUDB1MXRZQWs3N1EySHdQa0JFTllabFhib1lIZjU5bGVvb2VmZEpic2wzQUNONUtyZjBpMENXR0M?oc=5",
-      "title": "難聴を持つミュージカル俳優がスポットライトを浴びるまでの道のりを語る",
-      "summary": "難聴を持つミュージカル俳優がスポットライトを浴びるまでの道のりを語る",
-      "originalTitle": "Musical theatre artist with hearing loss shares her journey into the spotlight",
-      "originalSummary": "Musical theatre artist with hearing loss shares her journey into the spotlight",
-      "sourceName": "Young Post",
-      "sourceUrl": "https://www.scmp.com",
-      "publishedAt": "2026-12-21T01:24:51.000Z",
-      "region": "unknown",
-      "regionLabel": "地域未確認",
-      "regionEvidence": {
-        "method": "source-text-v1",
-        "status": "unconfirmed",
-        "mentions": []
-      },
-      "discoveryRegion": "asia_oceania",
-      "topic": "health",
-      "topicLabel": "医療・補聴",
-      "curationScore": 24,
-      "curationSignals": [
-        "hearing loss",
-        "major-media"
-      ],
-      "sourceDomain": "scmp.com",
-      "sourcePriority": 80,
-      "sourceMode": "major-media-fresh",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVDZTbmlfUWxUeXNBSXlaWklXY1pmMGd2SGlWMU9NZjYxQlpZWllCeFNhakpsbm41a25vRWVZa0o4QlRtSUJLVkctUmdCSkpXZ1VRM0FhSHVpQQ?oc=5",
-      "title": "華城市キム・セヒ主務官、聴覚障害者避難を助ける「AIスーアガイド」で行安部長官賞",
-      "summary": "華城市キム・セヒ主務官、聴覚障害者避難を助ける「AIスーアガイド」で行安部長官賞",
-      "originalTitle": "화성시 김세희 주무관, 청각장애인 대피 돕는 ‘AI 수어 안내’로 행안부 장관상",
-      "originalSummary": "화성시 김세희 주무관, 청각장애인 대피 돕는 ‘AI 수어 안내’로 행안부 장관상",
-      "sourceName": "데일리엔뉴스",
-      "sourceUrl": "https://dailyn.net",
-      "publishedAt": "2026-12-20T22:18:01.000Z",
-      "region": "unknown",
-      "regionLabel": "地域未確認",
-      "regionEvidence": {
-        "method": "source-text-v1",
-        "status": "unconfirmed",
-        "mentions": []
-      },
-      "discoveryRegion": "asia_oceania",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 23,
-      "curationSignals": [
-        "청각장애",
-        "수어",
-        "multilingual"
-      ],
-      "sourceDomain": "dailyn.net",
-      "sourcePriority": 50,
-      "sourceMode": "regional-fresh",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "thumbnail": {
-        "url": "https://www.dailyn.net/data/photos/20261252/art_179780497664_b15315.jpg",
-        "source": "og:image",
-        "pageUrl": "https://dailyn.net/news/article.html?no=116604"
-      }
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWVEzbmZiQXNuNnMwaVFlQVVFckxORmJBSEc4UDN1bGpyU0hvUF9weFN5eHhPWWszVkM0OVN1Z0x6eVBieFExNlVBUWFET3pXakhCUTE5MmdwVmdTMERUSnd3VzN0SHlVTHJoY3FSSVZOOWpqN19yRzVhdVotYWZzLWUwS0dsRC1hcTV3X2QxOVQ2d2I3MlJIWlE4cTJkY2s?oc=5",
       "title": "請願 · カールトン大学におけるアメリカ手話教育へのアクセスを保護する - カナダ、オタワ",
       "summary": "請願 · カールトン大学におけるアメリカ手話教育へのアクセスを保護する - カナダ、オタワ",
@@ -2451,14 +2352,14 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdmdQV2VUWFVUSTdtYl9HV1piWHBZcWVFQ3VXZDU2NnhncTJXeWJHbGRldzZkLXQxVm5tT3ZXNlktZk8xdWZqQnN3d25JU1dsMFBmemFqTDdsWnZJUEV4TDNnYU55NW53Wm96NFVUZFdXWWxfaFMyUEl2OUluZFRONFhlbUJuN0FOM0E?oc=5",
-      "title": "ゲイロード・パシフィック、リゾートの障害者宿泊施設違反の可能性に関するサンディエゴビルの報告を受け、聴覚障害のある子供がついにASL通訳を受け取ることになり家族に謝罪",
-      "summary": "ゲイロード・パシフィック、リゾートの障害者宿泊施設違反の可能性に関するサンディエゴビルの報告を受け、聴覚障害のある子供がついにASL通訳を受け取ることになり家族に謝罪",
-      "originalTitle": "Gaylord Pacific Apologizes To Family As Deaf Child Finally Receives ASL Interpreter Following SanDiegoVille Report On Resort's Potential Disability Accommodation Violations",
-      "originalSummary": "Gaylord Pacific Apologizes To Family As Deaf Child Finally Receives ASL Interpreter Following SanDiegoVille Report On Resort's Potential Disability Accommodation Violations",
-      "sourceName": "SanDiegoVille",
-      "sourceUrl": "https://www.sandiegoville.com",
-      "publishedAt": "2026-12-20T12:16:46.000Z",
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85Y3ZtWnpPUHNqa2ZfcnVxYUF5Yk5DbW42WGxnOFpwN0lGbEtXN3kxYzFodGZiRjVhUGpiWWhGd3BVTUNmeWxJNUpidng4VTJXSWdrMFVvN052dUo2VnNRU0xDVV85WnNIQWc?oc=5",
+      "title": "火星特例時、AIスーラー・字幕で聴覚障害者災害避難支援",
+      "summary": "火星特例時、AIスーラー・字幕で聴覚障害者災害避難支援",
+      "originalTitle": "화성특례시, AI 수어·자막으로 청각장애인 재난 대피 지원",
+      "originalSummary": "화성특례시, AI 수어·자막으로 청각장애인 재난 대피 지원",
+      "sourceName": "천지일보",
+      "sourceUrl": "https://www.newscj.com",
+      "publishedAt": "2026-12-21T02:05:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -2469,21 +2370,16 @@
       "discoveryRegion": "asia_oceania",
       "topic": "accessibility",
       "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 21,
+      "curationScore": 23,
       "curationSignals": [
-        "deaf child",
-        "interpreter",
+        "청각장애",
+        "수어",
         "multilingual"
       ],
-      "sourceDomain": "sandiegoville.com",
+      "sourceDomain": "newscj.com",
       "sourcePriority": 50,
       "sourceMode": "regional-fresh",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "thumbnail": {
-        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxBi0IZ-Q1ZCoJYexlK8OxeTxcNshpJ20n8Mis_TETUGSW1m14KozacorgjS-i9LP1wcnYXPmpGBcwsrQQhd3kjTckr-nKbdDRBtNrvIJZEg9NHl7jA3-NuYoYbe6fgFTklAEc2phZESyv0s73j45h8CfWChE5Z6HgXANwEZ14xYBeI7m3OHdumVEWVJyE/w1200-h630-p-k-no-nu/Screenshot%202026-12-19%20at%204.05.35%E2%80%AFPM.png",
-        "source": "og:image",
-        "pageUrl": "https://www.sandiegoville.com/2026/12/gaylord-pacific-apologizes-to-family-as.html"
-      }
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRUl3Q3pPUGtva3I4Z1UyMHBHVEVWX09vTDNhVEdtVmVPeDVDdW8tYmtkV1E1VkEtTXpTd2hnTGpFUG9NVDlkQ1pEaHREMDB3RnRLX2JUOFMtYVVRSi16alh6TWFRY290WUVQTWtCQm42ZkdLS0diUnFxbDRzVnpFRzY3NlB3UDc3QXNmdlZnckw0QmhjWGhXbFptc0g4QUdodGppRjl5NDJBWERXN2c2RVhIeExmWFZ3QWt2VVlLODlabE1WWXNPZWRtRl9zb3YycmlzQjgxWHplSDZfUHc?oc=5",
@@ -2627,14 +2523,14 @@
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGRma3hJT0VsZU51ZFhkcUNTbVhJTDcyQjgyWE1DSFN2ZXV1UXoydXhSR2V3OUNTTXEwcEpKdloyUjlHTUhGSGhwaGRzTExmRGZTWlFEWWtrTTBWaTA4U3dVV3NEWHNhdmRhV3VaNnlKUW1SSVg4MkJCYUstTXNSN1pWdmIwcDJndmw1UHNrLUpmcTVPcVBmVHExcm1sYzVJdUs0LUlfTmZFd2hXZ1E?oc=5",
-      "title": "チリ市長ユルドゥズは聴覚障害者と面会した",
-      "summary": "チリ市長ユルドゥズは聴覚障害者と面会した",
-      "originalTitle": "Çiğli Belediye Başkanı Yıldız, sağır ve işitme engelli bireylerle buluştu",
-      "originalSummary": "Çiğli Belediye Başkanı Yıldız, sağır ve işitme engelli bireylerle buluştu",
-      "sourceName": "Anka Haber",
-      "sourceUrl": "https://ankahaber.net",
-      "publishedAt": "2026-12-20T07:31:21.000Z",
+      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTBfRS1ZUno3NkQxV25Fd2NLN2EzTGhhanItbkRLZm9lOHc4YktGbzYwVEtqV0N5WHZLa2hVVGJXTmFYb2xrc3pDNUVlMmpJa2VsZDlfaTkwcTIzQXBhcmhBbnRWOWNjQ1FnbGVtTUx5Q0JLRV9kTi1XZnJxc2trWWtRTERiU3IzUDB1MXRZQWs3N1EySHdQa0JFTllabFhib1lIZjU5bGVvb2VmZEpic2wzQUNONUtyZjBpMENXR0M?oc=5",
+      "title": "難聴を持つミュージカル俳優がスポットライトを浴びるまでの道のりを語る",
+      "summary": "難聴を持つミュージカル俳優がスポットライトを浴びるまでの道のりを語る",
+      "originalTitle": "Musical theatre artist with hearing loss shares her journey into the spotlight",
+      "originalSummary": "Musical theatre artist with hearing loss shares her journey into the spotlight",
+      "sourceName": "Young Post",
+      "sourceUrl": "https://www.scmp.com",
+      "publishedAt": "2026-12-21T01:24:51.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -2642,18 +2538,17 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "europe_cis",
-      "topic": "general",
-      "topicLabel": "一般",
-      "curationScore": 19,
+      "discoveryRegion": "asia_oceania",
+      "topic": "health",
+      "topicLabel": "医療・補聴",
+      "curationScore": 24,
       "curationSignals": [
-        "işitme engelli",
-        "sağır",
-        "multilingual"
+        "hearing loss",
+        "major-media"
       ],
-      "sourceDomain": "ankahaber.net",
-      "sourcePriority": 50,
-      "sourceMode": "regional-fresh",
+      "sourceDomain": "scmp.com",
+      "sourcePriority": 80,
+      "sourceMode": "major-media-fresh",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
@@ -2795,14 +2690,14 @@
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZW1CeVhhQW8yLW9KYzEyX050Ql8xUkxWdWZ5WXZ1d1RxWUlCTC1GbU5idzhfX3FmNnRBVWtaS0lGcEtkNF9rX2xuYVM0QUhHcXczbmNzLWw1UWw5ZXVOb0o4Q055U0NWeHBOLXBTRDIzRVppeTh1THVLWjBQVF9tWms5RGZZSTNDTjNzOXhDd1F1ZlplMlV5QjE5TXAxUUtiT1F2Z0ZVNnAtcGlWM1E0ZjR4VU9fQ3RtQjFud29NbFMycXdYNFFJd1kzRXc0Tk9Ic3c?oc=5",
-      "title": "CNA938 Rewind - ウェルネスアワー - Airpods 時代の難聴",
-      "summary": "CNA938 Rewind - ウェルネスアワー - Airpods 時代の難聴",
-      "originalTitle": "CNA938 Rewind - The Wellness Hour - Hearing Loss in the age of Airpods",
-      "originalSummary": "CNA938 Rewind - The Wellness Hour - Hearing Loss in the age of Airpods",
-      "sourceName": "CNA",
-      "sourceUrl": "https://www.channelnewsasia.com",
-      "publishedAt": "2026-12-19T23:06:32.000Z",
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVDZTbmlfUWxUeXNBSXlaWklXY1pmMGd2SGlWMU9NZjYxQlpZWllCeFNhakpsbm41a25vRWVZa0o4QlRtSUJLVkctUmdCSkpXZ1VRM0FhSHVpQQ?oc=5",
+      "title": "華城市キム・セヒ主務官、聴覚障害者避難を助ける「AIスーアガイド」で行安部長官賞",
+      "summary": "華城市キム・セヒ主務官、聴覚障害者避難を助ける「AIスーアガイド」で行安部長官賞",
+      "originalTitle": "화성시 김세희 주무관, 청각장애인 대피 돕는 ‘AI 수어 안내’로 행안부 장관상",
+      "originalSummary": "화성시 김세희 주무관, 청각장애인 대피 돕는 ‘AI 수어 안내’로 행안부 장관상",
+      "sourceName": "데일리엔뉴스",
+      "sourceUrl": "https://dailyn.net",
+      "publishedAt": "2026-12-20T22:18:01.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -2811,21 +2706,22 @@
         "mentions": []
       },
       "discoveryRegion": "asia_oceania",
-      "topic": "health",
-      "topicLabel": "医療・補聴",
-      "curationScore": 22,
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 23,
       "curationSignals": [
-        "hearing loss",
-        "major-media"
+        "청각장애",
+        "수어",
+        "multilingual"
       ],
-      "sourceDomain": "channelnewsasia.com",
-      "sourcePriority": 84,
-      "sourceMode": "major-media",
+      "sourceDomain": "dailyn.net",
+      "sourcePriority": 50,
+      "sourceMode": "regional-fresh",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
       "thumbnail": {
-        "url": "https://dam.mediacorp.sg/image/upload/s--eY590iK5--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2025/09/29/cna938-rewind-thumb-square-1080-1080.png?itok=3G4nmaZK",
+        "url": "https://www.dailyn.net/data/photos/20261252/art_179780497664_b15315.jpg",
         "source": "og:image",
-        "pageUrl": "https://www.channelnewsasia.com/listen/cna938-rewind/wellness-hour-hearing-loss-in-age-airpods-5398161?field_season_value=637521&page=47"
+        "pageUrl": "https://dailyn.net/news/article.html?no=116604"
       }
     },
     {
@@ -2934,14 +2830,14 @@
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUTAyUklqeW9faWktdU84WE9WQzdMeTlQcF9OMk5UbzlPZ1NKcWxGM3FkZWtiYkRGY3dQMDdvZTg5dm1Hckc2NjVTY3lBQlF0X3drbFNPLVhNRThBZFFYdFVmbXp5YlRHVDZnY2VBaUgtSm5PbjRxcWRURGlJbXRET1NkODRkTFQtU2hnUU9VWmd2OVVRTVNHMFZocHZqRm8wSjZ5RktEZjJleWRXY1lKUUdxeFZHdllWaEFIQWNXX1dzZXNPZXZzSklfM2hTUm1SOElzZlBMdGZLcW5Ec1BfaWFoUTZqZWRoTGdUbFN5WU9ub3owZGVCMUZZeENDWU5VNU00MW5sOXBoQUJyTkpNQXRTY0Q?oc=5",
-      "title": "エルニーニョ・ディオスはヴァジェの盲聾児研究所で予想されていた：カリでは130人の幼児がクリスマスと年末を祝った",
-      "summary": "エルニーニョ・ディオスはヴァジェの盲聾児研究所で予想されていた：カリでは130人の幼児がクリスマスと年末を祝った",
-      "originalTitle": "El Niño Dios se anticipó en el Instituto para Niños Ciegos y Sordos del Valle: 130 pequeños festejaron la Navidad y el cierre de año en Cali",
-      "originalSummary": "El Niño Dios se anticipó en el Instituto para Niños Ciegos y Sordos del Valle: 130 pequeños festejaron la Navidad y el cierre de año en Cali",
-      "sourceName": "El Tiempo",
-      "sourceUrl": "https://www.eltiempo.com",
-      "publishedAt": "2026-12-19T22:06:31.000Z",
+      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdmdQV2VUWFVUSTdtYl9HV1piWHBZcWVFQ3VXZDU2NnhncTJXeWJHbGRldzZkLXQxVm5tT3ZXNlktZk8xdWZqQnN3d25JU1dsMFBmemFqTDdsWnZJUEV4TDNnYU55NW53Wm96NFVUZFdXWWxfaFMyUEl2OUluZFRONFhlbUJuN0FOM0E?oc=5",
+      "title": "ゲイロード・パシフィック、リゾートの障害者宿泊施設違反の可能性に関するサンディエゴビルの報告を受け、聴覚障害のある子供がついにASL通訳を受け取ることになり家族に謝罪",
+      "summary": "ゲイロード・パシフィック、リゾートの障害者宿泊施設違反の可能性に関するサンディエゴビルの報告を受け、聴覚障害のある子供がついにASL通訳を受け取ることになり家族に謝罪",
+      "originalTitle": "Gaylord Pacific Apologizes To Family As Deaf Child Finally Receives ASL Interpreter Following SanDiegoVille Report On Resort's Potential Disability Accommodation Violations",
+      "originalSummary": "Gaylord Pacific Apologizes To Family As Deaf Child Finally Receives ASL Interpreter Following SanDiegoVille Report On Resort's Potential Disability Accommodation Violations",
+      "sourceName": "SanDiegoVille",
+      "sourceUrl": "https://www.sandiegoville.com",
+      "publishedAt": "2026-12-20T12:16:46.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -2949,23 +2845,23 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "americas",
-      "topic": "general",
-      "topicLabel": "一般",
-      "curationScore": 20,
+      "discoveryRegion": "asia_oceania",
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 21,
       "curationSignals": [
-        "sordo",
-        "sordos",
+        "deaf child",
+        "interpreter",
         "multilingual"
       ],
-      "sourceDomain": "eltiempo.com",
+      "sourceDomain": "sandiegoville.com",
       "sourcePriority": 50,
       "sourceMode": "regional-fresh",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
       "thumbnail": {
-        "url": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/19/6b26fd285e1d6.jpeg",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxBi0IZ-Q1ZCoJYexlK8OxeTxcNshpJ20n8Mis_TETUGSW1m14KozacorgjS-i9LP1wcnYXPmpGBcwsrQQhd3kjTckr-nKbdDRBtNrvIJZEg9NHl7jA3-NuYoYbe6fgFTklAEc2phZESyv0s73j45h8CfWChE5Z6HgXANwEZ14xYBeI7m3OHdumVEWVJyE/w1200-h630-p-k-no-nu/Screenshot%202026-12-19%20at%204.05.35%E2%80%AFPM.png",
         "source": "og:image",
-        "pageUrl": "https://www.eltiempo.com/colombia/cali/el-nino-dios-se-anticipo-en-el-instituto-para-ninos-ciegos-y-sordos-del-valle-130-pequenos-festejaron-la-navidad-y-el-cierre-de-ano-en-cali-3610672"
+        "pageUrl": "https://www.sandiegoville.com/2026/12/gaylord-pacific-apologizes-to-family-as.html"
       }
     },
     {
@@ -3074,14 +2970,14 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQT0JnRjFWT3JTYU9Rem9INktDTmtMRkFMRW9zU0VMNXdvNkQybjB6LV8xUkNtamZKLVNfeVRkTmVYVkJzWWlsQmgtOFY0Q2tfUEtjcTcyaG0xU1l5Mnk1MHB5ZW5WZDdiZ3U4SGp4S3FNbE1LMTBrOV9rRW9VWXlhLXFoX29ueFNPZ0M2NEIwVGRQVmVpVXRBMWdmMVVoQVNEMmoyeU9wMkpsN0JIZE5abkpIZzFFSmZURUwwMjhSWHpqMGNJazRkMEpRM2NFM0gyS2pFa1V6WmhrRHpYWVlXNFQ5VGZTaGVEejZXZ054ekJqdTA1YnZnZWhOcVlzMFpMLUVoR3hqOUgzZTVvdGMzQk9MMVNzSmt6cm9MRDhha3NlQmZ5eFozQkdRQVpMYlRjeEZ2ZDNqbVVGM2RwbTNWRNIBxgJBVV95cUxOOWRsTVlDY2JGVWNHMkJmWW5yOTNnU1lvc013ZjlsOGVLVmNkVUJ6eFA3alU3WTdETGZVUzRYV21XaGRJaUtXbEJjc1BSZXNDVEZiR1JVZkRsMVp4TFN3WVExLXgzNEtPXzZCa3dyZDlVMFlIODB4ZmlLYXpmVmc1dU1yVFhKMnBZQWpwZmVWYmZ1eUdUSkN5LTB1VzVVXzBUNzVvaGY4bnhhUHdlb3B3djJWNUJ1bE9HYmY0ajZydm00SzUwYXRVV3FnUjhrNDFPanY5dkRuTDdkcDJISzF6UzVWYXB2MjlDaDY4NUZqc1hsSUJvOEljUmYxbjVFWjBfVDNrN0NqdFgzQWxWdVQ2ZVhUb2dvbmFkRURyMkRxRURNY1hidU0xek01NXJRUGJya3ZycVFqSmltZlFvRmdoSGkzbGZ6UQ?oc=5",
-      "title": "手話を学んだココという名前のゴリラは、1984 年に子猫と深い絆を築きました。車の後にK",
-      "summary": "手話を学んだココという名前のゴリラは、1984 年に子猫と深い絆を築きました。車の後にK",
-      "originalTitle": "A gorilla named Koko, who learned sign language, formed a close bond with a kitten in 1984; after a car k",
-      "originalSummary": "A gorilla named Koko, who learned sign language, formed a close bond with a kitten in 1984; after a car k",
-      "sourceName": "The Times of India",
-      "sourceUrl": "https://timesofindia.indiatimes.com",
-      "publishedAt": "2026-12-19T20:10:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGRma3hJT0VsZU51ZFhkcUNTbVhJTDcyQjgyWE1DSFN2ZXV1UXoydXhSR2V3OUNTTXEwcEpKdloyUjlHTUhGSGhwaGRzTExmRGZTWlFEWWtrTTBWaTA4U3dVV3NEWHNhdmRhV3VaNnlKUW1SSVg4MkJCYUstTXNSN1pWdmIwcDJndmw1UHNrLUpmcTVPcVBmVHExcm1sYzVJdUs0LUlfTmZFd2hXZ1E?oc=5",
+      "title": "チリ市長ユルドゥズは聴覚障害者と面会した",
+      "summary": "チリ市長ユルドゥズは聴覚障害者と面会した",
+      "originalTitle": "Çiğli Belediye Başkanı Yıldız, sağır ve işitme engelli bireylerle buluştu",
+      "originalSummary": "Çiğli Belediye Başkanı Yıldız, sağır ve işitme engelli bireylerle buluştu",
+      "sourceName": "Anka Haber",
+      "sourceUrl": "https://ankahaber.net",
+      "publishedAt": "2026-12-20T07:31:21.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -3089,17 +2985,18 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "asia_oceania",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 21,
+      "discoveryRegion": "europe_cis",
+      "topic": "general",
+      "topicLabel": "一般",
+      "curationScore": 19,
       "curationSignals": [
-        "sign language",
-        "major-media"
+        "işitme engelli",
+        "sağır",
+        "multilingual"
       ],
-      "sourceDomain": "timesofindia.indiatimes.com",
-      "sourcePriority": 76,
-      "sourceMode": "major-media",
+      "sourceDomain": "ankahaber.net",
+      "sourcePriority": 50,
+      "sourceMode": "regional-fresh",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
@@ -3209,14 +3106,14 @@
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSWpXS0o0elBsLUFzS0FwZ0pOUUJaZzZJUjlCZzNwbU1IYTlFcGJHeVpJcW14MlUtRE05VC1CX3FoTnNnbWwwemtVVFRjY1F6eHNKdFdTUDVWMl83VEJnUzVUUktYMkdRbW9CNUUzeEozM0FOZ0pjUmNsTlR2MU9LRFZxbTJxQlpEaklKOVc1TlhLUEFUSTZFX1ZoNzJYeDlTZlBRcWRtenIwNXREUkt3MC1vSUlMTFk5R3h4SWtVVFVBeU90SjRWWjlWM25TTE5ZQWlHZVI2TkRyWHkzRFRMMUE0WjIxWTlHYm9ZcA?oc=5",
-      "title": "San Rafaelの駐車管理監視員が手話研修を修了",
-      "summary": "インクルージョンの推進に向け、San Rafaelの駐車管理監視員が手話でコミュニケーションを取るための研修を修了しました。",
-      "originalTitle": "MÁS INCLUSIÓN: INSPECTORES DE ESTACIONAMIENTO CONTROLADO DE SAN RAFAEL YA ESTÁN CAPACITADOS PARA COMUNICARSE EN LENGUA DE SEÑAS",
-      "originalSummary": "MÁS INCLUSIÓN: INSPECTORES DE ESTACIONAMIENTO CONTROLADO DE SAN RAFAEL YA ESTÁN CAPACITADOS PARA COMUNICARSE EN LENGUA DE SEÑAS",
-      "sourceName": "Municipalidad de San Rafael",
-      "sourceUrl": "https://www.sanrafael.gov.ar",
-      "publishedAt": "2026-12-19T19:47:40.000Z",
+      "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZW1CeVhhQW8yLW9KYzEyX050Ql8xUkxWdWZ5WXZ1d1RxWUlCTC1GbU5idzhfX3FmNnRBVWtaS0lGcEtkNF9rX2xuYVM0QUhHcXczbmNzLWw1UWw5ZXVOb0o4Q055U0NWeHBOLXBTRDIzRVppeTh1THVLWjBQVF9tWms5RGZZSTNDTjNzOXhDd1F1ZlplMlV5QjE5TXAxUUtiT1F2Z0ZVNnAtcGlWM1E0ZjR4VU9fQ3RtQjFud29NbFMycXdYNFFJd1kzRXc0Tk9Ic3c?oc=5",
+      "title": "CNA938 Rewind - ウェルネスアワー - Airpods 時代の難聴",
+      "summary": "CNA938 Rewind - ウェルネスアワー - Airpods 時代の難聴",
+      "originalTitle": "CNA938 Rewind - The Wellness Hour - Hearing Loss in the age of Airpods",
+      "originalSummary": "CNA938 Rewind - The Wellness Hour - Hearing Loss in the age of Airpods",
+      "sourceName": "CNA",
+      "sourceUrl": "https://www.channelnewsasia.com",
+      "publishedAt": "2026-12-19T23:06:32.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -3224,21 +3121,23 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "americas",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 17,
+      "discoveryRegion": "asia_oceania",
+      "topic": "health",
+      "topicLabel": "医療・補聴",
+      "curationScore": 22,
       "curationSignals": [
-        "lengua de señas",
-        "multilingual"
+        "hearing loss",
+        "major-media"
       ],
-      "sourceDomain": "sanrafael.gov.ar",
-      "sourcePriority": 50,
-      "sourceMode": "regional-fresh",
+      "sourceDomain": "channelnewsasia.com",
+      "sourcePriority": 84,
+      "sourceMode": "major-media",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
-      "japanesePostEditEngine": "openai_complimentary",
-      "japanesePostEditModel": "gpt-6.1-sol"
+      "thumbnail": {
+        "url": "https://dam.mediacorp.sg/image/upload/s--eY590iK5--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2025/09/29/cna938-rewind-thumb-square-1080-1080.png?itok=3G4nmaZK",
+        "source": "og:image",
+        "pageUrl": "https://www.channelnewsasia.com/listen/cna938-rewind/wellness-hour-hearing-loss-in-age-airpods-5398161?field_season_value=637521&page=47"
+      }
     },
     {
       "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYV9jTm9QLUkwMHR2Ml9tSFZqTXZ3aXBFUGdMeVFFeE45d0p0eGR3TFoybi15WjlpWUJQeTcwM1lQZU9SakNFZlgydEVXd2VJV1J1RHpjNXJQS2NoQUxka3V2TmpVU2lVOHpNaUwyVy12SVNBWC00bjBSYUJfQjEwUmFWb2UtcVFPNXo0TU40bDRibS1hSGE0OFR5b1BwWlNfZURPdngteTdIckh1a3BoMndFOWd0dmotY0JZY2F5cldiRFlvTnRR?oc=5",
@@ -3315,14 +3214,14 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5aTNLTUlJeDVzcTNOaEtkeWd2czRmdkZzekZYaW5CejY1eDlZc21UZnVfakZqSEtHQ1dKNFdTd09Kc3hLXzExVlhpVEVBLTZZaF9jNTRoMjUxSFJBRVhYeUdqSm1VNEk?oc=5",
-      "title": "温かい職場: 聴覚障害のある同僚のために手話を学びます",
-      "summary": "温かい職場: 聴覚障害のある同僚のために手話を学びます",
-      "originalTitle": "暖心職場 為失聰同事學手語",
-      "originalSummary": "暖心職場 為失聰同事學手語",
-      "sourceName": "人間福報電子報",
-      "sourceUrl": "https://www.merit-times.com.tw",
-      "publishedAt": "2026-12-19T02:21:48.000Z",
+      "id": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUTAyUklqeW9faWktdU84WE9WQzdMeTlQcF9OMk5UbzlPZ1NKcWxGM3FkZWtiYkRGY3dQMDdvZTg5dm1Hckc2NjVTY3lBQlF0X3drbFNPLVhNRThBZFFYdFVmbXp5YlRHVDZnY2VBaUgtSm5PbjRxcWRURGlJbXRET1NkODRkTFQtU2hnUU9VWmd2OVVRTVNHMFZocHZqRm8wSjZ5RktEZjJleWRXY1lKUUdxeFZHdllWaEFIQWNXX1dzZXNPZXZzSklfM2hTUm1SOElzZlBMdGZLcW5Ec1BfaWFoUTZqZWRoTGdUbFN5WU9ub3owZGVCMUZZeENDWU5VNU00MW5sOXBoQUJyTkpNQXRTY0Q?oc=5",
+      "title": "エルニーニョ・ディオスはヴァジェの盲聾児研究所で予想されていた：カリでは130人の幼児がクリスマスと年末を祝った",
+      "summary": "エルニーニョ・ディオスはヴァジェの盲聾児研究所で予想されていた：カリでは130人の幼児がクリスマスと年末を祝った",
+      "originalTitle": "El Niño Dios se anticipó en el Instituto para Niños Ciegos y Sordos del Valle: 130 pequeños festejaron la Navidad y el cierre de año en Cali",
+      "originalSummary": "El Niño Dios se anticipó en el Instituto para Niños Ciegos y Sordos del Valle: 130 pequeños festejaron la Navidad y el cierre de año en Cali",
+      "sourceName": "El Tiempo",
+      "sourceUrl": "https://www.eltiempo.com",
+      "publishedAt": "2026-12-19T22:06:31.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -3330,23 +3229,23 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "asia_oceania",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
+      "discoveryRegion": "americas",
+      "topic": "general",
+      "topicLabel": "一般",
       "curationScore": 20,
       "curationSignals": [
-        "手語",
-        "失聰",
+        "sordo",
+        "sordos",
         "multilingual"
       ],
-      "sourceDomain": "merit-times.com.tw",
+      "sourceDomain": "eltiempo.com",
       "sourcePriority": 50,
       "sourceMode": "regional-fresh",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
       "thumbnail": {
-        "url": "https://www.merit-times.com.tw/news_pic/20261219/C20261218214412215.jpg",
+        "url": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/19/6b26fd285e1d6.jpeg",
         "source": "og:image",
-        "pageUrl": "https://www.merit-times.com.tw/NewsPage.aspx?unid=948756"
+        "pageUrl": "https://www.eltiempo.com/colombia/cali/el-nino-dios-se-anticipo-en-el-instituto-para-ninos-ciegos-y-sordos-del-valle-130-pequenos-festejaron-la-navidad-y-el-cierre-de-ano-en-cali-3610672"
       }
     },
     {
@@ -3424,14 +3323,14 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SZ0YxTnc0SmN2ZVJ1STJqSU5wY1E5MWpqcTR1bHJQeEowa1VFTjZGd2hxenNidjJxTEFoQzFENlVNcTNpbHlsRlAzbkp1WkhKVjBTLTdVQ0NDZlpKeUhFQmpWeE5LclBoNnozNzRUd01WMHFBUHkzTlZlZDBodw?oc=5",
-      "title": "DPL 技術レビュー | Sonos Ace Ultra: どこにいてもサウンドを自宅に届けるヘッドフォン",
-      "summary": "DPL 技術レビュー | Sonos Ace Ultra: どこにいてもサウンドを自宅に届けるヘッドフォン",
-      "originalTitle": "DPL Tech Review | Sonos Ace Ultra: los audífonos que llevan el sonido de casa a todas partes",
-      "originalSummary": "DPL Tech Review | Sonos Ace Ultra: los audífonos que llevan el sonido de casa a todas partes",
-      "sourceName": "DPL News",
-      "sourceUrl": "https://dplnews.com",
-      "publishedAt": "2026-12-18T23:04:51.000Z",
+      "id": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQT0JnRjFWT3JTYU9Rem9INktDTmtMRkFMRW9zU0VMNXdvNkQybjB6LV8xUkNtamZKLVNfeVRkTmVYVkJzWWlsQmgtOFY0Q2tfUEtjcTcyaG0xU1l5Mnk1MHB5ZW5WZDdiZ3U4SGp4S3FNbE1LMTBrOV9rRW9VWXlhLXFoX29ueFNPZ0M2NEIwVGRQVmVpVXRBMWdmMVVoQVNEMmoyeU9wMkpsN0JIZE5abkpIZzFFSmZURUwwMjhSWHpqMGNJazRkMEpRM2NFM0gyS2pFa1V6WmhrRHpYWVlXNFQ5VGZTaGVEejZXZ054ekJqdTA1YnZnZWhOcVlzMFpMLUVoR3hqOUgzZTVvdGMzQk9MMVNzSmt6cm9MRDhha3NlQmZ5eFozQkdRQVpMYlRjeEZ2ZDNqbVVGM2RwbTNWRNIBxgJBVV95cUxOOWRsTVlDY2JGVWNHMkJmWW5yOTNnU1lvc013ZjlsOGVLVmNkVUJ6eFA3alU3WTdETGZVUzRYV21XaGRJaUtXbEJjc1BSZXNDVEZiR1JVZkRsMVp4TFN3WVExLXgzNEtPXzZCa3dyZDlVMFlIODB4ZmlLYXpmVmc1dU1yVFhKMnBZQWpwZmVWYmZ1eUdUSkN5LTB1VzVVXzBUNzVvaGY4bnhhUHdlb3B3djJWNUJ1bE9HYmY0ajZydm00SzUwYXRVV3FnUjhrNDFPanY5dkRuTDdkcDJISzF6UzVWYXB2MjlDaDY4NUZqc1hsSUJvOEljUmYxbjVFWjBfVDNrN0NqdFgzQWxWdVQ2ZVhUb2dvbmFkRURyMkRxRURNY1hidU0xek01NXJRUGJya3ZycVFqSmltZlFvRmdoSGkzbGZ6UQ?oc=5",
+      "title": "手話を学んだココという名前のゴリラは、1984 年に子猫と深い絆を築きました。車の後にK",
+      "summary": "手話を学んだココという名前のゴリラは、1984 年に子猫と深い絆を築きました。車の後にK",
+      "originalTitle": "A gorilla named Koko, who learned sign language, formed a close bond with a kitten in 1984; after a car k",
+      "originalSummary": "A gorilla named Koko, who learned sign language, formed a close bond with a kitten in 1984; after a car k",
+      "sourceName": "The Times of India",
+      "sourceUrl": "https://timesofindia.indiatimes.com",
+      "publishedAt": "2026-12-19T20:10:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -3439,24 +3338,18 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "europe_cis",
-      "topic": "health",
-      "topicLabel": "医療・補聴",
-      "curationScore": 20,
+      "discoveryRegion": "asia_oceania",
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 21,
       "curationSignals": [
-        "audífono",
-        "audífonos",
-        "multilingual"
+        "sign language",
+        "major-media"
       ],
-      "sourceDomain": "dplnews.com",
-      "sourcePriority": 50,
-      "sourceMode": "regional-fresh",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "thumbnail": {
-        "url": "https://dplnews.com/wp-content/uploads/2026/12/SONOS-ACEULTRA-DPL-AGC-2026.jpeg",
-        "source": "og:image",
-        "pageUrl": "https://dplnews.com/sonos-ace-ultra-llevan-sonido-de-casa-a-todas-partes/"
-      }
+      "sourceDomain": "timesofindia.indiatimes.com",
+      "sourcePriority": 76,
+      "sourceMode": "major-media",
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQzlmS3cwWDVJWmdOdWE1NEpqdTJVZ2lJZllWeFg1Tzh6bGZDNEkxbEZWSXNfb01KQ2lfSlpZS1VQMGdHRW5QVlh6SHJmd3JJY1RtRWI4RGhuZ1VKeU0wUE95OFR0SkdVcF9SRTlGa1doeVdIVGIyTDJVMmRyZ2F2YnlDd1VlelQ4ZmdpNWZVV2tJWWdITkJjZ2trcFptbnRaZXVocnByeHRUUVRjZnVUWmF5V3VfUlY0WF9DcmRCclBZbFpWY0tIV0x6NFZkbUtiZFJkSUo1ckxpQ3JCRHd0YThWdE1pLThSMlNsWEY5UWUxRE5IZGkta9IBmgJBVV95cUxPYmNNQjdQcUVDS0J6N1lZNlBWNVFQeldjZHlfVUZDa1d5ajZ6bEVSeGQ2c0xLdnVEeTBwYlVkQVRoQURwZnIxUlFxLUxuRW9HQnVmVEJRWkEzdGlXQ2VfbTVMTGpabk52SmpTT1Y4dTg2VUlvODF6WGNCY0tNME54RkZSLWVTM3pqbFR6N3lpZWRrZGNfeDdodld3NFE2cnQ1NDRzdGNzcVhFMHhySWpIRGtEbVZxVzF1VVdoenBaeHVQbjlZTVh0d2RlQzVkVnNmNWViUDR3U1plQ1BWT2JFaXJOQlFFd2pZQkFQTWc0Ti1YbFA2OHZxaUJsWDJ6UUNWaDlwOXBYOG4wTTlmVm0xa21uQkY1ZXZtaVE?oc=5",
@@ -3530,6 +3423,108 @@
         "url": "https://www.maville.com/photosmvi/2026/11/30/P36301473D7590520G_crop_1200-675_.jpg",
         "source": "og:image",
         "pageUrl": "https://laval.maville.com/sport/detail_-portrait-les-sourds-et-malentendants-sont-tout-aussi-capables-ce-mayennais-brille-sur-les-plus-belles-courses-de-france_fil-7590520_actu.Htm"
+      }
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSWpXS0o0elBsLUFzS0FwZ0pOUUJaZzZJUjlCZzNwbU1IYTlFcGJHeVpJcW14MlUtRE05VC1CX3FoTnNnbWwwemtVVFRjY1F6eHNKdFdTUDVWMl83VEJnUzVUUktYMkdRbW9CNUUzeEozM0FOZ0pjUmNsTlR2MU9LRFZxbTJxQlpEaklKOVc1TlhLUEFUSTZFX1ZoNzJYeDlTZlBRcWRtenIwNXREUkt3MC1vSUlMTFk5R3h4SWtVVFVBeU90SjRWWjlWM25TTE5ZQWlHZVI2TkRyWHkzRFRMMUE0WjIxWTlHYm9ZcA?oc=5",
+      "title": "San Rafaelの駐車管理監視員が手話研修を修了",
+      "summary": "インクルージョンの推進に向け、San Rafaelの駐車管理監視員が手話でコミュニケーションを取るための研修を修了しました。",
+      "originalTitle": "MÁS INCLUSIÓN: INSPECTORES DE ESTACIONAMIENTO CONTROLADO DE SAN RAFAEL YA ESTÁN CAPACITADOS PARA COMUNICARSE EN LENGUA DE SEÑAS",
+      "originalSummary": "MÁS INCLUSIÓN: INSPECTORES DE ESTACIONAMIENTO CONTROLADO DE SAN RAFAEL YA ESTÁN CAPACITADOS PARA COMUNICARSE EN LENGUA DE SEÑAS",
+      "sourceName": "Municipalidad de San Rafael",
+      "sourceUrl": "https://www.sanrafael.gov.ar",
+      "publishedAt": "2026-12-19T19:47:40.000Z",
+      "region": "unknown",
+      "regionLabel": "地域未確認",
+      "regionEvidence": {
+        "method": "source-text-v1",
+        "status": "unconfirmed",
+        "mentions": []
+      },
+      "discoveryRegion": "americas",
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 17,
+      "curationSignals": [
+        "lengua de señas",
+        "multilingual"
+      ],
+      "sourceDomain": "sanrafael.gov.ar",
+      "sourcePriority": 50,
+      "sourceMode": "regional-fresh",
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
+      "japanesePostEditEngine": "openai_complimentary",
+      "japanesePostEditModel": "gpt-6.1-sol"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5aTNLTUlJeDVzcTNOaEtkeWd2czRmdkZzekZYaW5CejY1eDlZc21UZnVfakZqSEtHQ1dKNFdTd09Kc3hLXzExVlhpVEVBLTZZaF9jNTRoMjUxSFJBRVhYeUdqSm1VNEk?oc=5",
+      "title": "温かい職場: 聴覚障害のある同僚のために手話を学びます",
+      "summary": "温かい職場: 聴覚障害のある同僚のために手話を学びます",
+      "originalTitle": "暖心職場 為失聰同事學手語",
+      "originalSummary": "暖心職場 為失聰同事學手語",
+      "sourceName": "人間福報電子報",
+      "sourceUrl": "https://www.merit-times.com.tw",
+      "publishedAt": "2026-12-19T02:21:48.000Z",
+      "region": "unknown",
+      "regionLabel": "地域未確認",
+      "regionEvidence": {
+        "method": "source-text-v1",
+        "status": "unconfirmed",
+        "mentions": []
+      },
+      "discoveryRegion": "asia_oceania",
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 20,
+      "curationSignals": [
+        "手語",
+        "失聰",
+        "multilingual"
+      ],
+      "sourceDomain": "merit-times.com.tw",
+      "sourcePriority": 50,
+      "sourceMode": "regional-fresh",
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "thumbnail": {
+        "url": "https://www.merit-times.com.tw/news_pic/20261219/C20261218214412215.jpg",
+        "source": "og:image",
+        "pageUrl": "https://www.merit-times.com.tw/NewsPage.aspx?unid=948756"
+      }
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SZ0YxTnc0SmN2ZVJ1STJqSU5wY1E5MWpqcTR1bHJQeEowa1VFTjZGd2hxenNidjJxTEFoQzFENlVNcTNpbHlsRlAzbkp1WkhKVjBTLTdVQ0NDZlpKeUhFQmpWeE5LclBoNnozNzRUd01WMHFBUHkzTlZlZDBodw?oc=5",
+      "title": "DPL 技術レビュー | Sonos Ace Ultra: どこにいてもサウンドを自宅に届けるヘッドフォン",
+      "summary": "DPL 技術レビュー | Sonos Ace Ultra: どこにいてもサウンドを自宅に届けるヘッドフォン",
+      "originalTitle": "DPL Tech Review | Sonos Ace Ultra: los audífonos que llevan el sonido de casa a todas partes",
+      "originalSummary": "DPL Tech Review | Sonos Ace Ultra: los audífonos que llevan el sonido de casa a todas partes",
+      "sourceName": "DPL News",
+      "sourceUrl": "https://dplnews.com",
+      "publishedAt": "2026-12-18T23:04:51.000Z",
+      "region": "unknown",
+      "regionLabel": "地域未確認",
+      "regionEvidence": {
+        "method": "source-text-v1",
+        "status": "unconfirmed",
+        "mentions": []
+      },
+      "discoveryRegion": "europe_cis",
+      "topic": "health",
+      "topicLabel": "医療・補聴",
+      "curationScore": 20,
+      "curationSignals": [
+        "audífono",
+        "audífonos",
+        "multilingual"
+      ],
+      "sourceDomain": "dplnews.com",
+      "sourcePriority": 50,
+      "sourceMode": "regional-fresh",
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "thumbnail": {
+        "url": "https://dplnews.com/wp-content/uploads/2026/12/SONOS-ACEULTRA-DPL-AGC-2026.jpeg",
+        "source": "og:image",
+        "pageUrl": "https://dplnews.com/sonos-ace-ultra-llevan-sonido-de-casa-a-todas-partes/"
       }
     },
     {
@@ -11588,107 +11583,6 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRDFjdHpFcW0tT3hXS2ZrUTF2QjM4OW91dHJFd1RNc0R5QWtlcHBKOHFWMHZHOXhWNnBKWHRfMWVVdGNUWFJndmtoczY4VXpMWnUwMmRudUltaU5Xbkk1bXBjY25WcXNpSjZSckZVQ0FUZTgwcV96X3VIYW0zMVYzdDBNdk92UVQ5aHJIVEcxLUFoRzZoMERrcWRaQk1MeTVrWEhLenJSNWc3Wjd1dElQMmtUNl9kZUNMbFdRVmk5cDJpeC1qS19pTDBjRFRTaFFpS2pfeGhuZ2pxdF91ZDVjUXEyWnVWV2FWR0ptTHB30gHzAUFVX3lxTE9QSHZnY2VEQy1ZaTZneWpzZE0zSHhiX2xsNWFqb3NQRkpldk9jUGVoemRaVFpQZGxISkh0SWQ4UTF2Y3N3aXpMUjR6X0lLY0I2YThqOHJrNWhhZEtDQzBOZlJuSW9CSkZMSDFwblB3MUttV2F5elZMRHZFVVNGY1hvRzVRU1Bicmc5VkhSeE5YazVTc1E0OUhTMllxb2JXSWVoc1dSYWs3SFIyczZfMlJVX3k5Y0gxeG9pdVZNNmFaeVdEU2xpQmZiUUFGN3JCZnZQR2tzZ0R5TVlTS1VnR3gzQmFpb3ZfTjZMV05DQ3k4aEVPYw?oc=5",
-      "title": "ハリー・ポッターの魔法がローマのソルディ・ギャラリーでクリスマスを彩る",
-      "summary": "ハリー・ポッターの魔法がローマのソルディ・ギャラリーでクリスマスを彩る",
-      "originalTitle": "La magia di Harry Potter illumina il Natale alla Galleria Sordi a Roma",
-      "originalSummary": "La magia di Harry Potter illumina il Natale alla Galleria Sordi a Roma",
-      "sourceName": "ANSA",
-      "sourceUrl": "https://www.ansa.it",
-      "publishedAt": "2026-11-28T08:00:00.000Z",
-      "region": "unknown",
-      "regionLabel": "地域未確認",
-      "regionEvidence": {
-        "method": "source-text-v1",
-        "status": "unconfirmed",
-        "mentions": []
-      },
-      "discoveryRegion": "europe_cis",
-      "topic": "general",
-      "topicLabel": "一般",
-      "curationScore": 17,
-      "curationSignals": [
-        "sordi",
-        "major-media",
-        "multilingual"
-      ],
-      "sourceDomain": "ansa.it",
-      "sourcePriority": 76,
-      "sourceMode": "regional-fresh",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "thumbnail": {
-        "url": "https://www.ansa.it/webimages/img_1280x720/2026/11/28/da733a43b970a901553511bdbfc33a91.jpg",
-        "source": "og:image",
-        "pageUrl": "https://www.ansa.it/lazio/notizie/2026/11/28/la-magia-di-harry-potter-illumina-il-natale-alla-galleria-sordi-a-roma_1cc49c6b-548d-42ca-aeab-a607b5292f16.html"
-      }
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaFpNQXFuM2h6UGZvQjFaNkVQaU1EZ01PeW53eWwxUHRnT3p0RldOSVZMMWNwOEdFV0QtTDMxNGNtNkRKMVo3RUdjMVNlU19pMHp5RUdYVTQtZWhob3NaUUNnUFMzLThkM3JqTnUyTURCdGE0eGoyN0k0Zi0wT1E3U0pxU0xwdVl5YkFqem4yWG9NZm55NDNzeGZId05uNmUzZkJjOEFmTG1zOW9SMkd1ZFVmampUSHlfMjNpdzBsWEI5NmM?oc=5",
-      "title": "Kontañ kaoz: 聴覚障害者と手話の世界",
-      "summary": "Kontañ kaoz: 聴覚障害者と手話の世界",
-      "originalTitle": "Kontañ kaoz : l'univers des sourds et la langue des signes",
-      "originalSummary": "Kontañ kaoz : l'univers des sourds et la langue des signes",
-      "sourceName": "Quimper Bretagne Occidentale",
-      "sourceUrl": "https://www.quimper-bretagne-occidentale.bzh",
-      "publishedAt": "2026-11-28T04:24:26.000Z",
-      "region": "unknown",
-      "regionLabel": "地域未確認",
-      "regionEvidence": {
-        "method": "source-text-v1",
-        "status": "unconfirmed",
-        "mentions": []
-      },
-      "discoveryRegion": "europe_cis",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 29,
-      "curationSignals": [
-        "sourd",
-        "sourds",
-        "langue des signes",
-        "multilingual"
-      ],
-      "sourceDomain": "quimper-bretagne-occidentale.bzh",
-      "sourcePriority": 50,
-      "sourceMode": "regional-fresh",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmdNYXhWYlJxbXJtUWdMMFJjYUJPTmJfNU15Q2lGRlF4Z0xxSlZvOXpQeDRwNDhObm1tMEJqU29CSmJTVzduQXlYNGdkWmIwWndOdFhxWHVZa21zT2ZDbEpOdVdxUWM4OFNGOF96ZWZ6WUFuUWVDZTFiRHUwMG9PLWF5UC1wSThtVFlQOUZ6eFpIYXF1ei13aEZvU1FfS3VvQmZiMlR3?oc=5",
-      "title": "スペインの聴覚学が市場を拡大: 補聴器普及率が 45.7% に上昇",
-      "summary": "スペインの聴覚学が市場を拡大: 補聴器普及率が 45.7% に上昇",
-      "originalTitle": "La audiología española gana mercado: la penetración de los audífonos sube al 45,7%",
-      "originalSummary": "La audiología española gana mercado: la penetración de los audífonos sube al 45,7%",
-      "sourceName": "Modaengafas.com",
-      "sourceUrl": "https://modaengafas.com",
-      "publishedAt": "2026-11-27T15:11:13.000Z",
-      "region": "unknown",
-      "regionLabel": "地域未確認",
-      "regionEvidence": {
-        "method": "source-text-v1",
-        "status": "unconfirmed",
-        "mentions": []
-      },
-      "discoveryRegion": "europe_cis",
-      "topic": "health",
-      "topicLabel": "医療・補聴",
-      "curationScore": 20,
-      "curationSignals": [
-        "audífono",
-        "audífonos",
-        "multilingual"
-      ],
-      "sourceDomain": "modaengafas.com",
-      "sourcePriority": 50,
-      "sourceMode": "regional-fresh",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "thumbnail": {
-        "url": "https://img.modaengafas.com/wp-content/uploads/2025/04/audifonos-cuaderno.jpg",
-        "source": "og:image",
-        "pageUrl": "https://modaengafas.com/la-audiologia-espanola-gana-mercado-la-penetracion-de-los-audifonos-sube-al-457"
-      }
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVFF6LUdKNTh3VnRJdU1SSktLQTFTUW5sbjJ5Tmlva1ZwZ183dVFrbG9ZMVcyZ1FSWmVVaFF3bDRqQzRxMTE2N01jZkdYUEhsb1pMc2t3SmZlMEhGallocFBUMHpTRFJ0UUNaZUEwWGJkVFc1T1FQeXNYV3dueE1nb3c3WnY5bjZVM3U5RnhfUVNYNG0yYkh6SHdxWkJhd0ZURm1MT1pkOWhHTS1KVy1iWHVpc0RVU3ZfbWdZbS1KaF9oMDZxdk14anQ1ZGV0MXdsQWp3VXZvSDRLX1c1dHU3ZXVn?oc=5",
       "title": "聴覚障害者のガールフレンドに対するナイフ攻撃の疑い：裁判所は手話通訳者の起訴を延期 |マレーシア",
       "summary": "聴覚障害者のガールフレンドに対するナイフ攻撃の疑い：裁判所は手話通訳者の起訴を延期 |マレーシア",
@@ -11832,14 +11726,14 @@
       "japanesePostEditModel": "gpt-6.1-sol"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQenIzZF8tSFYwZmpVRjBZOXB2akktUzFheGRCOFZzQlJaT0pXTkpmMDI4X3NhdzM1WV81cjVDcDYyQmhpSnhoTW03T2FIX3k1M1VVOTl1ZU50UTFIWmRob1FfQjNIU1NtdmpzcU9QUGViTEwwcTFqSkxRbVdib2d0UzNLRV9Fc3BBeklReXZ2QXV6MURkcjNsdHB2c0s5bWMxWGNFSHhBS2o0blNnMmxnRWlndWt2UlhTQ19Wb2FhNFhORUJUbUZtcXpIcUZrS0ZETkNVNWtvQUtfUlRDWVBOT09JbUpqNU1tY1JaajExMDJISzRidlVTVEZVTUhaMVVWTDd0TndiMTNZa0lsN0RKSndIcUtPSk1kcHhPaTkza3FSbU0zYl95MDNEMXFBQXpyVkZicDBsd1FJZVJo?oc=5",
-      "title": "バレンシアは、ろう者向けのアクセシビリティ オフィスを設立するために約 22,000 ユーロの補助金を出し、ろう者の若者の意思疎通の自律化に取り組んでいます。",
-      "summary": "バレンシアは、ろう者向けのアクセシビリティ オフィスを設立するために約 22,000 ユーロの補助金を出し、ろう者の若者の意思疎通の自律化に取り組んでいます。",
-      "originalTitle": "València apuesta por la autonomía comunicativa de los jóvenes sordos con una subvención de casi 22.000 euros para crear una oficina de accesibilidad sensorial",
-      "originalSummary": "València apuesta por la autonomía comunicativa de los jóvenes sordos con una subvención de casi 22.000 euros para crear una oficina de accesibilidad sensorial",
-      "sourceName": "València Extra",
-      "sourceUrl": "https://www.valenciaextra.com",
-      "publishedAt": "2026-11-27T12:49:01.000Z",
+      "id": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRDFjdHpFcW0tT3hXS2ZrUTF2QjM4OW91dHJFd1RNc0R5QWtlcHBKOHFWMHZHOXhWNnBKWHRfMWVVdGNUWFJndmtoczY4VXpMWnUwMmRudUltaU5Xbkk1bXBjY25WcXNpSjZSckZVQ0FUZTgwcV96X3VIYW0zMVYzdDBNdk92UVQ5aHJIVEcxLUFoRzZoMERrcWRaQk1MeTVrWEhLenJSNWc3Wjd1dElQMmtUNl9kZUNMbFdRVmk5cDJpeC1qS19pTDBjRFRTaFFpS2pfeGhuZ2pxdF91ZDVjUXEyWnVWV2FWR0ptTHB30gHzAUFVX3lxTE9QSHZnY2VEQy1ZaTZneWpzZE0zSHhiX2xsNWFqb3NQRkpldk9jUGVoemRaVFpQZGxISkh0SWQ4UTF2Y3N3aXpMUjR6X0lLY0I2YThqOHJrNWhhZEtDQzBOZlJuSW9CSkZMSDFwblB3MUttV2F5elZMRHZFVVNGY1hvRzVRU1Bicmc5VkhSeE5YazVTc1E0OUhTMllxb2JXSWVoc1dSYWs3SFIyczZfMlJVX3k5Y0gxeG9pdVZNNmFaeVdEU2xpQmZiUUFGN3JCZnZQR2tzZ0R5TVlTS1VnR3gzQmFpb3ZfTjZMV05DQ3k4aEVPYw?oc=5",
+      "title": "ハリー・ポッターの魔法がローマのソルディ・ギャラリーでクリスマスを彩る",
+      "summary": "ハリー・ポッターの魔法がローマのソルディ・ギャラリーでクリスマスを彩る",
+      "originalTitle": "La magia di Harry Potter illumina il Natale alla Galleria Sordi a Roma",
+      "originalSummary": "La magia di Harry Potter illumina il Natale alla Galleria Sordi a Roma",
+      "sourceName": "ANSA",
+      "sourceUrl": "https://www.ansa.it",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -11850,20 +11744,20 @@
       "discoveryRegion": "europe_cis",
       "topic": "general",
       "topicLabel": "一般",
-      "curationScore": 22,
+      "curationScore": 17,
       "curationSignals": [
-        "sordo",
-        "sordos",
+        "sordi",
+        "major-media",
         "multilingual"
       ],
-      "sourceDomain": "valenciaextra.com",
-      "sourcePriority": 50,
+      "sourceDomain": "ansa.it",
+      "sourcePriority": 76,
       "sourceMode": "regional-fresh",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
       "thumbnail": {
-        "url": "https://www.valenciaextra.com/uploads/s1/17/42/30/61/a256679160bc96f5bdac7b08847d7c1e_46_1200x675.jpeg",
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/11/28/da733a43b970a901553511bdbfc33a91.jpg",
         "source": "og:image",
-        "pageUrl": "https://www.valenciaextra.com/es/valencia/valencia-apuesta-por-la-autonomia-comunicativa-de-los-jovenes-sordos-con-una-subvencion-de-casi-22-000-euros-para-crear-una-oficina-de-accesibilidad-sensorial_605553_102.html"
+        "pageUrl": "https://www.ansa.it/lazio/notizie/2026/11/28/la-magia-di-harry-potter-illumina-il-natale-alla-galleria-sordi-a-roma_1cc49c6b-548d-42ca-aeab-a607b5292f16.html"
       }
     },
     {
@@ -12002,14 +11896,14 @@
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSkNweU1BSktCTW45WHRNQklKaDlZMFhoSlJDTHc1eG81dGxPODFaVGJYVHFxSGxLVGZ6dmFxTEtQbHVab2VBS1ZlTmd3TzJ3YU9aUmlTdVYySGlEeHM2YVhhNVhKY2dVZTB3bGtydWxLU0xBZVh5azhCNm1zY1B0blJxODI4eXBDYWZkMjhVRFVjVVJsREp3OW1kVEVpRDlOcjBrMG00M2w5d1NzVFBBX2theldpUnFVXzUyMVczQkJOWUpzb2NaUlhsUkg5Z1NwS0dRN0YwOUdxY19rTTBGYmt0cC1qdXBsMFFSdlNJSVJBTGFPRGc?oc=5",
-      "title": "廃棄物の分別収集は手話を話す：持続可能性と包括性の学校でプルアーズと協力",
-      "summary": "廃棄物の分別収集は手話を話す：持続可能性と包括性の学校でプルアーズと協力",
-      "originalTitle": "La raccolta differenziata parla la lingua dei segni: con Plures a scuola di sostenibilità e inclusione",
-      "originalSummary": "La raccolta differenziata parla la lingua dei segni: con Plures a scuola di sostenibilità e inclusione",
-      "sourceName": "Greenreport.it",
-      "sourceUrl": "https://www.greenreport.it",
-      "publishedAt": "2026-11-27T08:01:51.000Z",
+      "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaFpNQXFuM2h6UGZvQjFaNkVQaU1EZ01PeW53eWwxUHRnT3p0RldOSVZMMWNwOEdFV0QtTDMxNGNtNkRKMVo3RUdjMVNlU19pMHp5RUdYVTQtZWhob3NaUUNnUFMzLThkM3JqTnUyTURCdGE0eGoyN0k0Zi0wT1E3U0pxU0xwdVl5YkFqem4yWG9NZm55NDNzeGZId05uNmUzZkJjOEFmTG1zOW9SMkd1ZFVmampUSHlfMjNpdzBsWEI5NmM?oc=5",
+      "title": "Kontañ kaoz: 聴覚障害者と手話の世界",
+      "summary": "Kontañ kaoz: 聴覚障害者と手話の世界",
+      "originalTitle": "Kontañ kaoz : l'univers des sourds et la langue des signes",
+      "originalSummary": "Kontañ kaoz : l'univers des sourds et la langue des signes",
+      "sourceName": "Quimper Bretagne Occidentale",
+      "sourceUrl": "https://www.quimper-bretagne-occidentale.bzh",
+      "publishedAt": "2026-11-28T04:24:26.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -12018,22 +11912,19 @@
         "mentions": []
       },
       "discoveryRegion": "europe_cis",
-      "topic": "education",
-      "topicLabel": "教育",
-      "curationScore": 17,
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 29,
       "curationSignals": [
-        "lingua dei segni",
+        "sourd",
+        "sourds",
+        "langue des signes",
         "multilingual"
       ],
-      "sourceDomain": "greenreport.it",
+      "sourceDomain": "quimper-bretagne-occidentale.bzh",
       "sourcePriority": 50,
       "sourceMode": "regional-fresh",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "thumbnail": {
-        "url": "https://www.greenreport.it/images/news/Plures_Alia_Lis_Galilei_2.jpeg",
-        "source": "og:image",
-        "pageUrl": "https://www.greenreport.it/news/educazione-e-formazione/65187-la-raccolta-differenziata-parla-la-lingua-dei-segni-con-plures-a-scuola-di-sostenibilita-e-inclusione"
-      }
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcS1QdXlDZ1k1YjNhWFhRMHc2enpPNGJocXdBa2VLV3JBaUt4VThyMkxSU2VEb0RMQVpNaTBLWUxUdld1TzJwbHRERU5XbERJMkRyX1J2STAxY3lmWlFNRDd3NjRoc2N6N0poR09tdUczRi1OeG45U3RRV2diN0VUYjVseFhqUm40QVBaUXVpZE4yczRZWmxqWmlFV2o0bzJzTWtlM19LZzRXSnhhWlJybjlQbkF4SGYtd0dBUkYzbEd4aDVjdXZlVzlWQWMwM19nWXNKN29SMGZHa03SAeABQVVfeXFMTVROUkRJQU1LZWJmVmdmSnpmNDI0b0d0ZFEzTGdtcllWeFRweXdMaHp3U3ktZzBJbzJUVFZqTXJUbGRKTVV3bUIwcVRSay03WEIyajJkXzV2Rk43c250M2dtYlJycVNnNElIbk1IS3RkU0ROMEhRaERGUVBoSHB6RjZHemdleXBKYTA2MHREenJVbDV4ci00Y0dTQngtSGlBMUw2THp4bEUzWlRKSXRNT0M3WXgyc1YyX3o1VHBOOEkzbFI3MUpETzRwTGJXbkU0OVNOYXl6Rmk3MTNVWnA1TkM?oc=5",
@@ -12197,14 +12088,14 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IdHVNLWh0NkUwWjhweTEzMTVodF9ZVU9VaVZnUDh6WlJSMUlwQUpEdTc5dnZyR2puNDFmckJLeHVlSWtVLV9TOEM3R0FwaVdQMGg2Z01KbC1CSmNJUXJTdHlxU3p2R3FtVnfSAW9BVV95cUxNNGYxTDFXYzFvS1pSNHg4endYMEphbUhtMG1pNzBidHdzREpZTks5eW4yd3M4YlpzSmdxWUlzUGNnOHo0aTRIcEx6ekV4cjdSOVhXMW9HUWg2NjQ3cnU2ZVNNZVNCTURiSmYxcTFva28?oc=5",
-      "title": "沈伯洋監督の「市民の夜」は35万人以上の視聴者を集めた。聴覚障害のある上司が現れ、花を渡し、手話で親指を立てた。",
-      "summary": "沈伯洋監督の「市民の夜」は35万人以上の視聴者を集めた。聴覚障害のある上司が現れ、花を渡し、手話で親指を立てた。",
-      "originalTitle": "沈伯洋「市民之夜」吸逾35萬人觀看 聽障老闆現身贈花、手語比讚",
-      "originalSummary": "沈伯洋「市民之夜」吸逾35萬人觀看 聽障老闆現身贈花、手語比讚",
-      "sourceName": "自由時報",
-      "sourceUrl": "https://news.ltn.com.tw",
-      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmdNYXhWYlJxbXJtUWdMMFJjYUJPTmJfNU15Q2lGRlF4Z0xxSlZvOXpQeDRwNDhObm1tMEJqU29CSmJTVzduQXlYNGdkWmIwWndOdFhxWHVZa21zT2ZDbEpOdVdxUWM4OFNGOF96ZWZ6WUFuUWVDZTFiRHUwMG9PLWF5UC1wSThtVFlQOUZ6eFpIYXF1ei13aEZvU1FfS3VvQmZiMlR3?oc=5",
+      "title": "スペインの聴覚学が市場を拡大: 補聴器普及率が 45.7% に上昇",
+      "summary": "スペインの聴覚学が市場を拡大: 補聴器普及率が 45.7% に上昇",
+      "originalTitle": "La audiología española gana mercado: la penetración de los audífonos sube al 45,7%",
+      "originalSummary": "La audiología española gana mercado: la penetración de los audífonos sube al 45,7%",
+      "sourceName": "Modaengafas.com",
+      "sourceUrl": "https://modaengafas.com",
+      "publishedAt": "2026-11-27T15:11:13.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -12212,19 +12103,24 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "asia_oceania",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 21,
+      "discoveryRegion": "europe_cis",
+      "topic": "health",
+      "topicLabel": "医療・補聴",
+      "curationScore": 20,
       "curationSignals": [
-        "聽障",
-        "手語",
+        "audífono",
+        "audífonos",
         "multilingual"
       ],
-      "sourceDomain": "news.ltn.com.tw",
+      "sourceDomain": "modaengafas.com",
       "sourcePriority": 50,
       "sourceMode": "regional-fresh",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "thumbnail": {
+        "url": "https://img.modaengafas.com/wp-content/uploads/2025/04/audifonos-cuaderno.jpg",
+        "source": "og:image",
+        "pageUrl": "https://modaengafas.com/la-audiologia-espanola-gana-mercado-la-penetracion-de-los-audifonos-sube-al-457"
+      }
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMGlKMVBxcHdVNVByWnV0bzNFX2dUZnQ4dXp6Y0czcjJjeGZVU2JrT2pFcnMxc1EyUm5lLWhMdWJQQ0J0SXU1ZHVfd19oRXE2Tk1HTVZGMGZtQnZVZWVrNkxpeXExRkp5ZnhTcUdiOHEtdkU2OWh5Q2ZEbHJvRzdLUjkxUldEeUZVVF9FdWdUbnNVTzl6TkptT2k2M2ZPU3RvY1VIYU55OVhBT1pKczFwRER6c0pQdm1fNk40dm5wUElzQzBvZXFLQmx4Q2NuMXdERGdkbm4tb9IB6wFBVV95cUxNc2k1bktrR3BTamFCeWpGN0xfcWJob3BCTWFRRVpjYnZPdUI0c0JSRjNfd0pUOFhadXZ2dUV2X1FDUmxEZHRZVFVQbUROTHpLZjYtV2wydFZtTDlFTW9vU2JQMEFVVG9JdTdjODhGb2NTcEJaY2VQWTltZ3pNb3VZODlaWkRlWEpHTk9EOWZqX3hDcWdtei1EbGp4Ym5VQkNhOUUzb0Q4SkdwMG95SzhvWHpkWHRlQ2Nnb1daZ0l3UUduUmVDUHBsakxyYVdhR3hhUlhtQl9HdFh6QkdXLWp4MHZSaFQ1dWhtbFNj?oc=5",
@@ -12349,14 +12245,14 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5vX3RRWkVKWFA5bXZSekRlUHljOEU5VFZmejZ3cVdGbWpJYk1RSWJINk8zUFBqbUFOVWtFclNYajZQMXJQS0pNNdIBTEFVX3lxTFBsLXlQdXBpZHpaNlhDWGFxTFdRcVd3TWlHbzNjVU1DMFdudThmZVRpNWJrQ2MyZnNRU1N6eVNLVXc1NGJDX0F2eWE5M0c?oc=5",
-      "title": "35万人が泣いた！聴覚障害のある花屋の店主が生放送で手話で花を贈りました。シェン・ボーヤンは振り返り、こっそり涙をぬぐった。",
-      "summary": "35万人が泣いた！聴覚障害のある花屋の店主が生放送で手話で花を贈りました。シェン・ボーヤンは振り返り、こっそり涙をぬぐった。",
-      "originalTitle": "看哭35萬人！聽障花店老闆登直播比手語獻花 沈伯洋轉身偷拭淚",
-      "originalSummary": "看哭35萬人！聽障花店老闆登直播比手語獻花 沈伯洋轉身偷拭淚",
-      "sourceName": "三立新聞",
-      "sourceUrl": "https://www.setn.com",
-      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQenIzZF8tSFYwZmpVRjBZOXB2akktUzFheGRCOFZzQlJaT0pXTkpmMDI4X3NhdzM1WV81cjVDcDYyQmhpSnhoTW03T2FIX3k1M1VVOTl1ZU50UTFIWmRob1FfQjNIU1NtdmpzcU9QUGViTEwwcTFqSkxRbVdib2d0UzNLRV9Fc3BBeklReXZ2QXV6MURkcjNsdHB2c0s5bWMxWGNFSHhBS2o0blNnMmxnRWlndWt2UlhTQ19Wb2FhNFhORUJUbUZtcXpIcUZrS0ZETkNVNWtvQUtfUlRDWVBOT09JbUpqNU1tY1JaajExMDJISzRidlVTVEZVTUhaMVVWTDd0TndiMTNZa0lsN0RKSndIcUtPSk1kcHhPaTkza3FSbU0zYl95MDNEMXFBQXpyVkZicDBsd1FJZVJo?oc=5",
+      "title": "バレンシアは、ろう者向けのアクセシビリティ オフィスを設立するために約 22,000 ユーロの補助金を出し、ろう者の若者の意思疎通の自律化に取り組んでいます。",
+      "summary": "バレンシアは、ろう者向けのアクセシビリティ オフィスを設立するために約 22,000 ユーロの補助金を出し、ろう者の若者の意思疎通の自律化に取り組んでいます。",
+      "originalTitle": "València apuesta por la autonomía comunicativa de los jóvenes sordos con una subvención de casi 22.000 euros para crear una oficina de accesibilidad sensorial",
+      "originalSummary": "València apuesta por la autonomía comunicativa de los jóvenes sordos con una subvención de casi 22.000 euros para crear una oficina de accesibilidad sensorial",
+      "sourceName": "València Extra",
+      "sourceUrl": "https://www.valenciaextra.com",
+      "publishedAt": "2026-11-27T12:49:01.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -12364,23 +12260,23 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "asia_oceania",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 21,
+      "discoveryRegion": "europe_cis",
+      "topic": "general",
+      "topicLabel": "一般",
+      "curationScore": 22,
       "curationSignals": [
-        "聽障",
-        "手語",
+        "sordo",
+        "sordos",
         "multilingual"
       ],
-      "sourceDomain": "setn.com",
+      "sourceDomain": "valenciaextra.com",
       "sourcePriority": 50,
       "sourceMode": "regional-fresh",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
       "thumbnail": {
-        "url": "https://attach.setn.com/newsimages/2026/11/27/5805820-PH.jpg",
+        "url": "https://www.valenciaextra.com/uploads/s1/17/42/30/61/a256679160bc96f5bdac7b08847d7c1e_46_1200x675.jpeg",
         "source": "og:image",
-        "pageUrl": "https://www.setn.com/news/1946061"
+        "pageUrl": "https://www.valenciaextra.com/es/valencia/valencia-apuesta-por-la-autonomia-comunicativa-de-los-jovenes-sordos-con-una-subvencion-de-casi-22-000-euros-para-crear-una-oficina-de-accesibilidad-sensorial_605553_102.html"
       }
     },
     {
@@ -12456,14 +12352,14 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WZHlFSkFScU1DOVNVYmZjS2FFVDVlSXNEY3hRY0dzT1h5ZzU2aFF6RE1HTk9CSEtCX3ZQLWtSenU5QlNrbjJ3a0lGdUFBTU94MTJ6dW5Md29SRVlwTGfSAUtBVV95cUxQQk5YaEdrZ1FrRDg0bVg5Q2wwY3MtTF9fc0VNaEE3UktCSXliRzMyVGZKaUU1dEZsUURqa2d6Rk9iY1lJRUNfMTVORFU?oc=5",
-      "title": "シェン・ボーヤンは泣きそうになった！聴覚障害のある花屋の店主が現れ、興奮しながら手話で応援を表明",
-      "summary": "シェン・ボーヤンは泣きそうになった！聴覚障害のある花屋の店主が現れ、興奮しながら手話で応援を表明",
-      "originalTitle": "沈伯洋淚水打轉差點潰堤！聽障花店老闆現身 激動比手語表達支持",
-      "originalSummary": "沈伯洋淚水打轉差點潰堤！聽障花店老闆現身 激動比手語表達支持",
-      "sourceName": "ETtoday新聞雲",
-      "sourceUrl": "https://www.ettoday.net",
-      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSkNweU1BSktCTW45WHRNQklKaDlZMFhoSlJDTHc1eG81dGxPODFaVGJYVHFxSGxLVGZ6dmFxTEtQbHVab2VBS1ZlTmd3TzJ3YU9aUmlTdVYySGlEeHM2YVhhNVhKY2dVZTB3bGtydWxLU0xBZVh5azhCNm1zY1B0blJxODI4eXBDYWZkMjhVRFVjVVJsREp3OW1kVEVpRDlOcjBrMG00M2w5d1NzVFBBX2theldpUnFVXzUyMVczQkJOWUpzb2NaUlhsUkg5Z1NwS0dRN0YwOUdxY19rTTBGYmt0cC1qdXBsMFFSdlNJSVJBTGFPRGc?oc=5",
+      "title": "廃棄物の分別収集は手話を話す：持続可能性と包括性の学校でプルアーズと協力",
+      "summary": "廃棄物の分別収集は手話を話す：持続可能性と包括性の学校でプルアーズと協力",
+      "originalTitle": "La raccolta differenziata parla la lingua dei segni: con Plures a scuola di sostenibilità e inclusione",
+      "originalSummary": "La raccolta differenziata parla la lingua dei segni: con Plures a scuola di sostenibilità e inclusione",
+      "sourceName": "Greenreport.it",
+      "sourceUrl": "https://www.greenreport.it",
+      "publishedAt": "2026-11-27T08:01:51.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -12471,23 +12367,22 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "asia_oceania",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 21,
+      "discoveryRegion": "europe_cis",
+      "topic": "education",
+      "topicLabel": "教育",
+      "curationScore": 17,
       "curationSignals": [
-        "聽障",
-        "手語",
+        "lingua dei segni",
         "multilingual"
       ],
-      "sourceDomain": "ettoday.net",
+      "sourceDomain": "greenreport.it",
       "sourcePriority": 50,
       "sourceMode": "regional-fresh",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
       "thumbnail": {
-        "url": "https://cdn2.ettoday.net/images/9036/e9036471.jpg",
+        "url": "https://www.greenreport.it/images/news/Plures_Alia_Lis_Galilei_2.jpeg",
         "source": "og:image",
-        "pageUrl": "https://www.ettoday.net/news/20261127/3279651.htm"
+        "pageUrl": "https://www.greenreport.it/news/educazione-e-formazione/65187-la-raccolta-differenziata-parla-la-lingua-dei-segni-con-plures-a-scuola-di-sostenibilita-e-inclusione"
       }
     },
     {
@@ -12576,13 +12471,13 @@
       "japanesePostEditModel": null
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yRnp1MjNxQjB3OVJGNkJJU2ZpZTRoaHR6bThFbEFISkx4dXNxdVhPbGVZYm4xRkwtZFFMSDFJWWw1WTIweDAtZ3VKbGYzeVZrXzlZZG12ODJEQjlt?oc=5",
-      "title": "ライブサプライズ！聴覚障害のある花屋の店主がシェン・ボーヤンさんを泣かせるために手話の祝福を添えて花を贈る |政治的焦点",
-      "summary": "ライブサプライズ！聴覚障害のある花屋の店主がシェン・ボーヤンさんを泣かせるために手話の祝福を添えて花を贈る |政治的焦点",
-      "originalTitle": "直播驚喜！聽障花店老闆送花給沈伯洋手語祝福逼哭網| 政治焦點",
-      "originalSummary": "直播驚喜！聽障花店老闆送花給沈伯洋手語祝福逼哭網| 政治焦點",
-      "sourceName": "太報 TaiSounds",
-      "sourceUrl": "https://www.taisounds.com",
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IdHVNLWh0NkUwWjhweTEzMTVodF9ZVU9VaVZnUDh6WlJSMUlwQUpEdTc5dnZyR2puNDFmckJLeHVlSWtVLV9TOEM3R0FwaVdQMGg2Z01KbC1CSmNJUXJTdHlxU3p2R3FtVnfSAW9BVV95cUxNNGYxTDFXYzFvS1pSNHg4endYMEphbUhtMG1pNzBidHdzREpZTks5eW4yd3M4YlpzSmdxWUlzUGNnOHo0aTRIcEx6ekV4cjdSOVhXMW9HUWg2NjQ3cnU2ZVNNZVNCTURiSmYxcTFva28?oc=5",
+      "title": "沈伯洋監督の「市民の夜」は35万人以上の視聴者を集めた。聴覚障害のある上司が現れ、花を渡し、手話で親指を立てた。",
+      "summary": "沈伯洋監督の「市民の夜」は35万人以上の視聴者を集めた。聴覚障害のある上司が現れ、花を渡し、手話で親指を立てた。",
+      "originalTitle": "沈伯洋「市民之夜」吸逾35萬人觀看 聽障老闆現身贈花、手語比讚",
+      "originalSummary": "沈伯洋「市民之夜」吸逾35萬人觀看 聽障老闆現身贈花、手語比讚",
+      "sourceName": "自由時報",
+      "sourceUrl": "https://news.ltn.com.tw",
       "publishedAt": "2026-11-27T08:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
@@ -12600,15 +12495,10 @@
         "手語",
         "multilingual"
       ],
-      "sourceDomain": "taisounds.com",
+      "sourceDomain": "news.ltn.com.tw",
       "sourcePriority": 50,
       "sourceMode": "regional-fresh",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "thumbnail": {
-        "url": "https://cdn.taisounds.com/newsimages/img/2026/1127/9fbc45aaf72f440eb12a1d32cf99b4af.jpg",
-        "source": "og:image",
-        "pageUrl": "https://www.taisounds.com/news/content/71/312279"
-      }
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdlVFRmx4VEptMmJ1X0t5T21ZSXBKM25mMmk1SzNwQ093YWhsTXJlSk44TURUVlVMQkQtY2JLYS1sa19ob3RzQjFyOS0tSFdrRllhTDlfYlpGVEpRZkNhRmFfZkZadVRrZW1BSndaajI2eVExbXpZcV91OTBEN2hmTVNOalV0blpuSWg1aGFYNUs5UWE0MVE?oc=5",
@@ -12648,13 +12538,13 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RNjVDOWZ1eHVsa21WcDkwMWJlbHZqa1J1V2lBWVd6by1mamUzcnBBTExNV2hleHJYS1FEajVqNUw3Y2tidzZmZW1VdTlKVzZjUkNycEdOUFNXdmZy?oc=5",
-      "title": "聴覚障害のある花屋さんが手話で花を贈ります！シェン・ボーヤンさんは生放送室で泣き崩れた",
-      "summary": "聴覚障害のある花屋さんが手話で花を贈ります！シェン・ボーヤンさんは生放送室で泣き崩れた",
-      "originalTitle": "聽障花店伯獻花比手語！沈伯洋淚灑直播間",
-      "originalSummary": "聽障花店伯獻花比手語！沈伯洋淚灑直播間",
-      "sourceName": "鏡週刊Mirror Media",
-      "sourceUrl": "https://www.mirrormedia.mg",
+      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5vX3RRWkVKWFA5bXZSekRlUHljOEU5VFZmejZ3cVdGbWpJYk1RSWJINk8zUFBqbUFOVWtFclNYajZQMXJQS0pNNdIBTEFVX3lxTFBsLXlQdXBpZHpaNlhDWGFxTFdRcVd3TWlHbzNjVU1DMFdudThmZVRpNWJrQ2MyZnNRU1N6eVNLVXc1NGJDX0F2eWE5M0c?oc=5",
+      "title": "35万人が泣いた！聴覚障害のある花屋の店主が生放送で手話で花を贈りました。シェン・ボーヤンは振り返り、こっそり涙をぬぐった。",
+      "summary": "35万人が泣いた！聴覚障害のある花屋の店主が生放送で手話で花を贈りました。シェン・ボーヤンは振り返り、こっそり涙をぬぐった。",
+      "originalTitle": "看哭35萬人！聽障花店老闆登直播比手語獻花 沈伯洋轉身偷拭淚",
+      "originalSummary": "看哭35萬人！聽障花店老闆登直播比手語獻花 沈伯洋轉身偷拭淚",
+      "sourceName": "三立新聞",
+      "sourceUrl": "https://www.setn.com",
       "publishedAt": "2026-11-27T08:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
@@ -12672,14 +12562,14 @@
         "手語",
         "multilingual"
       ],
-      "sourceDomain": "mirrormedia.mg",
+      "sourceDomain": "setn.com",
       "sourcePriority": 50,
       "sourceMode": "regional-fresh",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
       "thumbnail": {
         "url": "https://attach.setn.com/newsimages/2026/11/27/5805820-PH.jpg",
         "source": "og:image",
-        "pageUrl": "https://www.mirrormedia.mg/external/setn_1946061"
+        "pageUrl": "https://www.setn.com/news/1946061"
       }
     },
     {
@@ -12720,13 +12610,13 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03UVUxOEJjTS13a2I2R2RQYlhucWlQZzRXcVpNcmRYNFBWMUo3akJWM2JSaFo5ODRsTUVEbEc0c0V4SVMySTYwMDNnUllIanZHWWlj?oc=5",
-      "title": "市民の夜の最も温かい映像！聴覚障害のある花市場のオーナーが沈博洋のスタッフに手話で告白し涙を流した - Mirror",
-      "summary": "市民の夜の最も温かい映像！聴覚障害のある花市場のオーナーが沈博洋のスタッフに手話で告白し涙を流した - Mirror",
-      "originalTitle": "市民之夜最暖畫面！聽障花市老闆手語告白沈伯洋幕僚哽咽落淚- 鏡報",
-      "originalSummary": "市民之夜最暖畫面！聽障花市老闆手語告白沈伯洋幕僚哽咽落淚- 鏡報",
-      "sourceName": "鏡報",
-      "sourceUrl": "https://www.mirrordaily.news",
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WZHlFSkFScU1DOVNVYmZjS2FFVDVlSXNEY3hRY0dzT1h5ZzU2aFF6RE1HTk9CSEtCX3ZQLWtSenU5QlNrbjJ3a0lGdUFBTU94MTJ6dW5Md29SRVlwTGfSAUtBVV95cUxQQk5YaEdrZ1FrRDg0bVg5Q2wwY3MtTF9fc0VNaEE3UktCSXliRzMyVGZKaUU1dEZsUURqa2d6Rk9iY1lJRUNfMTVORFU?oc=5",
+      "title": "シェン・ボーヤンは泣きそうになった！聴覚障害のある花屋の店主が現れ、興奮しながら手話で応援を表明",
+      "summary": "シェン・ボーヤンは泣きそうになった！聴覚障害のある花屋の店主が現れ、興奮しながら手話で応援を表明",
+      "originalTitle": "沈伯洋淚水打轉差點潰堤！聽障花店老闆現身 激動比手語表達支持",
+      "originalSummary": "沈伯洋淚水打轉差點潰堤！聽障花店老闆現身 激動比手語表達支持",
+      "sourceName": "ETtoday新聞雲",
+      "sourceUrl": "https://www.ettoday.net",
       "publishedAt": "2026-11-27T08:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
@@ -12744,14 +12634,14 @@
         "手語",
         "multilingual"
       ],
-      "sourceDomain": "mirrordaily.news",
+      "sourceDomain": "ettoday.net",
       "sourcePriority": 50,
       "sourceMode": "regional-fresh",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
       "thumbnail": {
-        "url": "https://statics-prod.mirrordaily.news/images/64482060-6398-4513-816f-80cfe5994229.jpg",
+        "url": "https://cdn2.ettoday.net/images/9036/e9036471.jpg",
         "source": "og:image",
-        "pageUrl": "https://www.mirrordaily.news/story/100632"
+        "pageUrl": "https://www.ettoday.net/news/20261127/3279651.htm"
       }
     },
     {
@@ -12792,13 +12682,13 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnpMbThVdmVLUDhLamRGbGhybHJQUDZDLWY1cTEwdmVHR1lLaUZWMjZFcEs2YndUcVM5WFFSSFZidkRUczgyMEpjcVphVFpaelJCQ1VpVmRPZGNpTjh3NmQ4ZUVIQVZjMHo2RHN4T1kyek9vQkRvS1hXLXoyVzZTUklpallwNFQ5MjlzSg?oc=5",
-      "title": "聴覚障害のある花市場の店主が手話で応援を表明！シェン・ボーヤンの目には涙があふれていた",
-      "summary": "聴覚障害のある花市場の店主が手話で応援を表明！シェン・ボーヤンの目には涙があふれていた",
-      "originalTitle": "花市聽障老闆手語力挺！沈伯洋眼眶泛淚",
-      "originalSummary": "花市聽障老闆手語力挺！沈伯洋眼眶泛淚",
-      "sourceName": "PChome Online 新聞",
-      "sourceUrl": "https://news.pchome.com.tw",
+      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yRnp1MjNxQjB3OVJGNkJJU2ZpZTRoaHR6bThFbEFISkx4dXNxdVhPbGVZYm4xRkwtZFFMSDFJWWw1WTIweDAtZ3VKbGYzeVZrXzlZZG12ODJEQjlt?oc=5",
+      "title": "ライブサプライズ！聴覚障害のある花屋の店主がシェン・ボーヤンさんを泣かせるために手話の祝福を添えて花を贈る |政治的焦点",
+      "summary": "ライブサプライズ！聴覚障害のある花屋の店主がシェン・ボーヤンさんを泣かせるために手話の祝福を添えて花を贈る |政治的焦点",
+      "originalTitle": "直播驚喜！聽障花店老闆送花給沈伯洋手語祝福逼哭網| 政治焦點",
+      "originalSummary": "直播驚喜！聽障花店老闆送花給沈伯洋手語祝福逼哭網| 政治焦點",
+      "sourceName": "太報 TaiSounds",
+      "sourceUrl": "https://www.taisounds.com",
       "publishedAt": "2026-11-27T08:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
@@ -12816,10 +12706,15 @@
         "手語",
         "multilingual"
       ],
-      "sourceDomain": "news.pchome.com.tw",
+      "sourceDomain": "taisounds.com",
       "sourcePriority": 50,
       "sourceMode": "regional-fresh",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "thumbnail": {
+        "url": "https://cdn.taisounds.com/newsimages/img/2026/1127/9fbc45aaf72f440eb12a1d32cf99b4af.jpg",
+        "source": "og:image",
+        "pageUrl": "https://www.taisounds.com/news/content/71/312279"
+      }
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQUtIMFg1Zm9adGVUNDNSQUxsdVlobVowazZyMklHdFlsb3FMYzk0cmpEWmg1aG1seWc0Tzd5VmFCei1vRG1qUGs1TXZra1ZLQTFvZDVoN3pybjZNSHJwdlpFQmRhV1drM3hVQ1FuTHdxbXlHMU9sOUg2TlJMWmZsSUNnVWUxWXBKY2NGdHJzb2pXdDRzTHpiVG85eXI5WVhmR2VzdHRubjFhZjhXMG9IR2hjZnZtYVFEWFRLOHpfaXNodHR3dXd1UlNSRS02LV9nSW13UUpn?oc=5",
@@ -12859,13 +12754,13 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN1gxR09nSVMwODVFZG94R2NJb19fR25peVl3Qm9VRGtlVGtoaWdTOG5UcTBMbV9tVnhteFFreDA0ejVVd2hoZGV6WjR5YUItY2JKM3JNa1FIVGIyNGUtS0d1YVl5MDEtd29PMzRqVEtPUlZYbUtIcm0wRzBsSUpGNDlCeWF1WTJfdlNCcGJzWEhkdUhJUnE4d212eXVlQ2FHT2lGQnlkNnhoOG0yU2VOV2FFVXlBNEMxRHZNbFIyYUk4MU9sN2c0N1BObG45NUYxNzZQb1M3eHVXU2FZc2dyaw?oc=5",
-      "title": "ろう者牧会はサントゥアリオ・デ・ラ・シンタでの感謝のミサで創立25周年を祝う",
-      "summary": "ろう者牧会はサントゥアリオ・デ・ラ・シンタでの感謝のミサで創立25周年を祝う",
-      "originalTitle": "La Pastoral de Sordos celebra su XXV aniversario con una Misa de acción de gracias en el Santuario de la Cinta",
-      "originalSummary": "La Pastoral de Sordos celebra su XXV aniversario con una Misa de acción de gracias en el Santuario de la Cinta",
-      "sourceName": "Diócesis de Huelva",
-      "sourceUrl": "https://diocesisdehuelva.es",
+      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RNjVDOWZ1eHVsa21WcDkwMWJlbHZqa1J1V2lBWVd6by1mamUzcnBBTExNV2hleHJYS1FEajVqNUw3Y2tidzZmZW1VdTlKVzZjUkNycEdOUFNXdmZy?oc=5",
+      "title": "聴覚障害のある花屋さんが手話で花を贈ります！シェン・ボーヤンさんは生放送室で泣き崩れた",
+      "summary": "聴覚障害のある花屋さんが手話で花を贈ります！シェン・ボーヤンさんは生放送室で泣き崩れた",
+      "originalTitle": "聽障花店伯獻花比手語！沈伯洋淚灑直播間",
+      "originalSummary": "聽障花店伯獻花比手語！沈伯洋淚灑直播間",
+      "sourceName": "鏡週刊Mirror Media",
+      "sourceUrl": "https://www.mirrormedia.mg",
       "publishedAt": "2026-11-27T08:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
@@ -12874,23 +12769,23 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "europe_cis",
-      "topic": "general",
-      "topicLabel": "一般",
-      "curationScore": 20,
+      "discoveryRegion": "asia_oceania",
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 21,
       "curationSignals": [
-        "sordo",
-        "sordos",
+        "聽障",
+        "手語",
         "multilingual"
       ],
-      "sourceDomain": "diocesisdehuelva.es",
+      "sourceDomain": "mirrormedia.mg",
       "sourcePriority": 50,
       "sourceMode": "regional-fresh",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
       "thumbnail": {
-        "url": "https://diocesisdehuelva.es/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-22.01.15.jpeg",
+        "url": "https://attach.setn.com/newsimages/2026/11/27/5805820-PH.jpg",
         "source": "og:image",
-        "pageUrl": "https://diocesisdehuelva.es/2026/11/la-pastoral-de-sordos-celebra-su-xxv-aniversario-con-una-misa-de-accion-de-gracias-en-el-santuario-de-la-cinta/"
+        "pageUrl": "https://www.mirrormedia.mg/external/setn_1946061"
       }
     },
     {
@@ -12930,13 +12825,13 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMijANBVV95cUxNMWpBZUJ1UkxwMC1aQzFMU1ZZUGRUc0VvWUdKYndFYmdZQXZzcWN6NjBWWXREVlBQUk1TVDE2cWRxUV9aMElfS21NU09mWUpzdGMydkt1ODNHN3pseTBOU0o2TlBuakdmWHJrNXplOXEtYXFXeGp5WFoyNmY1UzdNMnN4MnJQWldDN2ozc2NqNFMwZ2FqQjBZbzA1YUIxaVR0WUJWQzFzb3g3ZnFiUnp1cS1Pa1dIeVRmUnMyS1hSRVlzZE9zOUpaT256Ykw0Z0NzZXRPSmtoUWc3NG5jbWFTWkE5SUI5S1B6RU9wbmFKdWRhSjRScHBaVTh6RVdERUU3bk9oRDR0ZXhRanFDdkZrX25aM3c3TmZwMmV5SnFEWEJocVZBX1FNeDVuZ3A5Q3BOZnRWRVZFM3FpZ05RN2pnVmRmNHg4LTZYZ3ktY1h2b0tpVy1SY0lUY25RbUpEN1pGYmtpc0hQVUFsek5uLVhlRXZNNTVTOTN2OU00WV85MmVkc29OUzRuVXExSTk?oc=5",
-      "title": "ゴミの分別収集は手話を話します。サステナビリティとインクルージョンの学校で Plures と",
-      "summary": "ゴミの分別収集は手話を話します。サステナビリティとインクルージョンの学校で Plures と",
-      "originalTitle": "La raccolta differenziata parla la lingua dei segni Con Plures a scuola di sostenibilità e inclusione",
-      "originalSummary": "La raccolta differenziata parla la lingua dei segni Con Plures a scuola di sostenibilità e inclusione",
-      "sourceName": "Firenze e dintorni",
-      "sourceUrl": "https://www.firenzedintorni.it",
+      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03UVUxOEJjTS13a2I2R2RQYlhucWlQZzRXcVpNcmRYNFBWMUo3akJWM2JSaFo5ODRsTUVEbEc0c0V4SVMySTYwMDNnUllIanZHWWlj?oc=5",
+      "title": "市民の夜の最も温かい映像！聴覚障害のある花市場のオーナーが沈博洋のスタッフに手話で告白し涙を流した - Mirror",
+      "summary": "市民の夜の最も温かい映像！聴覚障害のある花市場のオーナーが沈博洋のスタッフに手話で告白し涙を流した - Mirror",
+      "originalTitle": "市民之夜最暖畫面！聽障花市老闆手語告白沈伯洋幕僚哽咽落淚- 鏡報",
+      "originalSummary": "市民之夜最暖畫面！聽障花市老闆手語告白沈伯洋幕僚哽咽落淚- 鏡報",
+      "sourceName": "鏡報",
+      "sourceUrl": "https://www.mirrordaily.news",
       "publishedAt": "2026-11-27T08:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
@@ -12945,22 +12840,23 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "europe_cis",
-      "topic": "education",
-      "topicLabel": "教育",
-      "curationScore": 17,
+      "discoveryRegion": "asia_oceania",
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 21,
       "curationSignals": [
-        "lingua dei segni",
+        "聽障",
+        "手語",
         "multilingual"
       ],
-      "sourceDomain": "firenzedintorni.it",
+      "sourceDomain": "mirrordaily.news",
       "sourcePriority": 50,
       "sourceMode": "regional-fresh",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
       "thumbnail": {
-        "url": "https://www.firenzedintorni.it/image/1000x666/uploadedfiles/immagini/o_1k8ee1a7nq3r14o5kq6o5e1e4ek.jpg",
+        "url": "https://statics-prod.mirrordaily.news/images/64482060-6398-4513-816f-80cfe5994229.jpg",
         "source": "og:image",
-        "pageUrl": "https://www.firenzedintorni.it/it/articolo/51462/la-raccolta-differenziata-parla-la-lingua-dei-segni-con-plures-a-scuola-di-sostenibilita-e-inclusione-plures-porta-nelle-scuole-primarie-un-nuovo-percorso-educativo-che-unisce-cultura-ambientale-e-lingua-dei-segni-italiana.html"
+        "pageUrl": "https://www.mirrordaily.news/story/100632"
       }
     },
     {
@@ -13007,6 +12903,105 @@
         "url": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/10/05/68cfc226-5e36-4d62-b32b-a039d460395f/thumbnail/1200x630/2543df68699c1feb30912332c77cafae/07369cabbeb9acaca3db2d03c51039fc-0-1791244651196.png",
         "source": "og:image",
         "pageUrl": "https://www.cbsnews.com/sacramento/video/sacramento-theater-hosts-improv-show-for-local-deaf-community/"
+      }
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnpMbThVdmVLUDhLamRGbGhybHJQUDZDLWY1cTEwdmVHR1lLaUZWMjZFcEs2YndUcVM5WFFSSFZidkRUczgyMEpjcVphVFpaelJCQ1VpVmRPZGNpTjh3NmQ4ZUVIQVZjMHo2RHN4T1kyek9vQkRvS1hXLXoyVzZTUklpallwNFQ5MjlzSg?oc=5",
+      "title": "聴覚障害のある花市場の店主が手話で応援を表明！シェン・ボーヤンの目には涙があふれていた",
+      "summary": "聴覚障害のある花市場の店主が手話で応援を表明！シェン・ボーヤンの目には涙があふれていた",
+      "originalTitle": "花市聽障老闆手語力挺！沈伯洋眼眶泛淚",
+      "originalSummary": "花市聽障老闆手語力挺！沈伯洋眼眶泛淚",
+      "sourceName": "PChome Online 新聞",
+      "sourceUrl": "https://news.pchome.com.tw",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "region": "unknown",
+      "regionLabel": "地域未確認",
+      "regionEvidence": {
+        "method": "source-text-v1",
+        "status": "unconfirmed",
+        "mentions": []
+      },
+      "discoveryRegion": "asia_oceania",
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 21,
+      "curationSignals": [
+        "聽障",
+        "手語",
+        "multilingual"
+      ],
+      "sourceDomain": "news.pchome.com.tw",
+      "sourcePriority": 50,
+      "sourceMode": "regional-fresh",
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN1gxR09nSVMwODVFZG94R2NJb19fR25peVl3Qm9VRGtlVGtoaWdTOG5UcTBMbV9tVnhteFFreDA0ejVVd2hoZGV6WjR5YUItY2JKM3JNa1FIVGIyNGUtS0d1YVl5MDEtd29PMzRqVEtPUlZYbUtIcm0wRzBsSUpGNDlCeWF1WTJfdlNCcGJzWEhkdUhJUnE4d212eXVlQ2FHT2lGQnlkNnhoOG0yU2VOV2FFVXlBNEMxRHZNbFIyYUk4MU9sN2c0N1BObG45NUYxNzZQb1M3eHVXU2FZc2dyaw?oc=5",
+      "title": "ろう者牧会はサントゥアリオ・デ・ラ・シンタでの感謝のミサで創立25周年を祝う",
+      "summary": "ろう者牧会はサントゥアリオ・デ・ラ・シンタでの感謝のミサで創立25周年を祝う",
+      "originalTitle": "La Pastoral de Sordos celebra su XXV aniversario con una Misa de acción de gracias en el Santuario de la Cinta",
+      "originalSummary": "La Pastoral de Sordos celebra su XXV aniversario con una Misa de acción de gracias en el Santuario de la Cinta",
+      "sourceName": "Diócesis de Huelva",
+      "sourceUrl": "https://diocesisdehuelva.es",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "region": "unknown",
+      "regionLabel": "地域未確認",
+      "regionEvidence": {
+        "method": "source-text-v1",
+        "status": "unconfirmed",
+        "mentions": []
+      },
+      "discoveryRegion": "europe_cis",
+      "topic": "general",
+      "topicLabel": "一般",
+      "curationScore": 20,
+      "curationSignals": [
+        "sordo",
+        "sordos",
+        "multilingual"
+      ],
+      "sourceDomain": "diocesisdehuelva.es",
+      "sourcePriority": 50,
+      "sourceMode": "regional-fresh",
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "thumbnail": {
+        "url": "https://diocesisdehuelva.es/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-22.01.15.jpeg",
+        "source": "og:image",
+        "pageUrl": "https://diocesisdehuelva.es/2026/11/la-pastoral-de-sordos-celebra-su-xxv-aniversario-con-una-misa-de-accion-de-gracias-en-el-santuario-de-la-cinta/"
+      }
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijANBVV95cUxNMWpBZUJ1UkxwMC1aQzFMU1ZZUGRUc0VvWUdKYndFYmdZQXZzcWN6NjBWWXREVlBQUk1TVDE2cWRxUV9aMElfS21NU09mWUpzdGMydkt1ODNHN3pseTBOU0o2TlBuakdmWHJrNXplOXEtYXFXeGp5WFoyNmY1UzdNMnN4MnJQWldDN2ozc2NqNFMwZ2FqQjBZbzA1YUIxaVR0WUJWQzFzb3g3ZnFiUnp1cS1Pa1dIeVRmUnMyS1hSRVlzZE9zOUpaT256Ykw0Z0NzZXRPSmtoUWc3NG5jbWFTWkE5SUI5S1B6RU9wbmFKdWRhSjRScHBaVTh6RVdERUU3bk9oRDR0ZXhRanFDdkZrX25aM3c3TmZwMmV5SnFEWEJocVZBX1FNeDVuZ3A5Q3BOZnRWRVZFM3FpZ05RN2pnVmRmNHg4LTZYZ3ktY1h2b0tpVy1SY0lUY25RbUpEN1pGYmtpc0hQVUFsek5uLVhlRXZNNTVTOTN2OU00WV85MmVkc29OUzRuVXExSTk?oc=5",
+      "title": "ゴミの分別収集は手話を話します。サステナビリティとインクルージョンの学校で Plures と",
+      "summary": "ゴミの分別収集は手話を話します。サステナビリティとインクルージョンの学校で Plures と",
+      "originalTitle": "La raccolta differenziata parla la lingua dei segni Con Plures a scuola di sostenibilità e inclusione",
+      "originalSummary": "La raccolta differenziata parla la lingua dei segni Con Plures a scuola di sostenibilità e inclusione",
+      "sourceName": "Firenze e dintorni",
+      "sourceUrl": "https://www.firenzedintorni.it",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "region": "unknown",
+      "regionLabel": "地域未確認",
+      "regionEvidence": {
+        "method": "source-text-v1",
+        "status": "unconfirmed",
+        "mentions": []
+      },
+      "discoveryRegion": "europe_cis",
+      "topic": "education",
+      "topicLabel": "教育",
+      "curationScore": 17,
+      "curationSignals": [
+        "lingua dei segni",
+        "multilingual"
+      ],
+      "sourceDomain": "firenzedintorni.it",
+      "sourcePriority": 50,
+      "sourceMode": "regional-fresh",
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "thumbnail": {
+        "url": "https://www.firenzedintorni.it/image/1000x666/uploadedfiles/immagini/o_1k8ee1a7nq3r14o5kq6o5e1e4ek.jpg",
+        "source": "og:image",
+        "pageUrl": "https://www.firenzedintorni.it/it/articolo/51462/la-raccolta-differenziata-parla-la-lingua-dei-segni-con-plures-a-scuola-di-sostenibilita-e-inclusione-plures-porta-nelle-scuole-primarie-un-nuovo-percorso-educativo-che-unisce-cultura-ambientale-e-lingua-dei-segni-italiana.html"
       }
     },
     {
@@ -15898,77 +15893,6 @@
       "japanesePostEditModel": null
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSGNkUFp4bjlLTjZVUXdRUFlZdVMybEJ6REl6bFBBYnNRRmc1bW8wUGthTXFJQV9vdWdJazdPR2pacFd4X3hSZE0yRm4xMnJBNEpZTmJPcFhha3drRHNzb3JfbzE2d1JJSE9EUkFFUm1PVlc0OUhNLWVuUTczdVBzZ3BsUnJSZw?oc=5",
-      "title": "サクラメント州立大学のプログラムが、ろう学生の大学進学やキャリアの夢の実現を支援している。",
-      "summary": "サクラメント州立大学のプログラムが、ろう学生の大学進学やキャリアの夢の実現を支援している。",
-      "originalTitle": "Sacramento State program helps deaf students pursue college, career dreams",
-      "originalSummary": "Sacramento State program helps deaf students pursue college, career dreams",
-      "sourceName": "CBS News",
-      "sourceUrl": "https://www.cbsnews.com",
-      "publishedAt": "2026-09-29T07:00:00.000Z",
-      "region": "unknown",
-      "regionLabel": "地域未確認",
-      "regionEvidence": {
-        "method": "source-text-v1",
-        "status": "unconfirmed",
-        "mentions": []
-      },
-      "discoveryRegion": "americas",
-      "topic": "education",
-      "topicLabel": "教育",
-      "curationScore": 21,
-      "curationSignals": [
-        "deaf student",
-        "major-media"
-      ],
-      "sourceDomain": "cbsnews.com",
-      "sourcePriority": 84,
-      "sourceMode": "major-media",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
-      "japanesePostEditEngine": "openai_complimentary",
-      "japanesePostEditModel": "gpt-6.1-sol",
-      "thumbnail": {
-        "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/09/30/4b960f49-7d77-4fa4-b4ad-fd46067fd956/thumbnail/1200x630/94a437e6ed423786ff3b7c765c33b379/4p-pkg-p-csu-asl-progra-kmaxgcrf.jpg",
-        "source": "og:image",
-        "pageUrl": "https://www.cbsnews.com/sacramento/news/sacramento-state-program-deaf-students/"
-      }
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMzVSQVQ5aTlSMEpMT00tQk9XYXNPcnlScTh3WDVjX3F4azNJUE5SLWpGSkxITEZYUXVpSDNHX1Z0X2NWdTk1aXN3dHVUR3p5NWJIT2IyM1Frclc1alpMTmp5Mjg3dHJWMXN3QVBfQVNjcWo5c2twOFpzLWxDTnQ4YUVGMV9oQThha1RBdHNwQ3AxeXlrRlQzTzNNQUtlMGdoVS1zejZqbEF1cU1DM0VJVnRxeHVGZmVsVEpXVlA2S2NOVlJ3VHlxUUZ4RWsyZThTdHlPWS11THNPMlU?oc=5",
-      "title": "聴覚障害のある生徒 2 人がデジタル辞書を構築し、誰もが SA 手話の学習を支援できるようにする",
-      "summary": "聴覚障害のある生徒 2 人がデジタル辞書を構築し、誰もが SA 手話の学習を支援できるようにする",
-      "originalTitle": "Two deaf pupils build digital dictionary so anyone can help with SA sign language",
-      "originalSummary": "Two deaf pupils build digital dictionary so anyone can help with SA sign language",
-      "sourceName": "News24",
-      "sourceUrl": "https://www.news24.com",
-      "publishedAt": "2026-09-29T07:00:00.000Z",
-      "region": "unknown",
-      "regionLabel": "地域未確認",
-      "regionEvidence": {
-        "method": "source-text-v1",
-        "status": "unconfirmed",
-        "mentions": []
-      },
-      "discoveryRegion": "middle_east_africa",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 21,
-      "curationSignals": [
-        "sign language",
-        "major-media"
-      ],
-      "sourceDomain": "news24.com",
-      "sourcePriority": 82,
-      "sourceMode": "major-media",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "thumbnail": {
-        "url": "https://media24-news24-prod.web.arc-cdn.net/resizer/v2/RX57EQBIWNIZ5DLF7PRDM4QCHI.jpg?smart=true&auth=e42f9e3bd281252ab36174c61266f124a291bab72916bbb679d7811fc020c6b7&width=1200&height=630",
-        "source": "og:image",
-        "pageUrl": "https://www.news24.com/southafrica/schools-hub/two-deaf-pupils-build-digital-dictionary-so-anyone-can-help-with-sa-sign-language-20260929-0414/"
-      }
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd3AwaHp5T2UtUnFKMDJmUE1KekM1LVdYVEpMa3FvZ3RTcDVuNThyVmh4UlNtNDVBWUxPaVp6M3hHMUEtZDdNY2xfNXU5d2lKbDZXeXNNaVM4U2JoOGh1SE9vOEdRdU43ZlBqNC1pNmhTRUZVbnR6MkpPZHBRTlp5U0I0ZHdLQ1ZnYThDMEtQcjhqbkNYeThfaEVUSmxGTzFFX3c?oc=5",
       "title": "カナダ代表のデフリンピック出場が危ぶまれる",
       "summary": "カナダ代表のデフリンピック出場が危ぶまれる",
@@ -16053,43 +15977,6 @@
         "url": "https://www.rte.ie/images/002501b1.jpg",
         "source": "og:image",
         "pageUrl": "https://www.rte.ie/video/id/36785/"
-      }
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObUhpZDMwbnBTUDVaUGhUWG9FdTBJYldEWG45OG9nZnBOY2lYMkY5SHRVeGhVX1Q0QzBEX3FDVTFQUFUwajZldWY5TVFSTzl1SGFWdk9rYnltMVpjSFlIX0RxcXJvQ2t5R05idzVrTmJGdVVvQjNvSkZ5NDRBZnl1RzJqTmE0bzRtN0hXRzM4WnQ0MVEyOG5tbV8wZUhiaHNWYnR1Rl93VWVkZEpRWlVnSXBTOFBET3JlcXRkcm1LWnV0cnN3NUN3dHdZVVkzUdIB1AFBVV95cUxPa0EzVklEQ1FncFhzNExZM1lsNGtRQnhCOWI5MXRCaFRNbzNmalFpcGFFaHRtS0lZX0FzN0FuNWxOcVBISm1tYmVubHlpWEVFNlNISFpKRHNxY0JUd0NlNjlRTDhUM3NydjhvRlczR2RxM2U4QXRvdmY2eHQxdlpaNjlGeTZ5Q1dMd1M2MVZtQ0xOT3AyYm9jeHJHNTVvbDA0T2Fxc3Z1UGo0ci1CX25ZenZMaTVVcEFtc3NUVG9vckYxeWV3OG12TTFfRnJpN29BbThfUg?oc=5",
-      "title": "世界のさまざまな地域で使われている6つの手話を紹介する。",
-      "summary": "世界のさまざまな地域で使われている6つの手話を紹介する。",
-      "originalTitle": "6 sign languages from around the world",
-      "originalSummary": "6 sign languages from around the world",
-      "sourceName": "The Indian Express",
-      "sourceUrl": "https://indianexpress.com",
-      "publishedAt": "2026-09-23T07:00:00.000Z",
-      "region": "unknown",
-      "regionLabel": "地域未確認",
-      "regionEvidence": {
-        "method": "source-text-v1",
-        "status": "unconfirmed",
-        "mentions": []
-      },
-      "discoveryRegion": "asia_oceania",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 21,
-      "curationSignals": [
-        "sign language",
-        "major-media"
-      ],
-      "sourceDomain": "indianexpress.com",
-      "sourcePriority": 76,
-      "sourceMode": "major-media",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
-      "japanesePostEditEngine": "unknown",
-      "japanesePostEditModel": null,
-      "thumbnail": {
-        "url": "https://images.indianexpress.com/2026/09/sign-languages.png",
-        "source": "og:image",
-        "pageUrl": "https://indianexpress.com/photos/lifestyle-gallery/international-day-of-sign-languages-sign-languages-you-should-know-about-10890126/"
       }
     },
     {
@@ -16182,6 +16069,43 @@
       }
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSGNkUFp4bjlLTjZVUXdRUFlZdVMybEJ6REl6bFBBYnNRRmc1bW8wUGthTXFJQV9vdWdJazdPR2pacFd4X3hSZE0yRm4xMnJBNEpZTmJPcFhha3drRHNzb3JfbzE2d1JJSE9EUkFFUm1PVlc0OUhNLWVuUTczdVBzZ3BsUnJSZw?oc=5",
+      "title": "サクラメント州立大学のプログラムが、ろう学生の大学進学やキャリアの夢の実現を支援している。",
+      "summary": "サクラメント州立大学のプログラムが、ろう学生の大学進学やキャリアの夢の実現を支援している。",
+      "originalTitle": "Sacramento State program helps deaf students pursue college, career dreams",
+      "originalSummary": "Sacramento State program helps deaf students pursue college, career dreams",
+      "sourceName": "CBS News",
+      "sourceUrl": "https://www.cbsnews.com",
+      "publishedAt": "2026-09-29T07:00:00.000Z",
+      "region": "unknown",
+      "regionLabel": "地域未確認",
+      "regionEvidence": {
+        "method": "source-text-v1",
+        "status": "unconfirmed",
+        "mentions": []
+      },
+      "discoveryRegion": "americas",
+      "topic": "education",
+      "topicLabel": "教育",
+      "curationScore": 21,
+      "curationSignals": [
+        "deaf student",
+        "major-media"
+      ],
+      "sourceDomain": "cbsnews.com",
+      "sourcePriority": 84,
+      "sourceMode": "major-media",
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
+      "japanesePostEditEngine": "openai_complimentary",
+      "japanesePostEditModel": "gpt-6.1-sol",
+      "thumbnail": {
+        "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/09/30/4b960f49-7d77-4fa4-b4ad-fd46067fd956/thumbnail/1200x630/94a437e6ed423786ff3b7c765c33b379/4p-pkg-p-csu-asl-progra-kmaxgcrf.jpg",
+        "source": "og:image",
+        "pageUrl": "https://www.cbsnews.com/sacramento/news/sacramento-state-program-deaf-students/"
+      }
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcHJpTjJBMFhwbFI4OUdIMDJLUVZZYnAtSUM2MDVranhtaFZ6RnBFYjQtQ21lZzdTR01Hb2hpdDZOd3psQXFtbEhrSDlRRFRmOFZDYXRRV2kyVnRSUkxPUXdWdVdmWk9tR2JYX0w4VWVGNUFjbnF2aUhBbkFGUjlQVE9kY2RwWXc2eHlTXzV0UU1wbDVUaUVIbjhFbzkxam5BUElQU29rZ0RwMjM2dF9MMG9JRlFzRW13cGU1TFB5WTI4cmFPMVExZW1WS1hhUkFicnhhZXlHWGZqSm83UXVyOEN3TUNiWmFOangwNDduRdIB9AFBVV95cUxPZ1E4ZWFreGVxY3lndjRaWklTX05DUE55XzhTU0RBbHZ6Qzc5Wkp5QnVNSWpjbGhVVFhjY3lZWVZ6UEhnOXdDRE84MkRJcFZpN0F3cDZ4V2o5aUk4ckxQZEE2WkFMTm92UTlOWVZCREpXLTNHZklFQVdjWWtKQXRfOTNBWGtxTkoyT0EzRlVuNEtjSC1fLWtBVjBDTU1qRzZaY1JLZFBnajVpUFpDbDBKVnZBMFU4RWhCTmdpcXg4SUdPWXRpamhjS1p3bFRGZEdZTnBzbW5aNkgyRWNWRW1PQUsyQlRJSWx1S2xzbW1EQTdGN2Zz?oc=5",
       "title": "タタ・スチール財団が、ろう学生12人の全寮制学校への入学を実現した。",
       "summary": "タタ・スチール財団が、ろう学生12人の全寮制学校への入学を実現した。",
@@ -16267,38 +16191,6 @@
         "source": "og:image",
         "pageUrl": "https://www.theguardian.com/artanddesign/2026/sep/21/deaf-city-hub-cultural-centre"
       }
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNakUyWWE2R1NaVzRMTFdKS3B6bFdpY3c4LTRmYmRQRk5QX3dlRVFDT0tMVV9tMVpUVVhObVMxZmtzVnRkMmxUV2k3Q1U1WjFuellJYWY5bDY2Wm1wTVJGaWhGc0MxVFBpUHhkR3dzYWlmbnJkN1JHbHZEem9qTEgyaEdxOUI0NmRnUmYxMy1FVnlXM3V1Vk1KbDVTOEU0ZERGN2djd0lmWUpuUQ?oc=5",
-      "title": "活動家らが、すべての学校で手話を教えるよう求めている。",
-      "summary": "活動家らが、すべての学校で手話を教えるよう求めている。",
-      "originalTitle": "Activists want sign language taught in all schools",
-      "originalSummary": "Activists want sign language taught in all schools",
-      "sourceName": "Daily Monitor",
-      "sourceUrl": "https://www.monitor.co.ug",
-      "publishedAt": "2026-09-20T07:00:00.000Z",
-      "region": "unknown",
-      "regionLabel": "地域未確認",
-      "regionEvidence": {
-        "method": "source-text-v1",
-        "status": "unconfirmed",
-        "mentions": []
-      },
-      "discoveryRegion": "middle_east_africa",
-      "topic": "education",
-      "topicLabel": "教育",
-      "curationScore": 23,
-      "curationSignals": [
-        "sign language",
-        "major-media"
-      ],
-      "sourceDomain": "monitor.co.ug",
-      "sourcePriority": 74,
-      "sourceMode": "major-media",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
-      "japanesePostEditEngine": "unknown",
-      "japanesePostEditModel": null
     },
     {
       "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUnF5WFFNVUFVZ1h4d21sS0dpQ0xHOGFabWViUGR1MWloUUcyNC1xNTRkeWJoUmItMHAwOHRlUlUyYWFkaWVPVkRwdDdRbU1ROFMwRGhfa2VaODVzMFpUM2ppQVFjejlZOGlVT3ZjcFNaRXBKdlllSmlHUlBXQUlDOE0xMA?oc=5",
@@ -16393,6 +16285,40 @@
       }
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMzVSQVQ5aTlSMEpMT00tQk9XYXNPcnlScTh3WDVjX3F4azNJUE5SLWpGSkxITEZYUXVpSDNHX1Z0X2NWdTk1aXN3dHVUR3p5NWJIT2IyM1Frclc1alpMTmp5Mjg3dHJWMXN3QVBfQVNjcWo5c2twOFpzLWxDTnQ4YUVGMV9oQThha1RBdHNwQ3AxeXlrRlQzTzNNQUtlMGdoVS1zejZqbEF1cU1DM0VJVnRxeHVGZmVsVEpXVlA2S2NOVlJ3VHlxUUZ4RWsyZThTdHlPWS11THNPMlU?oc=5",
+      "title": "聴覚障害のある生徒 2 人がデジタル辞書を構築し、誰もが SA 手話の学習を支援できるようにする",
+      "summary": "聴覚障害のある生徒 2 人がデジタル辞書を構築し、誰もが SA 手話の学習を支援できるようにする",
+      "originalTitle": "Two deaf pupils build digital dictionary so anyone can help with SA sign language",
+      "originalSummary": "Two deaf pupils build digital dictionary so anyone can help with SA sign language",
+      "sourceName": "News24",
+      "sourceUrl": "https://www.news24.com",
+      "publishedAt": "2026-09-29T07:00:00.000Z",
+      "region": "unknown",
+      "regionLabel": "地域未確認",
+      "regionEvidence": {
+        "method": "source-text-v1",
+        "status": "unconfirmed",
+        "mentions": []
+      },
+      "discoveryRegion": "middle_east_africa",
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 21,
+      "curationSignals": [
+        "sign language",
+        "major-media"
+      ],
+      "sourceDomain": "news24.com",
+      "sourcePriority": 82,
+      "sourceMode": "major-media",
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "thumbnail": {
+        "url": "https://media24-news24-prod.web.arc-cdn.net/resizer/v2/RX57EQBIWNIZ5DLF7PRDM4QCHI.jpg?smart=true&auth=e42f9e3bd281252ab36174c61266f124a291bab72916bbb679d7811fc020c6b7&width=1200&height=630",
+        "source": "og:image",
+        "pageUrl": "https://www.news24.com/southafrica/schools-hub/two-deaf-pupils-build-digital-dictionary-so-anyone-can-help-with-sa-sign-language-20260929-0414/"
+      }
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ1JIZ2hWQWFubEZncWVGcXZleTNqanVaeWVBSmFzckZUMmo0eXhWLXh0Q2RVbjhuQjRnSE9OWDNhTlJCVDROVThYZFZTUEhoeXcwc2tJamJYYndkRHZWcWlqNkUxclJjLUwyQk9MeFNMaV94b3ZYQmU3WVBvTnlJNk1Fb1Z4eDZNNF93TWJvOTNLNGlZdHpidzAtdw?oc=5",
       "title": "アイルランド手話（ISL）が果たす重要な役割を動画で紹介する。",
       "summary": "アイルランド手話（ISL）が果たす重要な役割を動画で紹介する。",
@@ -16478,36 +16404,6 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYUlRWDRkWlVwckpYejRzeURBajgzUXU1SGhTd0h6U2dPUjVOcWh2alM3X0VJTTZzTDhnM19rcWE5QkJMMVlSRWNFSElaaW95TS1iUmx0cElYYXgwUDJtTnZIdTF6ZzZXSUl5VUdjaFN0Y01PZzRON0VVQnNJakc0NWFTS1NkMzZYc2Q1YmI0RVhyTU9EWmdVWW5mYjcyME9TS2pubGcyVjQ?oc=5",
-      "title": "クローズド キャプション (字幕) にアクセス/削除するにはどうすればよいですか?",
-      "summary": "クローズド キャプション (字幕) にアクセス/削除するにはどうすればよいですか?",
-      "originalTitle": "How can I access/remove Closed Captions (Subtitles)?",
-      "originalSummary": "How can I access/remove Closed Captions (Subtitles)?",
-      "sourceName": "ABC Help",
-      "sourceUrl": "https://help.abc.net.au",
-      "publishedAt": "2026-09-10T07:00:00.000Z",
-      "region": "unknown",
-      "regionLabel": "地域未確認",
-      "regionEvidence": {
-        "method": "source-text-v1",
-        "status": "unconfirmed",
-        "mentions": []
-      },
-      "discoveryRegion": "asia_oceania",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 26,
-      "curationSignals": [
-        "captions",
-        "subtitles",
-        "major-media"
-      ],
-      "sourceDomain": "abc.net.au",
-      "sourcePriority": 95,
-      "sourceMode": "major-media",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qLWJoZjB2YXJCZXZOalBaNDNGN052eW1fZWt4VWdNdm90N0htWDZzWkduMWtFRTR5QzlmcXVaV0tJdF9nUGVCbHVIdDUzNjB0MEpnaHFfcjN3SlpnZzJV?oc=5",
       "title": "ナイジェリアのろう者コミュニティのアーカイブ",
       "summary": "ナイジェリアのろう者コミュニティのアーカイブ",
@@ -16581,6 +16477,43 @@
       "japanesePostEditModel": null
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObUhpZDMwbnBTUDVaUGhUWG9FdTBJYldEWG45OG9nZnBOY2lYMkY5SHRVeGhVX1Q0QzBEX3FDVTFQUFUwajZldWY5TVFSTzl1SGFWdk9rYnltMVpjSFlIX0RxcXJvQ2t5R05idzVrTmJGdVVvQjNvSkZ5NDRBZnl1RzJqTmE0bzRtN0hXRzM4WnQ0MVEyOG5tbV8wZUhiaHNWYnR1Rl93VWVkZEpRWlVnSXBTOFBET3JlcXRkcm1LWnV0cnN3NUN3dHdZVVkzUdIB1AFBVV95cUxPa0EzVklEQ1FncFhzNExZM1lsNGtRQnhCOWI5MXRCaFRNbzNmalFpcGFFaHRtS0lZX0FzN0FuNWxOcVBISm1tYmVubHlpWEVFNlNISFpKRHNxY0JUd0NlNjlRTDhUM3NydjhvRlczR2RxM2U4QXRvdmY2eHQxdlpaNjlGeTZ5Q1dMd1M2MVZtQ0xOT3AyYm9jeHJHNTVvbDA0T2Fxc3Z1UGo0ci1CX25ZenZMaTVVcEFtc3NUVG9vckYxeWV3OG12TTFfRnJpN29BbThfUg?oc=5",
+      "title": "世界のさまざまな地域で使われている6つの手話を紹介する。",
+      "summary": "世界のさまざまな地域で使われている6つの手話を紹介する。",
+      "originalTitle": "6 sign languages from around the world",
+      "originalSummary": "6 sign languages from around the world",
+      "sourceName": "The Indian Express",
+      "sourceUrl": "https://indianexpress.com",
+      "publishedAt": "2026-09-23T07:00:00.000Z",
+      "region": "unknown",
+      "regionLabel": "地域未確認",
+      "regionEvidence": {
+        "method": "source-text-v1",
+        "status": "unconfirmed",
+        "mentions": []
+      },
+      "discoveryRegion": "asia_oceania",
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 21,
+      "curationSignals": [
+        "sign language",
+        "major-media"
+      ],
+      "sourceDomain": "indianexpress.com",
+      "sourcePriority": 76,
+      "sourceMode": "major-media",
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
+      "japanesePostEditEngine": "unknown",
+      "japanesePostEditModel": null,
+      "thumbnail": {
+        "url": "https://images.indianexpress.com/2026/09/sign-languages.png",
+        "source": "og:image",
+        "pageUrl": "https://indianexpress.com/photos/lifestyle-gallery/international-day-of-sign-languages-sign-languages-you-should-know-about-10890126/"
+      }
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdGx4emdlZUFUT0Z6b05rQXhJODJTVEtjUTUxZ213b182NUZvWDZ3dE5yUzhjb0xCYS1QUTBWbU5HS2ZFWEtGT3dGYmZlQzlrSEt1cGE0WXhzTEdvLWk0TGZjRXVkZnVwQkdzdW5DUmZMQ2xCUjlXRVhYUkpsX2wzR1hNakdieGF5c2R2cTRmY3YyQm90bzJSajhn?oc=5",
       "title": "AIやビデオ通訳の広がりが、地方都市でAuslan通訳の仕事に影響を及ぼしている。",
       "summary": "AIやビデオ通訳の広がりが、地方都市でAuslan通訳の仕事に影響を及ぼしている。",
@@ -16624,43 +16557,6 @@
         "url": "https://live-production.wcms.abc-cdn.net.au/04df17b9d36a5a6d6e787da32af946c4?impolicy=wcms_watermark_news&cropH=2139&cropW=3803&xPos=0&yPos=198&width=862&height=485&imformat=generic",
         "source": "og:image",
         "pageUrl": "https://www.abc.net.au/news/2026-09-07/deaf-hearing-impaired-auslan-services-changes/107084016"
-      }
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeVZGTHg2Yld4aFBlWmFXbXo0bXJxYWlwdjhQMExJRDNROTVSVXJnbjFtS3NJVDl4VW4tZEpNRFJFTmIzblNfUWhadW1RZlRMWFFPOEgxQlFGUlU0dnRjcDVvcUMzSVF4TmNNRVZXcFEyWVNqaWs1QkM1VlJXOURsQWUzNWF6VzEtdEVUblpDMFhCTmtBc0VHblVCYXdabUtfeVptd1pvV0FxcVQ2dzViS29IdUF6Z0xMcExCYWtWbw?oc=5",
-      "title": "Groove Armadaが、ダンス音楽によって起きた深刻な難聴と、その受け止めについて語りました。",
-      "summary": "Groove Armadaが、ダンス音楽によって起きた深刻な難聴と、その受け止めについて語りました。",
-      "originalTitle": "Groove Armada on the devastating hearing loss caused by dance music: ‘I was slightly in denial’",
-      "originalSummary": "Groove Armada on the devastating hearing loss caused by dance music: ‘I was slightly in denial’",
-      "sourceName": "The Independent",
-      "sourceUrl": "https://www.independent.co.uk",
-      "publishedAt": "2026-09-02T07:00:00.000Z",
-      "region": "unknown",
-      "regionLabel": "地域未確認",
-      "regionEvidence": {
-        "method": "source-text-v1",
-        "status": "unconfirmed",
-        "mentions": []
-      },
-      "discoveryRegion": "europe_cis",
-      "topic": "health",
-      "topicLabel": "医療・補聴",
-      "curationScore": 22,
-      "curationSignals": [
-        "hearing loss",
-        "major-media"
-      ],
-      "sourceDomain": "independent.co.uk",
-      "sourcePriority": 78,
-      "sourceMode": "major-media",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
-      "japanesePostEditEngine": "unknown",
-      "japanesePostEditModel": null,
-      "thumbnail": {
-        "url": "https://static.the-independent.com/2026/09/02/09/25135518-8da59640-4c12-4c74-86c2-a8f21271b0e9.jpg?width=1200&height=800&crop=1200:800",
-        "source": "og:image",
-        "pageUrl": "https://www.the-independent.com/life-style/health-and-families/health-news/groove-armada-hearing-loss-tinnitus-b3043313.html"
       }
     },
     {
@@ -16792,6 +16688,38 @@
       }
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNakUyWWE2R1NaVzRMTFdKS3B6bFdpY3c4LTRmYmRQRk5QX3dlRVFDT0tMVV9tMVpUVVhObVMxZmtzVnRkMmxUV2k3Q1U1WjFuellJYWY5bDY2Wm1wTVJGaWhGc0MxVFBpUHhkR3dzYWlmbnJkN1JHbHZEem9qTEgyaEdxOUI0NmRnUmYxMy1FVnlXM3V1Vk1KbDVTOEU0ZERGN2djd0lmWUpuUQ?oc=5",
+      "title": "活動家らが、すべての学校で手話を教えるよう求めている。",
+      "summary": "活動家らが、すべての学校で手話を教えるよう求めている。",
+      "originalTitle": "Activists want sign language taught in all schools",
+      "originalSummary": "Activists want sign language taught in all schools",
+      "sourceName": "Daily Monitor",
+      "sourceUrl": "https://www.monitor.co.ug",
+      "publishedAt": "2026-09-20T07:00:00.000Z",
+      "region": "unknown",
+      "regionLabel": "地域未確認",
+      "regionEvidence": {
+        "method": "source-text-v1",
+        "status": "unconfirmed",
+        "mentions": []
+      },
+      "discoveryRegion": "middle_east_africa",
+      "topic": "education",
+      "topicLabel": "教育",
+      "curationScore": 23,
+      "curationSignals": [
+        "sign language",
+        "major-media"
+      ],
+      "sourceDomain": "monitor.co.ug",
+      "sourcePriority": 74,
+      "sourceMode": "major-media",
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
+      "japanesePostEditEngine": "unknown",
+      "japanesePostEditModel": null
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTjN0Zm5MaXFhUFVKeW00emZaN1NEd1Jta2tyVXBGYk1KNE9VaEtMUnp2dlZvcDItczRHNUppd1FCMGExeF9EWHNyUDkzeFhVSmh1Nkt5ajg3WTRmbmRZb3JYdVhTZ2RvVzREUktNd0V3d0tQSXNCTkRmN0dvSjhSNEw2SzlXTlJnYmtjNElHQTNUVUxhZzhuWVJnQUgxeUNySGJ6a213dUJ1c0lQajc5T1EyQnRrMTBSSkN6WU1hUWNQakUtUWJVWlpB0gHPAUFVX3lxTE9LM0kyNUdjMG1FMC1rOS1jS1gwbWlmU2F6UjZWR0NmeFYzMHgwZ2d3cFJRY1JOTFlMWXdWM3JfeGh3VzFIWnNULW5MN3RWZjI5aWxhNTBVWkw1STk5dEk3RVBrQzJyLU9IZGhBVHVyUnl2MWhZZUpOWG9RcTk5U2NDYmUwSmdnc0RTdWtrUFAxSHY2Z2p2SkJOakgxbFdjYlVaSWlZUVJJaGcyMTQ1aGtEaW5RNnpoVUJEaHBpajRoOHpLaWRLNzJGWXRxcEJFMA?oc=5",
       "title": "韓国最高裁は、障害のある観客に字幕と音声解説を提供することを支持しました。",
       "summary": "韓国最高裁は、障害のある観客に字幕と音声解説を提供することを支持しました。",
@@ -16835,40 +16763,6 @@
         "url": "https://newsimg.koreatimes.co.kr/2026/09/03/fbd5d474-da4a-494a-b6b4-b584e7757c1c.jpg",
         "source": "og:image",
         "pageUrl": "https://www.koreatimes.co.kr/southkorea/law-crime/20260903/supreme-court-backs-subtitles-audio-descriptions-for-disabled-audiences"
-      }
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV2lIRHQ1ZjM2MUZ2TlFPc3VVdG1yRFZscVNuT0FLdFNqcGwybDVGRDFyeF9KeUJxUDRpSUxkNXpBN3UzR0libXZZa1hBOEVxTlYwNTEtR1l6bUlpY1F5dE8yRmxBRkw1SndlNG9lWXc1U2NjRl83TFV5RXdrLWxnWHRFOG5DSW1Ld0Y4azFpLTdfVHdiMWFQZ183ekJhbUE5NDg1YkhkbzZTcVNEazdqVHVSZ2xWek0xRXRwek14RkFkYzlyclg1ZWRzOWZxTXVtMUQ1N3hyMm5zVTZxd1k0SFBUN0w?oc=5",
-      "title": "矢部隆春選手、人工内耳装着30周年記念シドニーマラソン完走",
-      "summary": "矢部隆春選手、人工内耳装着30周年記念シドニーマラソン完走",
-      "originalTitle": "Takaharu Yabe completes Sydney Marathon to mark 30 years with a cochlear implant",
-      "originalSummary": "Takaharu Yabe completes Sydney Marathon to mark 30 years with a cochlear implant",
-      "sourceName": "SBS",
-      "sourceUrl": "https://www.sbs.com.au",
-      "publishedAt": "2026-09-01T07:00:00.000Z",
-      "region": "unknown",
-      "regionLabel": "地域未確認",
-      "regionEvidence": {
-        "method": "source-text-v1",
-        "status": "unconfirmed",
-        "mentions": []
-      },
-      "discoveryRegion": "asia_oceania",
-      "topic": "health",
-      "topicLabel": "医療・補聴",
-      "curationScore": 21,
-      "curationSignals": [
-        "cochlear implant",
-        "major-media"
-      ],
-      "sourceDomain": "sbs.com.au",
-      "sourcePriority": 85,
-      "sourceMode": "major-media",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "thumbnail": {
-        "url": "https://assets.sbs.com.au/dims4/default/b07ddc0/2147483647/strip/true/crop/4032x2268+0+56/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd3%2F70%2F6727355f46b387ddda969ff94d8d%2Ftakaharu-yabe.jpeg",
-        "source": "og:image",
-        "pageUrl": "https://www.sbs.com.au/language/japanese/en/podcast-episode/takaharu-yabe-completes-sydney-marathon-to-mark-30-years-with-a-cochlear-implant/b65fb0xf7"
       }
     },
     {
@@ -16983,14 +16877,14 @@
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbmFWNnNLY3RMeGtadGJ5LVFZbDVXaWxpZ1FmZHdyenBtV0hhQkwwZTlKM2FGSlFvRVBrVDJBUjVQTmVoN1R3enBQcjh1SEc4SmlmZzRia2JaSGpiUkpRZ0UtZ1JZLWk5cXoxVEY1dUxyWXBxOVg0ZTlBNE9sc2taU01taHVwdTRjYU5mZWdoMXJ6NTdGdTN1Q0x1QzNzQTA1V0d3aWowaw?oc=5",
-      "title": "難聴の6つの卑劣な兆候とそれに対してできること",
-      "summary": "難聴の6つの卑劣な兆候とそれに対してできること",
-      "originalTitle": "6 sneaky signs of hearing loss and what you can do about it",
-      "originalSummary": "6 sneaky signs of hearing loss and what you can do about it",
-      "sourceName": "The Washington Post",
-      "sourceUrl": "https://www.washingtonpost.com",
-      "publishedAt": "2026-08-29T07:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYUlRWDRkWlVwckpYejRzeURBajgzUXU1SGhTd0h6U2dPUjVOcWh2alM3X0VJTTZzTDhnM19rcWE5QkJMMVlSRWNFSElaaW95TS1iUmx0cElYYXgwUDJtTnZIdTF6ZzZXSUl5VUdjaFN0Y01PZzRON0VVQnNJakc0NWFTS1NkMzZYc2Q1YmI0RVhyTU9EWmdVWW5mYjcyME9TS2pubGcyVjQ?oc=5",
+      "title": "クローズド キャプション (字幕) にアクセス/削除するにはどうすればよいですか?",
+      "summary": "クローズド キャプション (字幕) にアクセス/削除するにはどうすればよいですか?",
+      "originalTitle": "How can I access/remove Closed Captions (Subtitles)?",
+      "originalSummary": "How can I access/remove Closed Captions (Subtitles)?",
+      "sourceName": "ABC Help",
+      "sourceUrl": "https://help.abc.net.au",
+      "publishedAt": "2026-09-10T07:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -16998,16 +16892,17 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "americas",
-      "topic": "health",
-      "topicLabel": "医療・補聴",
-      "curationScore": 20,
+      "discoveryRegion": "asia_oceania",
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 26,
       "curationSignals": [
-        "hearing loss",
+        "captions",
+        "subtitles",
         "major-media"
       ],
-      "sourceDomain": "washingtonpost.com",
-      "sourcePriority": 90,
+      "sourceDomain": "abc.net.au",
+      "sourcePriority": 95,
       "sourceMode": "major-media",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
@@ -17183,14 +17078,14 @@
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNmM2LXdzSTZDbDVmT1htWnhtNXBNb3UtcjdheWdjVWNRdFdDOUJnOXBfbjN4Slh6X0dCdmlzLVhSSkk3VDU4MFRwbGFZa3FJdXIzbmhDTGVHeHB6Y01XMWp4M0V6blpkd3djNGpTRENiemRCZTZFMTJUZVNHN3psb3VMT0ZMLU9xbUtaOGcyQlo?oc=5",
-      "title": "Flysound、インイヤーデバイスを装着できないユーザー向けのオープンイヤーAI補聴器「B02」を発売",
-      "summary": "Flysound、インイヤーデバイスを装着できないユーザー向けのオープンイヤーAI補聴器「B02」を発売",
-      "originalTitle": "Flysound Launches B02, an Open-Ear AI Hearing Aid for Users Who Can't Wear In-Ear Devices",
-      "originalSummary": "Flysound Launches B02, an Open-Ear AI Hearing Aid for Users Who Can't Wear In-Ear Devices",
-      "sourceName": "Reuters",
-      "sourceUrl": "https://www.reuters.com",
-      "publishedAt": "2026-08-28T07:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeVZGTHg2Yld4aFBlWmFXbXo0bXJxYWlwdjhQMExJRDNROTVSVXJnbjFtS3NJVDl4VW4tZEpNRFJFTmIzblNfUWhadW1RZlRMWFFPOEgxQlFGUlU0dnRjcDVvcUMzSVF4TmNNRVZXcFEyWVNqaWs1QkM1VlJXOURsQWUzNWF6VzEtdEVUblpDMFhCTmtBc0VHblVCYXdabUtfeVptd1pvV0FxcVQ2dzViS29IdUF6Z0xMcExCYWtWbw?oc=5",
+      "title": "Groove Armadaが、ダンス音楽によって起きた深刻な難聴と、その受け止めについて語りました。",
+      "summary": "Groove Armadaが、ダンス音楽によって起きた深刻な難聴と、その受け止めについて語りました。",
+      "originalTitle": "Groove Armada on the devastating hearing loss caused by dance music: ‘I was slightly in denial’",
+      "originalSummary": "Groove Armada on the devastating hearing loss caused by dance music: ‘I was slightly in denial’",
+      "sourceName": "The Independent",
+      "sourceUrl": "https://www.independent.co.uk",
+      "publishedAt": "2026-09-02T07:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -17198,18 +17093,26 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "americas",
-      "topic": "technology",
-      "topicLabel": "技術・AI",
-      "curationScore": 23,
+      "discoveryRegion": "europe_cis",
+      "topic": "health",
+      "topicLabel": "医療・補聴",
+      "curationScore": 22,
       "curationSignals": [
-        "hearing aid",
+        "hearing loss",
         "major-media"
       ],
-      "sourceDomain": "reuters.com",
-      "sourcePriority": 98,
+      "sourceDomain": "independent.co.uk",
+      "sourcePriority": 78,
       "sourceMode": "major-media",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
+      "japanesePostEditEngine": "unknown",
+      "japanesePostEditModel": null,
+      "thumbnail": {
+        "url": "https://static.the-independent.com/2026/09/02/09/25135518-8da59640-4c12-4c74-86c2-a8f21271b0e9.jpg?width=1200&height=800&crop=1200:800",
+        "source": "og:image",
+        "pageUrl": "https://www.the-independent.com/life-style/health-and-families/health-news/groove-armada-hearing-loss-tinnitus-b3043313.html"
+      }
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZVN2MFlDOFVRRl92U2M0c1IySlJUWHRRcnJiOW01c0RCZDdBTTVfZzA2QUZLZjdvbnZwTWc5aTN5cmg3YmZHZXRJYm9NMEcyVU01eWI2WVdURnVPLVR3dElVZmJaNm41aXlTLTdCN09VYjd6TFVMQ0ZqVHFmZkNMYjZZdnY2clNNTk5uYmd2MXd6aFA2SmpkX1c2ZldDajU5ZWlfdU4yd0g3SVliR2xlZ0N0NWktSnFzRW1tNVlFUk0yWHpxZUg1ZFFpVzhqODRfZHJsTWpHZER5dHR4QWZHalNtMzJTRXFrdUpDdNIB7AFBVV95cUxNZURjaHM1bHJsMGgxTXpzaVo1c1FoSXpRSW9wUWRjUXhqczQwanhnanNwVzJwRkJzY1BOdzhZVHQxMTZyRzRwYTVwd2J5TXRFd3Q1OHI1WXJxYlU2SHJOSWhmc1B5WjNRczhHNjk4LW5DZGlJRl9KS0psOVV1VGFVWmRqaU5Za01JcEpZZ3pzZ0VLb3AxVXljbGVqeGl1dlh0NzNhYzhOR0lid1BJdy0xRmZSbzJxNm1OQUt4c2hhZk9rSEFXTGYyZGJpVFZNczJsWGpwV1pxZi1EWXdZNEpFZW1YQVBPVjNwMEVwbA?oc=5",
@@ -17370,14 +17273,14 @@
       "japanesePostEditModel": null
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUXpQVzNFVnpNTkVwUzd4OEZaX0w5UUZYdk02MUFxV2V2RUY5cGJQQWVPYzVHeFU1ekh1Z1ZtbGJ1VmJ0WUZSYzVIZFJHWmNpdHh3dkhBdzNnbEh1d2tIU3BzNWx3eWxlaHpxSGVUQnc0N2FOclFyZ2c4RzA4LXdyQXZROThnZU1ieW0xUERDeURObEtRdmljX0dZSHNXaXNyQTZLZUgxbjdZamlXR1dXVTcwUHcxanFM?oc=5",
-      "title": "スイスの補聴器専門企業ソノヴァが、AIを搭載した新製品を投入する。",
-      "summary": "スイスの補聴器専門企業ソノヴァが、AIを搭載した新製品を投入する。",
-      "originalTitle": "Swiss hearing aid specialist Sonova launching new AI devices",
-      "originalSummary": "Swiss hearing aid specialist Sonova launching new AI devices",
-      "sourceName": "SWI swissinfo.ch",
-      "sourceUrl": "https://www.swissinfo.ch",
-      "publishedAt": "2026-08-24T07:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV2lIRHQ1ZjM2MUZ2TlFPc3VVdG1yRFZscVNuT0FLdFNqcGwybDVGRDFyeF9KeUJxUDRpSUxkNXpBN3UzR0libXZZa1hBOEVxTlYwNTEtR1l6bUlpY1F5dE8yRmxBRkw1SndlNG9lWXc1U2NjRl83TFV5RXdrLWxnWHRFOG5DSW1Ld0Y4azFpLTdfVHdiMWFQZ183ekJhbUE5NDg1YkhkbzZTcVNEazdqVHVSZ2xWek0xRXRwek14RkFkYzlyclg1ZWRzOWZxTXVtMUQ1N3hyMm5zVTZxd1k0SFBUN0w?oc=5",
+      "title": "矢部隆春選手、人工内耳装着30周年記念シドニーマラソン完走",
+      "summary": "矢部隆春選手、人工内耳装着30周年記念シドニーマラソン完走",
+      "originalTitle": "Takaharu Yabe completes Sydney Marathon to mark 30 years with a cochlear implant",
+      "originalSummary": "Takaharu Yabe completes Sydney Marathon to mark 30 years with a cochlear implant",
+      "sourceName": "SBS",
+      "sourceUrl": "https://www.sbs.com.au",
+      "publishedAt": "2026-09-01T07:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -17385,21 +17288,23 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "europe_cis",
-      "topic": "technology",
-      "topicLabel": "技術・AI",
-      "curationScore": 23,
+      "discoveryRegion": "asia_oceania",
+      "topic": "health",
+      "topicLabel": "医療・補聴",
+      "curationScore": 21,
       "curationSignals": [
-        "hearing aid",
+        "cochlear implant",
         "major-media"
       ],
-      "sourceDomain": "swissinfo.ch",
-      "sourcePriority": 76,
+      "sourceDomain": "sbs.com.au",
+      "sourcePriority": 85,
       "sourceMode": "major-media",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
-      "japanesePostEditEngine": "unknown",
-      "japanesePostEditModel": null
+      "thumbnail": {
+        "url": "https://assets.sbs.com.au/dims4/default/b07ddc0/2147483647/strip/true/crop/4032x2268+0+56/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd3%2F70%2F6727355f46b387ddda969ff94d8d%2Ftakaharu-yabe.jpeg",
+        "source": "og:image",
+        "pageUrl": "https://www.sbs.com.au/language/japanese/en/podcast-episode/takaharu-yabe-completes-sydney-marathon-to-mark-30-years-with-a-cochlear-implant/b65fb0xf7"
+      }
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfcEJuZUs4TlpuQUtWR0hsdFZ6VjdkbkVhZ29zVlBJcVQ4eHJKWkFudEM2c3RvR1ZQcDVJNWhyaXAzLVNvdVNVeGwxRUJ0Tmh5MkVGbGJiWQ?oc=5",
@@ -17565,14 +17470,14 @@
       "japanesePostEditModel": null
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XS1lybFZ5OEFRaUhHWnNoOHFyV1NmTzg4elFiNDhHSWZ3c29QZmxNWkNocl9nbGFyLVNkb1FldkZuRXM0aG4wdmdwM0xvUUQyUXR5NDZLX1RIUQ?oc=5",
-      "title": "BTSスターV、ライブ配信中に難聴との戦いを明かす",
-      "summary": "BTSスターV、ライブ配信中に難聴との戦いを明かす",
-      "originalTitle": "BTS star V reveals hearing loss battle during livestream",
-      "originalSummary": "BTS star V reveals hearing loss battle during livestream",
-      "sourceName": "BBC",
-      "sourceUrl": "https://www.bbc.com",
-      "publishedAt": "2026-08-13T07:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbmFWNnNLY3RMeGtadGJ5LVFZbDVXaWxpZ1FmZHdyenBtV0hhQkwwZTlKM2FGSlFvRVBrVDJBUjVQTmVoN1R3enBQcjh1SEc4SmlmZzRia2JaSGpiUkpRZ0UtZ1JZLWk5cXoxVEY1dUxyWXBxOVg0ZTlBNE9sc2taU01taHVwdTRjYU5mZWdoMXJ6NTdGdTN1Q0x1QzNzQTA1V0d3aWowaw?oc=5",
+      "title": "難聴の6つの卑劣な兆候とそれに対してできること",
+      "summary": "難聴の6つの卑劣な兆候とそれに対してできること",
+      "originalTitle": "6 sneaky signs of hearing loss and what you can do about it",
+      "originalSummary": "6 sneaky signs of hearing loss and what you can do about it",
+      "sourceName": "The Washington Post",
+      "sourceUrl": "https://www.washingtonpost.com",
+      "publishedAt": "2026-08-29T07:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -17588,15 +17493,10 @@
         "hearing loss",
         "major-media"
       ],
-      "sourceDomain": "bbc.com",
-      "sourcePriority": 96,
+      "sourceDomain": "washingtonpost.com",
+      "sourcePriority": 90,
       "sourceMode": "major-media",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "thumbnail": {
-        "url": "https://ichef.bbci.co.uk/news/1024/branded_news/0298/live/61c58c60-96cb-11f1-9bc6-975e8edc7c6e.jpg",
-        "source": "og:image",
-        "pageUrl": "https://www.bbc.com/news/articles/cx2v1893n3eo"
-      }
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcEFuZGJiQVBDWnJCMEh5amZ1X1NuMXctTVBacUVuNXhLc3BGbVRfRjhDbzBKX3pSbVJDZm5mekNHYjVBVGxFdUQ2Y0taUkhDcW1JRHZQMHZGVEhUbUVkeE4ybkRLZllfVHNJZ1ZPdm9Bc1pzS0REczBIRXl3YWlIRDJSbW5jbGRmMjZUa01ieEVpVTM4TFpHeVowVWZrVm9zQUNkbmJlOXE2ZkdYXzFmRHdoUFhhMlBZSEt1c21RcFBuQV95ZEY5WjVCSQ?oc=5",
@@ -17751,14 +17651,14 @@
       "japanesePostEditModel": null
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcDNVQ0pOWnlKRW15dUdReEk3SUpMVW5CbDNmTnAzRThQYmxRbmRTVGg1Wnl2WmFmOXBmUHhxUXRONnpjZktZblJoT1FyX3NRMUdZTUYzd2cycTRrc3VxMHl2ZHZhLU1CY3gzWUlOTElZY1VtMGM3VGRIaUllbFVKUk5xZVYzcG5UREVNSlYzRDVjcjBnazhzZm9SWWhYWkJsdzcxeGhJOG51aG8?oc=5",
-      "title": "BTSのメンバーが難聴の治療を受けていることを明かし、兵役中に症状が悪化したと語りました。",
-      "summary": "BTSのメンバーが難聴の治療を受けていることを明かし、兵役中に症状が悪化したと語りました。",
-      "originalTitle": "BTS star reveals he is being treated for hearing loss: ‘Got worse in the military’",
-      "originalSummary": "BTS star reveals he is being treated for hearing loss: ‘Got worse in the military’",
-      "sourceName": "The Independent",
-      "sourceUrl": "https://www.independent.co.uk",
-      "publishedAt": "2026-08-13T07:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNmM2LXdzSTZDbDVmT1htWnhtNXBNb3UtcjdheWdjVWNRdFdDOUJnOXBfbjN4Slh6X0dCdmlzLVhSSkk3VDU4MFRwbGFZa3FJdXIzbmhDTGVHeHB6Y01XMWp4M0V6blpkd3djNGpTRENiemRCZTZFMTJUZVNHN3psb3VMT0ZMLU9xbUtaOGcyQlo?oc=5",
+      "title": "Flysound、インイヤーデバイスを装着できないユーザー向けのオープンイヤーAI補聴器「B02」を発売",
+      "summary": "Flysound、インイヤーデバイスを装着できないユーザー向けのオープンイヤーAI補聴器「B02」を発売",
+      "originalTitle": "Flysound Launches B02, an Open-Ear AI Hearing Aid for Users Who Can't Wear In-Ear Devices",
+      "originalSummary": "Flysound Launches B02, an Open-Ear AI Hearing Aid for Users Who Can't Wear In-Ear Devices",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com",
+      "publishedAt": "2026-08-28T07:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -17766,26 +17666,18 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "europe_cis",
-      "topic": "health",
-      "topicLabel": "医療・補聴",
-      "curationScore": 20,
+      "discoveryRegion": "americas",
+      "topic": "technology",
+      "topicLabel": "技術・AI",
+      "curationScore": 23,
       "curationSignals": [
-        "hearing loss",
+        "hearing aid",
         "major-media"
       ],
-      "sourceDomain": "independent.co.uk",
-      "sourcePriority": 78,
+      "sourceDomain": "reuters.com",
+      "sourcePriority": 98,
       "sourceMode": "major-media",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
-      "japanesePostEditEngine": "unknown",
-      "japanesePostEditModel": null,
-      "thumbnail": {
-        "url": "https://static.the-independent.com/2026/04/14/10/22/GettyImages-2267222077.jpg?trim=0,289,234,64&width=1200&height=800&crop=1200:800",
-        "source": "og:image",
-        "pageUrl": "https://www.the-independent.com/arts-entertainment/music/news/bts-k-pop-boy-band-v-hearing-loss-b3032306.html"
-      }
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVTVlVEk5anh4MGpEQTJQcDhVejNVbV95X1VUUXRRVUlwQVJYY3ZzS0xFS2w5UDdEUGVLR19jeDJDVkpCQmJRajNyanBLQUM3RGpzVFhoTkk4Yl9iMjJUYkpvNW1sbUtiUE16UF9ReVREMGNkaV9VSDA0b1hfaGhUTDJoY1VYN0lWQll1ZVduSERmT1ZJWm9Sb181YmZoQ2FNZUFNS0FZLXNLZ1ZtX09CNDY1WUs4OGM?oc=5",
@@ -17929,14 +17821,14 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR2R5UHQzR0VzcHVubEY3emhhaGx3eGU1c0MwaExPYkFYc2hGN2RscDhLRzNqSjhiU1VERjJjVlBCQzMtNFplTW5XNldrVFlicU90MmZpQjJvVzF5dW53dWtIV091YlZTQXB0WndXNmF0VFBjVGk3R2lNWTdydlFPWlY5RkswVkQ4ZWpKd1o1QVZQeFBzQlZIWXZxQjBtQmRHd1Bz?oc=5",
-      "title": "生まれつき難聴を抱えていた彼女は、ミュージカル劇場のステージで自分の声を見つけた",
-      "summary": "生まれつき難聴を抱えていた彼女は、ミュージカル劇場のステージで自分の声を見つけた",
-      "originalTitle": "Born with hearing loss, she found her voice on the musical theatre stage",
-      "originalSummary": "Born with hearing loss, she found her voice on the musical theatre stage",
-      "sourceName": "CNA",
-      "sourceUrl": "https://www.channelnewsasia.com",
-      "publishedAt": "2026-07-25T07:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUXpQVzNFVnpNTkVwUzd4OEZaX0w5UUZYdk02MUFxV2V2RUY5cGJQQWVPYzVHeFU1ekh1Z1ZtbGJ1VmJ0WUZSYzVIZFJHWmNpdHh3dkhBdzNnbEh1d2tIU3BzNWx3eWxlaHpxSGVUQnc0N2FOclFyZ2c4RzA4LXdyQXZROThnZU1ieW0xUERDeURObEtRdmljX0dZSHNXaXNyQTZLZUgxbjdZamlXR1dXVTcwUHcxanFM?oc=5",
+      "title": "スイスの補聴器専門企業ソノヴァが、AIを搭載した新製品を投入する。",
+      "summary": "スイスの補聴器専門企業ソノヴァが、AIを搭載した新製品を投入する。",
+      "originalTitle": "Swiss hearing aid specialist Sonova launching new AI devices",
+      "originalSummary": "Swiss hearing aid specialist Sonova launching new AI devices",
+      "sourceName": "SWI swissinfo.ch",
+      "sourceUrl": "https://www.swissinfo.ch",
+      "publishedAt": "2026-08-24T07:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -17944,23 +17836,21 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "asia_oceania",
-      "topic": "health",
-      "topicLabel": "医療・補聴",
-      "curationScore": 24,
+      "discoveryRegion": "europe_cis",
+      "topic": "technology",
+      "topicLabel": "技術・AI",
+      "curationScore": 23,
       "curationSignals": [
-        "hearing loss",
+        "hearing aid",
         "major-media"
       ],
-      "sourceDomain": "channelnewsasia.com",
-      "sourcePriority": 84,
+      "sourceDomain": "swissinfo.ch",
+      "sourcePriority": 76,
       "sourceMode": "major-media",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "thumbnail": {
-        "url": "https://dam.mediacorp.sg/image/upload/s--a3iaKWEg--/c_crop,h_719,w_1279,x_1,y_144/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/07/13/sabrina-wong-lasalle-musical-theatre-graduate.jpg?itok=HtwKOvXQ",
-        "source": "og:image",
-        "pageUrl": "https://www.channelnewsasia.com/lifestyle/women/hearing-loss-lasalle-graduate-musical-theatre-6250871"
-      }
+      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
+      "japanesePostEditEngine": "unknown",
+      "japanesePostEditModel": null
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2dBaGdiM0hxZHpuU0ZWc0ZoLUlsSkZsandfM0Y2d1hZR2VoZTNYdEJNbnNySVY1VERpUGxUMmI2b3l2Zl9OcFBCTzN0N0dzLTFLYzhKOUo5R1R3YkNzUEpnSXNtNXppY1lwQUNldnhqWGR5Ml8ycGNVa3A3UHlhTVhZczJPMFpGaWkzbVR2MWVWRDBUb3FrMWwzT1RQQmFtZ3p4cWhyV09oQQ?oc=5",
@@ -18105,14 +17995,14 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LOGN3TnRQeGxjNnZmaVhCMFVlU2oteHVHeWx1aDRINW5WaHJEV1R6Y1ZaQ1VBNkhPMkVnR0VTcEtZSm5KTlp5aTdKMHI0a0ljczVEcFpDcWVFUQ?oc=5",
-      "title": "デボン手話グループが農村部の孤立と闘うために設立",
-      "summary": "デボン手話グループが農村部の孤立と闘うために設立",
-      "originalTitle": "Devon sign language group set up to combat rural isolation",
-      "originalSummary": "Devon sign language group set up to combat rural isolation",
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XS1lybFZ5OEFRaUhHWnNoOHFyV1NmTzg4elFiNDhHSWZ3c29QZmxNWkNocl9nbGFyLVNkb1FldkZuRXM0aG4wdmdwM0xvUUQyUXR5NDZLX1RIUQ?oc=5",
+      "title": "BTSスターV、ライブ配信中に難聴との戦いを明かす",
+      "summary": "BTSスターV、ライブ配信中に難聴との戦いを明かす",
+      "originalTitle": "BTS star V reveals hearing loss battle during livestream",
+      "originalSummary": "BTS star V reveals hearing loss battle during livestream",
       "sourceName": "BBC",
       "sourceUrl": "https://www.bbc.com",
-      "publishedAt": "2026-07-21T07:00:00.000Z",
+      "publishedAt": "2026-08-13T07:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -18121,17 +18011,22 @@
         "mentions": []
       },
       "discoveryRegion": "americas",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 21,
+      "topic": "health",
+      "topicLabel": "医療・補聴",
+      "curationScore": 20,
       "curationSignals": [
-        "sign language",
+        "hearing loss",
         "major-media"
       ],
       "sourceDomain": "bbc.com",
       "sourcePriority": 96,
       "sourceMode": "major-media",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "thumbnail": {
+        "url": "https://ichef.bbci.co.uk/news/1024/branded_news/0298/live/61c58c60-96cb-11f1-9bc6-975e8edc7c6e.jpg",
+        "source": "og:image",
+        "pageUrl": "https://www.bbc.com/news/articles/cx2v1893n3eo"
+      }
     },
     {
       "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2RaNVhndXhld19IcldGMFNlZFJEejRhUC1ZMmdPQU1reV8xZnFOS2hpUUZsbUkyU09JaDBnUEszWUJJekxieW9lbTNSdlNMTGZaNHJrTDUwbUNtZ0dmOEw0cUlSUUtkQ1dKekhZSDhtN3BIZUExR2dBeUpYUk5xLS1SVzBBXzg1NW1nTVJwUzhib00xRTR2ZVdpbS0wdF9C?oc=5",
@@ -18297,14 +18192,14 @@
       "japanesePostEditModel": null
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZXRkemp4YUdSRzBHbEJiUF9VcFd4dG04N202MUlZaUFEb0tCZTdEZUQxb2hOVVpmMFVMYVY3ZFFWdjR5U0NRWW11WjVrNHEzUEs0X2NvSUVNQ0tISjhHdnR0MFNCT2QyZWNqdjF4UThrUzhVQ2M5SzFyRUcydU0xaXdXbTk0dm1mMlE3akNiTlFuc3lHRlEwdm40VEdBekE5X1BWVThDMTN2T0QwV2IyeEJieDVUbWIzZ1N1TXBqTHRmQ1plbW16SXZPdHgtSG55eFhYQkJqaHlzUVE0a25hbFZzUG11WlBZNHl4RGVFUHRJYW9tRHRxamtIbEFZV09IZ3FPQ3JVdUbSAZcCQVVfeXFMTVBqT2xlanE0UHA0RnlpMWFGWkdCQmYzNFJ2Z2s0Tkx2dE84T0tQTG1sTE1RUDVRZjZLeExqQThVWTNubmtrMWxxUEJ0Tnk1LVJQQ3V1aENSSHk1ZnRUWFNsRnZ4T0duRE9ERGJXdzhPd3ByRjM3aXNrUlQyQ2NCUXRZeVdFd21BREhZdEh2R2MzNEdHMzg0dkdEXzRkWTF5ZGVFSEszS015eUlINFY2T0dJdUFQZk1vSUF6eC1zOXA0QUYxdm1helZ5TW4zOXYyTzdEUFh4OEJIYy1UcHZ4T25SNl8zRFhlR1AwNTBkd0RhOFR0MVZqN01xTUZiMFBGZGotbnI4bjdweXRKUDM1SlA2NFQ4UzZz?oc=5",
-      "title": "ルーラ氏が立ち上げ、右派がターゲットにしているプログラムを称賛した後、ミシェルさんは、聴覚障害者の議題はイデオロギーを超えたものであると語る",
-      "summary": "ルーラ氏が立ち上げ、右派がターゲットにしているプログラムを称賛した後、ミシェルさんは、聴覚障害者の議題はイデオロギーを超えたものであると語る",
-      "originalTitle": "Após elogiar programa lançado por Lula e ser alvo na direita, Michelle diz que pauta de surdos está acima de ideologia",
-      "originalSummary": "Após elogiar programa lançado por Lula e ser alvo na direita, Michelle diz que pauta de surdos está acima de ideologia",
-      "sourceName": "O GLOBO",
-      "sourceUrl": "https://oglobo.globo.com",
-      "publishedAt": "2026-07-05T07:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcDNVQ0pOWnlKRW15dUdReEk3SUpMVW5CbDNmTnAzRThQYmxRbmRTVGg1Wnl2WmFmOXBmUHhxUXRONnpjZktZblJoT1FyX3NRMUdZTUYzd2cycTRrc3VxMHl2ZHZhLU1CY3gzWUlOTElZY1VtMGM3VGRIaUllbFVKUk5xZVYzcG5UREVNSlYzRDVjcjBnazhzZm9SWWhYWkJsdzcxeGhJOG51aG8?oc=5",
+      "title": "BTSのメンバーが難聴の治療を受けていることを明かし、兵役中に症状が悪化したと語りました。",
+      "summary": "BTSのメンバーが難聴の治療を受けていることを明かし、兵役中に症状が悪化したと語りました。",
+      "originalTitle": "BTS star reveals he is being treated for hearing loss: ‘Got worse in the military’",
+      "originalSummary": "BTS star reveals he is being treated for hearing loss: ‘Got worse in the military’",
+      "sourceName": "The Independent",
+      "sourceUrl": "https://www.independent.co.uk",
+      "publishedAt": "2026-08-13T07:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -18312,22 +18207,25 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "americas",
-      "topic": "rights",
-      "topicLabel": "権利・制度",
-      "curationScore": 21,
+      "discoveryRegion": "europe_cis",
+      "topic": "health",
+      "topicLabel": "医療・補聴",
+      "curationScore": 20,
       "curationSignals": [
-        "surdo",
+        "hearing loss",
         "major-media"
       ],
-      "sourceDomain": "oglobo.globo.com",
-      "sourcePriority": 74,
+      "sourceDomain": "independent.co.uk",
+      "sourcePriority": 78,
       "sourceMode": "major-media",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
+      "japanesePostEditEngine": "unknown",
+      "japanesePostEditModel": null,
       "thumbnail": {
-        "url": "https://s2-oglobo.glbimg.com/FEOJnHuPBXfptRdGDYT8Fdt9S4Y=/3888x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/v/t/2pzN4GQIGL7NjhARUweA/109009880-brasilia-df-24-05-2023-pl-mulher-a-presidente-do-pl-mulher-michelle-bolsonaro-dur.jpg",
+        "url": "https://static.the-independent.com/2026/04/14/10/22/GettyImages-2267222077.jpg?trim=0,289,234,64&width=1200&height=800&crop=1200:800",
         "source": "og:image",
-        "pageUrl": "https://oglobo.globo.com/politica/noticia/2026/07/04/apos-elogiar-programa-de-lula-e-ser-alvo-na-direita-michelle-bolsonaro-diz-que-pauta-de-surdos-esta-acima-de-ideologia.ghtml"
+        "pageUrl": "https://www.the-independent.com/arts-entertainment/music/news/bts-k-pop-boy-band-v-hearing-loss-b3032306.html"
       }
     },
     {
@@ -18443,14 +18341,14 @@
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHBvRVdMTUdnUVliQUVScnpjenlfWVJxalRtYVpiUzRVdWwwdkc4bTBiRTBtNS1ocndzN0pVdTJOZFZVOVVvWG8zZFNVTTRRdEF6UWZVS1pOd0FHQ1Y2cEFHNVIwbWlNaG42TmlVRTdyZlNaTF9fWHZrM0pZMUlXSXY5allfWE9taGg2Vk1JWXZKT0dtQlA0MzdiLUhPaEtoNGFBcTJ1RkI?oc=5",
-      "title": "音声を手話に変換するAIロボットが紹介されている。",
-      "summary": "音声を手話に変換するAIロボットが紹介されている。",
-      "originalTitle": "AI robot that converts speech into sign language",
-      "originalSummary": "AI robot that converts speech into sign language",
-      "sourceName": "Daily Nation",
-      "sourceUrl": "https://nation.africa",
-      "publishedAt": "2026-06-16T07:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR2R5UHQzR0VzcHVubEY3emhhaGx3eGU1c0MwaExPYkFYc2hGN2RscDhLRzNqSjhiU1VERjJjVlBCQzMtNFplTW5XNldrVFlicU90MmZpQjJvVzF5dW53dWtIV091YlZTQXB0WndXNmF0VFBjVGk3R2lNWTdydlFPWlY5RkswVkQ4ZWpKd1o1QVZQeFBzQlZIWXZxQjBtQmRHd1Bz?oc=5",
+      "title": "生まれつき難聴を抱えていた彼女は、ミュージカル劇場のステージで自分の声を見つけた",
+      "summary": "生まれつき難聴を抱えていた彼女は、ミュージカル劇場のステージで自分の声を見つけた",
+      "originalTitle": "Born with hearing loss, she found her voice on the musical theatre stage",
+      "originalSummary": "Born with hearing loss, she found her voice on the musical theatre stage",
+      "sourceName": "CNA",
+      "sourceUrl": "https://www.channelnewsasia.com",
+      "publishedAt": "2026-07-25T07:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -18458,21 +18356,23 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "middle_east_africa",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 23,
+      "discoveryRegion": "asia_oceania",
+      "topic": "health",
+      "topicLabel": "医療・補聴",
+      "curationScore": 24,
       "curationSignals": [
-        "sign language",
+        "hearing loss",
         "major-media"
       ],
-      "sourceDomain": "nation.africa",
-      "sourcePriority": 78,
+      "sourceDomain": "channelnewsasia.com",
+      "sourcePriority": 84,
       "sourceMode": "major-media",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
-      "japanesePostEditEngine": "openai_complimentary",
-      "japanesePostEditModel": "gpt-6.1-sol"
+      "thumbnail": {
+        "url": "https://dam.mediacorp.sg/image/upload/s--a3iaKWEg--/c_crop,h_719,w_1279,x_1,y_144/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/07/13/sabrina-wong-lasalle-musical-theatre-graduate.jpg?itok=HtwKOvXQ",
+        "source": "og:image",
+        "pageUrl": "https://www.channelnewsasia.com/lifestyle/women/hearing-loss-lasalle-graduate-musical-theatre-6250871"
+      }
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeWhxQk1hZUZ3NlVKRGlqZFRlcDRkNWQ3ZnFJWVM5bHdxVDktQzM5WUhRbGJCWnh2VTk0WVZEVThhbjVrYm5HMXgzSVBuc2N4ckhZZTNYcjA4RjVTVl92cnVSeTM1OTV5cWhkSHhCRWVvZ3RVUlRsUkg4UEhacld6dDlYUTRlMmQ2UUpuNFQ0TXNWTS1DZDVJcUdqUTdBcWtSYkhENklvbUtKenhnVXlfa2FMZzNySWxONm5vM21RNVFpRElmZ2VMX0FLVExzWG95RVFXUVo0R0N6LXQ2?oc=5",
@@ -18597,14 +18497,14 @@
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLXBDbEl4Q1RueUNkdTVJWXlUMTNUMUdUMlVMVmpQUllUSkl5M2JjR2hOOXpTR2h3anlEUGhIODlYTWU2bnc5RTZMcGhBNmhKWnBnb0hrZVFjSHgtVUllby1WRllhSVJkdVl4NTFZa1NYaW5lTVl4QXM2V1dMU2djWlFiUGE1UGpnUTZUZXYwMWJUMlVHSl92akw3a0N4STRYaFVFOS1DbHFmcG1ubFhtaThCa0lYODI2OUotRklBSlBYVk5FYlYwTE83YXliYksxQ0x0d050VllaRk82bkgwYkxoaFVnVlF5SVg4?oc=5",
-      "title": "ジェイソン・ウーラットさんが、難聴を経て歌う喜びを見つけ、ミュージカル『ライオン・キング Jr.』でソロを務めた。",
-      "summary": "ジェイソン・ウーラットさんが、難聴を経て歌う喜びを見つけ、ミュージカル『ライオン・キング Jr.』でソロを務めた。",
-      "originalTitle": "‘Now I love to sing’: Jason Woollatt’s journey, from hearing loss to solo in Lion King Jr",
-      "originalSummary": "‘Now I love to sing’: Jason Woollatt’s journey, from hearing loss to solo in Lion King Jr",
-      "sourceName": "News24",
-      "sourceUrl": "https://www.news24.com",
-      "publishedAt": "2026-06-16T07:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LOGN3TnRQeGxjNnZmaVhCMFVlU2oteHVHeWx1aDRINW5WaHJEV1R6Y1ZaQ1VBNkhPMkVnR0VTcEtZSm5KTlp5aTdKMHI0a0ljczVEcFpDcWVFUQ?oc=5",
+      "title": "デボン手話グループが農村部の孤立と闘うために設立",
+      "summary": "デボン手話グループが農村部の孤立と闘うために設立",
+      "originalTitle": "Devon sign language group set up to combat rural isolation",
+      "originalSummary": "Devon sign language group set up to combat rural isolation",
+      "sourceName": "BBC",
+      "sourceUrl": "https://www.bbc.com",
+      "publishedAt": "2026-07-21T07:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -18612,26 +18512,18 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "middle_east_africa",
-      "topic": "health",
-      "topicLabel": "医療・補聴",
-      "curationScore": 20,
+      "discoveryRegion": "americas",
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 21,
       "curationSignals": [
-        "hearing loss",
+        "sign language",
         "major-media"
       ],
-      "sourceDomain": "news24.com",
-      "sourcePriority": 82,
+      "sourceDomain": "bbc.com",
+      "sourcePriority": 96,
       "sourceMode": "major-media",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
-      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
-      "japanesePostEditEngine": "unknown",
-      "japanesePostEditModel": null,
-      "thumbnail": {
-        "url": "https://media24-news24-prod.web.arc-cdn.net/resizer/v2/A22JXDWCU5LZBN5FC3QSXJOL5E.jpg?smart=true&auth=a9c7b251321223c5e58d135e9a964a3310655ccc30e17496d48a710d2f5a76eb&width=1200&height=630",
-        "source": "og:image",
-        "pageUrl": "https://www.news24.com/life/arts-and-entertainment/arts/now-i-love-to-sing-jason-woollatts-journey-from-hearing-loss-to-solo-in-lion-king-jr-20260616-0420/"
-      }
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmVCbk9FVnNKS1ZUMkI4aWJ2dEQyUkQwelk2bUlfc1FUdGhFZGtZa1hKY3BMQTF0MGxvbjFiSlU2MkdsSVdOcmU2S2JTakM1c0lPNHB6d1dJTGhUdmRUWEZHSFRUamx3VWJZQmhHYlFmRVlvXy0ya0NreXhKR3Y1YmlReUlQS2FwTUh0MDB4RzYzeVIyUFhUMXRtay14bnVTcHIzd0pBcjJSUQ?oc=5",
@@ -18750,14 +18642,14 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbVVQY0R2MWNPVlVYbUtGT3p0TjlDQTVqVV80NjVYQUJ5RkxZak41U3l5S1BZS280bngwX3NNalhUVXpoNWhfaDNORHZ5Xzh4NmNQYkY2ZGdadFR1Smppb2ZxZ0lvcGVPdTV5X0FHemV2SFJGYnFLSmdrZjBjc2xTZFNQSXFGZlR2QV82Wkg0d29rMFM4R2t6ckt1aWVvZWo4WDVhdzRPdl9WNGczN2p4MWNhd2ZwTEI1R3dr?oc=5",
-      "title": "STEM 科目を手話で教えるロボットを訓練する Norah Kimathi 氏を紹介します",
-      "summary": "STEM 科目を手話で教えるロボットを訓練する Norah Kimathi 氏を紹介します",
-      "originalTitle": "Meet Norah Kimathi, who trains robots to teach STEM subjects in sign language",
-      "originalSummary": "Meet Norah Kimathi, who trains robots to teach STEM subjects in sign language",
-      "sourceName": "Daily Nation",
-      "sourceUrl": "https://nation.africa",
-      "publishedAt": "2026-06-12T07:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZXRkemp4YUdSRzBHbEJiUF9VcFd4dG04N202MUlZaUFEb0tCZTdEZUQxb2hOVVpmMFVMYVY3ZFFWdjR5U0NRWW11WjVrNHEzUEs0X2NvSUVNQ0tISjhHdnR0MFNCT2QyZWNqdjF4UThrUzhVQ2M5SzFyRUcydU0xaXdXbTk0dm1mMlE3akNiTlFuc3lHRlEwdm40VEdBekE5X1BWVThDMTN2T0QwV2IyeEJieDVUbWIzZ1N1TXBqTHRmQ1plbW16SXZPdHgtSG55eFhYQkJqaHlzUVE0a25hbFZzUG11WlBZNHl4RGVFUHRJYW9tRHRxamtIbEFZV09IZ3FPQ3JVdUbSAZcCQVVfeXFMTVBqT2xlanE0UHA0RnlpMWFGWkdCQmYzNFJ2Z2s0Tkx2dE84T0tQTG1sTE1RUDVRZjZLeExqQThVWTNubmtrMWxxUEJ0Tnk1LVJQQ3V1aENSSHk1ZnRUWFNsRnZ4T0duRE9ERGJXdzhPd3ByRjM3aXNrUlQyQ2NCUXRZeVdFd21BREhZdEh2R2MzNEdHMzg0dkdEXzRkWTF5ZGVFSEszS015eUlINFY2T0dJdUFQZk1vSUF6eC1zOXA0QUYxdm1helZ5TW4zOXYyTzdEUFh4OEJIYy1UcHZ4T25SNl8zRFhlR1AwNTBkd0RhOFR0MVZqN01xTUZiMFBGZGotbnI4bjdweXRKUDM1SlA2NFQ4UzZz?oc=5",
+      "title": "ルーラ氏が立ち上げ、右派がターゲットにしているプログラムを称賛した後、ミシェルさんは、聴覚障害者の議題はイデオロギーを超えたものであると語る",
+      "summary": "ルーラ氏が立ち上げ、右派がターゲットにしているプログラムを称賛した後、ミシェルさんは、聴覚障害者の議題はイデオロギーを超えたものであると語る",
+      "originalTitle": "Após elogiar programa lançado por Lula e ser alvo na direita, Michelle diz que pauta de surdos está acima de ideologia",
+      "originalSummary": "Após elogiar programa lançado por Lula e ser alvo na direita, Michelle diz que pauta de surdos está acima de ideologia",
+      "sourceName": "O GLOBO",
+      "sourceUrl": "https://oglobo.globo.com",
+      "publishedAt": "2026-07-05T07:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -18765,18 +18657,23 @@
         "status": "unconfirmed",
         "mentions": []
       },
-      "discoveryRegion": "middle_east_africa",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 23,
+      "discoveryRegion": "americas",
+      "topic": "rights",
+      "topicLabel": "権利・制度",
+      "curationScore": 21,
       "curationSignals": [
-        "sign language",
+        "surdo",
         "major-media"
       ],
-      "sourceDomain": "nation.africa",
-      "sourcePriority": 78,
+      "sourceDomain": "oglobo.globo.com",
+      "sourcePriority": 74,
       "sourceMode": "major-media",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "thumbnail": {
+        "url": "https://s2-oglobo.glbimg.com/FEOJnHuPBXfptRdGDYT8Fdt9S4Y=/3888x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/v/t/2pzN4GQIGL7NjhARUweA/109009880-brasilia-df-24-05-2023-pl-mulher-a-presidente-do-pl-mulher-michelle-bolsonaro-dur.jpg",
+        "source": "og:image",
+        "pageUrl": "https://oglobo.globo.com/politica/noticia/2026/07/04/apos-elogiar-programa-de-lula-e-ser-alvo-na-direita-michelle-bolsonaro-diz-que-pauta-de-surdos-esta-acima-de-ideologia.ghtml"
+      }
     },
     {
       "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTmFBVkpqWG5TTDVpNjFPVnlSbXRfODE3QWp3M29JMzBydDdGVlR6Q0N3SHZ4WDVfMVQtTkRmQlBQMlp3SzVsQWcyY09fRmh3TTNqWWF2WkhkY0hSaVFwYy1tbkVTU09adVBCRXN5R2dLcHJESmpoMXdLU3hZY3JLQU5qUzd3QlJOZHp3c2hfbVlpZUkyX0NRdVdSd1czVEItLXAyb25GSURRUlBNeWdNR0RpbHYzTmRQQmNXRGxQYw?oc=5",
@@ -18890,14 +18787,14 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWlU5YXJjUzhpajhZUGlHQURMTExfS2x3NDNDRVMtMUF0VXJ4RmJXSVFVQ01QQ1ZrMDdDZllKNGhJVWNEc1B3bkFkb3ZHaHRra0xtQ3FWT1J6M0FIS0JsVTUwVjdicTNDdWJJZUs3MUd1UlJjSDhZakFoZXM0WDkxM2VfNW1naGRNWmM5TmRwamYxUG5VQU1ZTXBSQlBsb25XREtuUm5EWDhSVWJxOWNqZWZWS2UwMnBSZVJGLVo2VWpUdDFjT0VsSWdoYWpPZlFWbkxjNi1CZ0lyQVl3UllR?oc=5",
-      "title": "聴覚障害者を雇用するこのコーヒーショップは、10年で50万時間に到達し、英国にも広がりました。",
-      "summary": "聴覚障害者を雇用するこのコーヒーショップは、10年で50万時間に到達し、英国にも広がりました。",
-      "originalTitle": "This coffee shop employs deaf people and has reached 10 years, 500 000 hours and the UK",
-      "originalSummary": "This coffee shop employs deaf people and has reached 10 years, 500 000 hours and the UK",
-      "sourceName": "News24",
-      "sourceUrl": "https://www.news24.com",
-      "publishedAt": "2026-06-11T07:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHBvRVdMTUdnUVliQUVScnpjenlfWVJxalRtYVpiUzRVdWwwdkc4bTBiRTBtNS1ocndzN0pVdTJOZFZVOVVvWG8zZFNVTTRRdEF6UWZVS1pOd0FHQ1Y2cEFHNVIwbWlNaG42TmlVRTdyZlNaTF9fWHZrM0pZMUlXSXY5allfWE9taGg2Vk1JWXZKT0dtQlA0MzdiLUhPaEtoNGFBcTJ1RkI?oc=5",
+      "title": "音声を手話に変換するAIロボットが紹介されている。",
+      "summary": "音声を手話に変換するAIロボットが紹介されている。",
+      "originalTitle": "AI robot that converts speech into sign language",
+      "originalSummary": "AI robot that converts speech into sign language",
+      "sourceName": "Daily Nation",
+      "sourceUrl": "https://nation.africa",
+      "publishedAt": "2026-06-16T07:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -18906,25 +18803,20 @@
         "mentions": []
       },
       "discoveryRegion": "middle_east_africa",
-      "topic": "culture",
-      "topicLabel": "文化・社会",
-      "curationScore": 21,
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 23,
       "curationSignals": [
-        "deaf people",
+        "sign language",
         "major-media"
       ],
-      "sourceDomain": "news24.com",
-      "sourcePriority": 82,
+      "sourceDomain": "nation.africa",
+      "sourcePriority": 78,
       "sourceMode": "major-media",
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
       "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
-      "japanesePostEditEngine": "unknown",
-      "japanesePostEditModel": null,
-      "thumbnail": {
-        "url": "https://media24-news24-prod.web.arc-cdn.net/resizer/v2/RM2RRTCK5VKZFPRQZMEMAF3QXE.jpg?smart=true&auth=f66c06d9e27340afe5526c4a096d8b1f0c1df7a6cc4dd3c8900f316a8b0ccf18&width=1200&height=630",
-        "source": "og:image",
-        "pageUrl": "https://www.news24.com/southafrica/good-news/this-coffee-shop-employs-deaf-people-and-has-reached-10-years-500-000-hours-and-the-uk-20260611-0536/"
-      }
+      "japanesePostEditEngine": "openai_complimentary",
+      "japanesePostEditModel": "gpt-6.1-sol"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMkdaVllKWVBlby1oV2F2THROVnZJVmRzUkhZRjQzUVFxV2dSM0xkWF8xbmZ0SUg3VXVtak5ubEpUM2VHMTFIbGRnZE5UV2RvcUJVRG5lakYzR2xKdmFWVDdRMnpSSndCc1FadkNURW9iaDlaVjgwSkRFVFpjRG81Um5MOXZkTXI1aEFVdHZucjVhS2pjVmM3Y2VGWGt3NEFVejZJTHJhTjQ3Q0k?oc=5",
@@ -19004,14 +18896,14 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBudzl3WVh6NTNfOXRka3dFOEVmXy1FaU10T0ZOZXBSUjM0MU91QmRYTmh1dkdJbGkyRFpKaHRGNExIU2pqeVRnRS1xNTdIZm9NTjNjc2d5X3UtcUxLeFNwMlNwX1MydnYyVUpGRDVURGtRZmNFd0NkMnRCVjI?oc=5",
-      "title": "沈黙の愛：聴覚障害のある子供たちを一人で育てるケニアの女性たち",
-      "summary": "沈黙の愛：聴覚障害のある子供たちを一人で育てるケニアの女性たち",
-      "originalTitle": "Love in silence: Kenyan women raising deaf children alone",
-      "originalSummary": "Love in silence: Kenyan women raising deaf children alone",
-      "sourceName": "Daily Nation",
-      "sourceUrl": "https://nation.africa",
-      "publishedAt": "2026-06-05T07:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLXBDbEl4Q1RueUNkdTVJWXlUMTNUMUdUMlVMVmpQUllUSkl5M2JjR2hOOXpTR2h3anlEUGhIODlYTWU2bnc5RTZMcGhBNmhKWnBnb0hrZVFjSHgtVUllby1WRllhSVJkdVl4NTFZa1NYaW5lTVl4QXM2V1dMU2djWlFiUGE1UGpnUTZUZXYwMWJUMlVHSl92akw3a0N4STRYaFVFOS1DbHFmcG1ubFhtaThCa0lYODI2OUotRklBSlBYVk5FYlYwTE83YXliYksxQ0x0d050VllaRk82bkgwYkxoaFVnVlF5SVg4?oc=5",
+      "title": "ジェイソン・ウーラットさんが、難聴を経て歌う喜びを見つけ、ミュージカル『ライオン・キング Jr.』でソロを務めた。",
+      "summary": "ジェイソン・ウーラットさんが、難聴を経て歌う喜びを見つけ、ミュージカル『ライオン・キング Jr.』でソロを務めた。",
+      "originalTitle": "‘Now I love to sing’: Jason Woollatt’s journey, from hearing loss to solo in Lion King Jr",
+      "originalSummary": "‘Now I love to sing’: Jason Woollatt’s journey, from hearing loss to solo in Lion King Jr",
+      "sourceName": "News24",
+      "sourceUrl": "https://www.news24.com",
+      "publishedAt": "2026-06-16T07:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -19020,18 +18912,25 @@
         "mentions": []
       },
       "discoveryRegion": "middle_east_africa",
-      "topic": "education",
-      "topicLabel": "教育",
-      "curationScore": 32,
+      "topic": "health",
+      "topicLabel": "医療・補聴",
+      "curationScore": 20,
       "curationSignals": [
-        "deaf child",
-        "deaf children",
+        "hearing loss",
         "major-media"
       ],
-      "sourceDomain": "nation.africa",
-      "sourcePriority": 78,
+      "sourceDomain": "news24.com",
+      "sourcePriority": 82,
       "sourceMode": "major-media",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
+      "japanesePostEditEngine": "unknown",
+      "japanesePostEditModel": null,
+      "thumbnail": {
+        "url": "https://media24-news24-prod.web.arc-cdn.net/resizer/v2/A22JXDWCU5LZBN5FC3QSXJOL5E.jpg?smart=true&auth=a9c7b251321223c5e58d135e9a964a3310655ccc30e17496d48a710d2f5a76eb&width=1200&height=630",
+        "source": "og:image",
+        "pageUrl": "https://www.news24.com/life/arts-and-entertainment/arts/now-i-love-to-sing-jason-woollatts-journey-from-hearing-loss-to-solo-in-lion-king-jr-20260616-0420/"
+      }
     },
     {
       "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOHpMUk1ZTDlpN25lM19iem04bnQ3c19ZWGVNQ1pod3poWUNtQUZQVHZzcW1GZm5sY2pEZmR5NE52d29iZXdjM2QzNFhBQ2VzRzRUUmt2N3dQSmVTTkdIaEw5RmlPdklMdV9tZ2czYlRGWkxwMWJQWkJOVXk3Y2xnUE1OU3VXWS1UV0ladF96b3cxd3lscHhzY25SY1FkNTFPelg2UW9pNWwyZXg5RWxHSFhR?oc=5",
@@ -19116,14 +19015,14 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTHAwWl9uRVNmR2R2NUpLS2NtZEpQRDktWnNQaGtaOTNHQUgyc1FNZHlwVTh1NzREcnRpa1ppS3JHSGc3bjBBMzZrbTdPbjl2TmxpbHNjQURpS0ZtTE1zVUNYYzg0S1NPMU1BZkloMXJCQk1pWF84bEtRYmRLTUFkc1BUOHNQamwxTFpMRk1TWHliN3hDOG1jdi16UElDUQ?oc=5",
-      "title": "ナクルMCAが手話通訳者雇用の動議を可決",
-      "summary": "ナクルMCAが手話通訳者雇用の動議を可決",
-      "originalTitle": "Nakuru MCAs pass motion to hire sign language interpreters",
-      "originalSummary": "Nakuru MCAs pass motion to hire sign language interpreters",
+      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbVVQY0R2MWNPVlVYbUtGT3p0TjlDQTVqVV80NjVYQUJ5RkxZak41U3l5S1BZS280bngwX3NNalhUVXpoNWhfaDNORHZ5Xzh4NmNQYkY2ZGdadFR1Smppb2ZxZ0lvcGVPdTV5X0FHemV2SFJGYnFLSmdrZjBjc2xTZFNQSXFGZlR2QV82Wkg0d29rMFM4R2t6ckt1aWVvZWo4WDVhdzRPdl9WNGczN2p4MWNhd2ZwTEI1R3dr?oc=5",
+      "title": "STEM 科目を手話で教えるロボットを訓練する Norah Kimathi 氏を紹介します",
+      "summary": "STEM 科目を手話で教えるロボットを訓練する Norah Kimathi 氏を紹介します",
+      "originalTitle": "Meet Norah Kimathi, who trains robots to teach STEM subjects in sign language",
+      "originalSummary": "Meet Norah Kimathi, who trains robots to teach STEM subjects in sign language",
       "sourceName": "Daily Nation",
       "sourceUrl": "https://nation.africa",
-      "publishedAt": "2026-06-05T07:00:00.000Z",
+      "publishedAt": "2026-06-12T07:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -19134,10 +19033,9 @@
       "discoveryRegion": "middle_east_africa",
       "topic": "accessibility",
       "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 27,
+      "curationScore": 23,
       "curationSignals": [
         "sign language",
-        "interpreter",
         "major-media"
       ],
       "sourceDomain": "nation.africa",
@@ -19223,14 +19121,14 @@
       }
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEpMNWdqVjhjRHFHR09UOVU1NmFVS2ZIREdxNUx2eTAxczQwMDJqTnpSREVVaXdDUlJlT0ltLXBUMmlteHBGWDY2UV9sVXgtaU1zRmRGX21nQjROcTF1dkhLdWVUaURoTlYxckpkYUVDQjhyMWgxdnBFS0h0S2NvR05idzRqdFg2RGhpV1d2ekhiRVF3ZzlfU3lSc0ZEeGxydnRLWGZrX25fZw?oc=5",
-      "title": "IEBCは投票所に手話通訳を置くよう要請",
-      "summary": "IEBCは投票所に手話通訳を置くよう要請",
-      "originalTitle": "IEBC urged to have sign language interpreters at polling stations",
-      "originalSummary": "IEBC urged to have sign language interpreters at polling stations",
-      "sourceName": "Daily Nation",
-      "sourceUrl": "https://nation.africa",
-      "publishedAt": "2026-06-05T07:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWlU5YXJjUzhpajhZUGlHQURMTExfS2x3NDNDRVMtMUF0VXJ4RmJXSVFVQ01QQ1ZrMDdDZllKNGhJVWNEc1B3bkFkb3ZHaHRra0xtQ3FWT1J6M0FIS0JsVTUwVjdicTNDdWJJZUs3MUd1UlJjSDhZakFoZXM0WDkxM2VfNW1naGRNWmM5TmRwamYxUG5VQU1ZTXBSQlBsb25XREtuUm5EWDhSVWJxOWNqZWZWS2UwMnBSZVJGLVo2VWpUdDFjT0VsSWdoYWpPZlFWbkxjNi1CZ0lyQVl3UllR?oc=5",
+      "title": "聴覚障害者を雇用するこのコーヒーショップは、10年で50万時間に到達し、英国にも広がりました。",
+      "summary": "聴覚障害者を雇用するこのコーヒーショップは、10年で50万時間に到達し、英国にも広がりました。",
+      "originalTitle": "This coffee shop employs deaf people and has reached 10 years, 500 000 hours and the UK",
+      "originalSummary": "This coffee shop employs deaf people and has reached 10 years, 500 000 hours and the UK",
+      "sourceName": "News24",
+      "sourceUrl": "https://www.news24.com",
+      "publishedAt": "2026-06-11T07:00:00.000Z",
       "region": "unknown",
       "regionLabel": "地域未確認",
       "regionEvidence": {
@@ -19239,18 +19137,25 @@
         "mentions": []
       },
       "discoveryRegion": "middle_east_africa",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 27,
+      "topic": "culture",
+      "topicLabel": "文化・社会",
+      "curationScore": 21,
       "curationSignals": [
-        "sign language",
-        "interpreter",
+        "deaf people",
         "major-media"
       ],
-      "sourceDomain": "nation.africa",
-      "sourcePriority": 78,
+      "sourceDomain": "news24.com",
+      "sourcePriority": 82,
       "sourceMode": "major-media",
-      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback",
+      "japanesePostEditProvider": "Codex App Server Japanese news editor v1",
+      "japanesePostEditEngine": "unknown",
+      "japanesePostEditModel": null,
+      "thumbnail": {
+        "url": "https://media24-news24-prod.web.arc-cdn.net/resizer/v2/RM2RRTCK5VKZFPRQZMEMAF3QXE.jpg?smart=true&auth=f66c06d9e27340afe5526c4a096d8b1f0c1df7a6cc4dd3c8900f316a8b0ccf18&width=1200&height=630",
+        "source": "og:image",
+        "pageUrl": "https://www.news24.com/southafrica/good-news/this-coffee-shop-employs-deaf-people-and-has-reached-10-years-500-000-hours-and-the-uk-20260611-0536/"
+      }
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU0Jic1dDOWl5UDRzTEpIUkJYVmViaFJyRzNzd0w1QTV0TGZYWWZPTy1rR2dVa2ptaVBfV3ZOd1AzcVVCT2hKV0xnRTFjUnF1UXRoMHNXV2xaU3p5bFlVc0xRbkR6N0lxUWtzX0JtcVY2V0lJUHM1R291ZFltT0xOcXduZFhYNUlTUUFrLW5oZlZGT3NmWGdrcXhvTUJKQmNDN2hwQU5LdDVpZTA?oc=5",
@@ -19330,11 +19235,11 @@
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdWVZbkx0OGRGNlhLb2djZGh6a3hVeklaakJCTjZ0YjVLSm5tUG9JVjJkd29qTkMwZ0pWQjQ1RVI3TktzekhEakxzMEdMZ1VYQk1USmlETFBOMUJDUU56aVY4S21TSE1fQzJ1anhzYjJhdDZzYnhQZzZvZC1vcVZwQUFJMU1fNnNZRGtQdW42Q1F3SU5uLVdpNVJRcXQ4MFJJSVV5cUdKRWxvUVI5MHhubDlULTJ4OWs?oc=5",
-      "title": "ジュディ・キフンバ: 家事手伝いから一流の手話通訳者へ",
-      "summary": "ジュディ・キフンバ: 家事手伝いから一流の手話通訳者へ",
-      "originalTitle": "Judy Kihumba: From househelp to top sign language interpreter",
-      "originalSummary": "Judy Kihumba: From househelp to top sign language interpreter",
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBudzl3WVh6NTNfOXRka3dFOEVmXy1FaU10T0ZOZXBSUjM0MU91QmRYTmh1dkdJbGkyRFpKaHRGNExIU2pqeVRnRS1xNTdIZm9NTjNjc2d5X3UtcUxLeFNwMlNwX1MydnYyVUpGRDVURGtRZmNFd0NkMnRCVjI?oc=5",
+      "title": "沈黙の愛：聴覚障害のある子供たちを一人で育てるケニアの女性たち",
+      "summary": "沈黙の愛：聴覚障害のある子供たちを一人で育てるケニアの女性たち",
+      "originalTitle": "Love in silence: Kenyan women raising deaf children alone",
+      "originalSummary": "Love in silence: Kenyan women raising deaf children alone",
       "sourceName": "Daily Nation",
       "sourceUrl": "https://nation.africa",
       "publishedAt": "2026-06-05T07:00:00.000Z",
@@ -19346,12 +19251,12 @@
         "mentions": []
       },
       "discoveryRegion": "middle_east_africa",
-      "topic": "accessibility",
-      "topicLabel": "アクセシビリティ・情報保障",
-      "curationScore": 27,
+      "topic": "education",
+      "topicLabel": "教育",
+      "curationScore": 32,
       "curationSignals": [
-        "sign language",
-        "interpreter",
+        "deaf child",
+        "deaf children",
         "major-media"
       ],
       "sourceDomain": "nation.africa",
@@ -19398,11 +19303,11 @@
       "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUFd2MDlLQm9lTVdySlp4M1F4aUcyVDZGOFNfVFI2QXItVUZmUkxhdkg4Sk1hcVBnRlF6VThRSTFwRmxad0RqSGhfeDhpYzUybkRudDR4RlhOdTNURFM1VG5Vb3gwZFhLMTFhMURUbHA0dWRmT19sX3ZVejZCeXF2VUdrQTVFRFNiZXpiXzktcXl3X2pubTQxeDkycU02QQ?oc=5",
-      "title": "ろう者のための学校がさらに必要",
-      "summary": "ろう者のための学校がさらに必要",
-      "originalTitle": "More schools needed for the hearing impaired",
-      "originalSummary": "More schools needed for the hearing impaired",
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTHAwWl9uRVNmR2R2NUpLS2NtZEpQRDktWnNQaGtaOTNHQUgyc1FNZHlwVTh1NzREcnRpa1ppS3JHSGc3bjBBMzZrbTdPbjl2TmxpbHNjQURpS0ZtTE1zVUNYYzg0S1NPMU1BZkloMXJCQk1pWF84bEtRYmRLTUFkc1BUOHNQamwxTFpMRk1TWHliN3hDOG1jdi16UElDUQ?oc=5",
+      "title": "ナクルMCAが手話通訳者雇用の動議を可決",
+      "summary": "ナクルMCAが手話通訳者雇用の動議を可決",
+      "originalTitle": "Nakuru MCAs pass motion to hire sign language interpreters",
+      "originalSummary": "Nakuru MCAs pass motion to hire sign language interpreters",
       "sourceName": "Daily Nation",
       "sourceUrl": "https://nation.africa",
       "publishedAt": "2026-06-05T07:00:00.000Z",
@@ -19414,11 +19319,12 @@
         "mentions": []
       },
       "discoveryRegion": "middle_east_africa",
-      "topic": "education",
-      "topicLabel": "教育",
-      "curationScore": 25,
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 27,
       "curationSignals": [
-        "hearing impaired",
+        "sign language",
+        "interpreter",
         "major-media"
       ],
       "sourceDomain": "nation.africa",
@@ -19461,6 +19367,95 @@
         "source": "og:image",
         "pageUrl": "https://www.rte.ie/brainstorm/2026/0319/1563655-sign-language-luxury-vat-ireland-culture-deaf-revenue/"
       }
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObEpMNWdqVjhjRHFHR09UOVU1NmFVS2ZIREdxNUx2eTAxczQwMDJqTnpSREVVaXdDUlJlT0ltLXBUMmlteHBGWDY2UV9sVXgtaU1zRmRGX21nQjROcTF1dkhLdWVUaURoTlYxckpkYUVDQjhyMWgxdnBFS0h0S2NvR05idzRqdFg2RGhpV1d2ekhiRVF3ZzlfU3lSc0ZEeGxydnRLWGZrX25fZw?oc=5",
+      "title": "IEBCは投票所に手話通訳を置くよう要請",
+      "summary": "IEBCは投票所に手話通訳を置くよう要請",
+      "originalTitle": "IEBC urged to have sign language interpreters at polling stations",
+      "originalSummary": "IEBC urged to have sign language interpreters at polling stations",
+      "sourceName": "Daily Nation",
+      "sourceUrl": "https://nation.africa",
+      "publishedAt": "2026-06-05T07:00:00.000Z",
+      "region": "unknown",
+      "regionLabel": "地域未確認",
+      "regionEvidence": {
+        "method": "source-text-v1",
+        "status": "unconfirmed",
+        "mentions": []
+      },
+      "discoveryRegion": "middle_east_africa",
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 27,
+      "curationSignals": [
+        "sign language",
+        "interpreter",
+        "major-media"
+      ],
+      "sourceDomain": "nation.africa",
+      "sourcePriority": 78,
+      "sourceMode": "major-media",
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdWVZbkx0OGRGNlhLb2djZGh6a3hVeklaakJCTjZ0YjVLSm5tUG9JVjJkd29qTkMwZ0pWQjQ1RVI3TktzekhEakxzMEdMZ1VYQk1USmlETFBOMUJDUU56aVY4S21TSE1fQzJ1anhzYjJhdDZzYnhQZzZvZC1vcVZwQUFJMU1fNnNZRGtQdW42Q1F3SU5uLVdpNVJRcXQ4MFJJSVV5cUdKRWxvUVI5MHhubDlULTJ4OWs?oc=5",
+      "title": "ジュディ・キフンバ: 家事手伝いから一流の手話通訳者へ",
+      "summary": "ジュディ・キフンバ: 家事手伝いから一流の手話通訳者へ",
+      "originalTitle": "Judy Kihumba: From househelp to top sign language interpreter",
+      "originalSummary": "Judy Kihumba: From househelp to top sign language interpreter",
+      "sourceName": "Daily Nation",
+      "sourceUrl": "https://nation.africa",
+      "publishedAt": "2026-06-05T07:00:00.000Z",
+      "region": "unknown",
+      "regionLabel": "地域未確認",
+      "regionEvidence": {
+        "method": "source-text-v1",
+        "status": "unconfirmed",
+        "mentions": []
+      },
+      "discoveryRegion": "middle_east_africa",
+      "topic": "accessibility",
+      "topicLabel": "アクセシビリティ・情報保障",
+      "curationScore": 27,
+      "curationSignals": [
+        "sign language",
+        "interpreter",
+        "major-media"
+      ],
+      "sourceDomain": "nation.africa",
+      "sourcePriority": 78,
+      "sourceMode": "major-media",
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUFd2MDlLQm9lTVdySlp4M1F4aUcyVDZGOFNfVFI2QXItVUZmUkxhdkg4Sk1hcVBnRlF6VThRSTFwRmxad0RqSGhfeDhpYzUybkRudDR4RlhOdTNURFM1VG5Vb3gwZFhLMTFhMURUbHA0dWRmT19sX3ZVejZCeXF2VUdrQTVFRFNiZXpiXzktcXl3X2pubTQxeDkycU02QQ?oc=5",
+      "title": "ろう者のための学校がさらに必要",
+      "summary": "ろう者のための学校がさらに必要",
+      "originalTitle": "More schools needed for the hearing impaired",
+      "originalSummary": "More schools needed for the hearing impaired",
+      "sourceName": "Daily Nation",
+      "sourceUrl": "https://nation.africa",
+      "publishedAt": "2026-06-05T07:00:00.000Z",
+      "region": "unknown",
+      "regionLabel": "地域未確認",
+      "regionEvidence": {
+        "method": "source-text-v1",
+        "status": "unconfirmed",
+        "mentions": []
+      },
+      "discoveryRegion": "middle_east_africa",
+      "topic": "education",
+      "topicLabel": "教育",
+      "curationScore": 25,
+      "curationSignals": [
+        "hearing impaired",
+        "major-media"
+      ],
+      "sourceDomain": "nation.africa",
+      "sourcePriority": 78,
+      "sourceMode": "major-media",
+      "translationProvider": "Google Translate + Deaf Navi glossary v2 + dedicated text fallback"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUUYxLVN2aVl4UThEUTctNW9kV1RJeU5sVDVDVS1uMmE0a0NNSkNqS29jV01sRUFKUmJ0cmJLdnpJRTRJTEdyQmo0SHBlNGFQaG8yUzNkUEozYndfTHNiN3JZSzRPTzR0WWNkMkFTOGdIWmJMLWFlcmszZ19FazNJWFJQckg1ZEQ0emZEcXpERFdkcThSeTlSNF9nb2ZtclR2NlR4VEdBOXBNeDNFTEhvcXlhWXZXNG1xa2Rwek1yYm56M3FmQ1p3d1RGeTQ?oc=5",
@@ -21080,7 +21075,7 @@
   ],
   "publicationReview": {
     "version": "publication-quality-v12",
-    "inputGeneratedAt": "2026-12-28T00:27:24.134Z",
+    "inputGeneratedAt": "2026-12-28T09:14:10.262Z",
     "removed": []
   }
 }
