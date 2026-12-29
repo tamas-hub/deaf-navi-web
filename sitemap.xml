@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://deafnavi.com/</loc>
-    <lastmod>2026-12-28T09:12:35.181Z</lastmod>
+    <lastmod>2026-12-29T03:11:51.799Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -1008,6 +1008,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://deafnavi.com/events/chiba-db-communication-2027-01-09/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://deafnavi.com/events/clarte-kishiwada-2027-01-09/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -1083,6 +1088,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://deafnavi.com/events/chiba-db-yuyu-2027-01-12/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://deafnavi.com/events/kumamoto-kengun-sign-course-2027-01-12/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -1103,6 +1113,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://deafnavi.com/events/masuda-internet-sign-2027-01-13/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://deafnavi.com/events/oioi-438629c4e9c58e2e3796/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -1119,6 +1134,16 @@
   </url>
   <url>
     <loc>https://deafnavi.com/events/karugamo-caption-2027-01-15/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/ehime-note-training-2027-01-16/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/hatetocheek-bakeaka-2027-01-16/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1159,6 +1184,11 @@
   </url>
   <url>
     <loc>https://deafnavi.com/events/sendai-nancho-new-year-2027-01-16/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/tsu-misugi-hakai-2027-01-16/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1323,6 +1353,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://deafnavi.com/events/gotsu-disaster-access-2027-01-22/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://deafnavi.com/events/mimisuppo-kesennuma-2027-01-22/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -1383,6 +1418,21 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://deafnavi.com/events/granship-shizuoka-noh-2027-01-24/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/inashiki-harmony-sign-2027-01-24/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/midori-parent-lecture-2027-01-24/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://deafnavi.com/events/shiga-sign-picture-books-2027-01-24/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -1404,6 +1454,11 @@
   </url>
   <url>
     <loc>https://deafnavi.com/events/gifu-center-first-sign-2027-01-27/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/hofu-community-welfare-2027-01-27/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1433,7 +1488,17 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://deafnavi.com/events/fujimi-sign-picture-books-2027-01-30/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://deafnavi.com/events/horipro-jack-captions-2027-01-30/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/inazawa-weather-sign-2027-01-30/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1478,7 +1543,17 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://deafnavi.com/events/teien-asaka-modernism-2027-01-30/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://deafnavi.com/events/tonancyo-subtitles-2027-01-30/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/urasoe-children-sign-2027-01-30/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1519,6 +1594,11 @@
   </url>
   <url>
     <loc>https://deafnavi.com/events/horipro-jack-captions-2027-02-03/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/nmwa-turner-sign-2027-02-05/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1594,6 +1674,11 @@
   </url>
   <url>
     <loc>https://deafnavi.com/events/tokyo-sign-study-41-2027-02-07/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://deafnavi.com/events/do-parusimu-karetate-2027-02-10/</loc>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1678,7 +1763,7 @@
   </url>
   <url>
     <loc>https://deafnavi.com/sitemap.html</loc>
-    <lastmod>2026-12-28T09:12:35.181Z</lastmod>
+    <lastmod>2026-12-29T03:11:51.799Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
