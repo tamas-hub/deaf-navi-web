@@ -1,14 +1,107 @@
 {
-  "generatedAt": "2026-12-29T16:34:08.178Z",
+  "generatedAt": "2026-12-30T01:03:45.355Z",
   "variant": "prod",
   "profile": "expanded",
   "count": 5000,
   "source": {
-    "currentOverflowCount": 743,
+    "currentOverflowCount": 721,
     "previousOldCount": 5000,
     "maxOldArticles": 5000
   },
   "articles": [
+    {
+      "id": "https://ameblo.jp/yumasiawaseninaru/entry-12986505780.html",
+      "title": "手話サロン＆手話カフェ＆バー＆ 盲ろうカフェのご紹介",
+      "summary": "聴覚・手話に関わる取り組みについてのお知らせです。内容は公式記事をご確認ください。",
+      "sourceName": "川西ろうあ協会",
+      "sourceUrl": "https://ameblo.jp/yumasiawaseninaru/",
+      "publishedAt": "2026-12-04T05:27:11.000Z",
+      "sourceType": "rss",
+      "category": "general",
+      "sourceTier": "official",
+      "discoveryMethod": "direct-feed"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=ZqmBhhm-Lf4",
+      "title": "書籍『燃えろ！ALL JAPAN！ ～東京2025デフリンピック 日本代表選手団 公式写真集～』のご紹介（手話言語）",
+      "summary": "『燃えろ！ALL JAPAN！ ～東京2025デフリンピック 日本代表選手団 公式写真集～』 日本選手団過去最高の51個のメダルを獲得した『東京2025デフリンピック』。 全日本ろうあ連盟は、日本代表選手の活躍と大会開催を記念した写真集を制作。（売上の一部はデフスポーツ振興のために使われます） ぜひ、この機会にお買い求めください。 定価：2,500円（税込） フルカラー：A4版 32ページ",
+      "sourceName": "全日本ろうあ連盟 YouTube",
+      "sourceUrl": "https://www.youtube.com/@JFDVideo",
+      "publishedAt": "2026-12-04T04:05:11.000Z",
+      "sourceType": "video",
+      "category": "sports",
+      "sourceTier": "official",
+      "discoveryMethod": "direct-feed"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdEN0b0xHakQ4MFgtVUFibHdZUnlBb3BraVFyb2w2NlVXNHhEWTBaQWp1ejFSWlA3eHRpNjZIeHlrbEhqMG9jSlRsSmJ3OTUwWFJoc2JUdnd1SHd2Z09QcEs2Ti1KcV84cFl4X3NTQU9NWlQwRmVYS0JEVXRxQllScllEUEhSV1ZXM2pPZDhOdUV6TlliNkZhZ0QxOHNhZnphcjdF?oc=5",
+      "title": "【バリアフリー字幕】私たちの話し方 | Lemino(レミノ) - 映画・ドラマ・アニメや音楽・ライブが見放題",
+      "summary": "",
+      "sourceName": "Lemino",
+      "sourceUrl": "https://lemino.docomo.ne.jp",
+      "publishedAt": "2026-12-04T03:04:11.000Z",
+      "sourceType": "rss",
+      "category": "accessibility",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DWEdScWpqR2hVM3hqVExOQXJZU0ZCLWp4TnJYY2prRmJmaVBJUExkZ3RzWlIxbDIwX3c4SGlhbHRlWjl0TzlSVy1TTmZuYTU1VVhLYQ?oc=5",
+      "title": "音楽の「モコモコ音」は耳の寿命!? 小指サイズの補聴器「オーティコン ジール」で取り戻すクリアな世界",
+      "summary": "",
+      "sourceName": "ASCII.jp",
+      "sourceUrl": "https://ascii.jp",
+      "publishedAt": "2026-12-04T03:00:00.000Z",
+      "sourceType": "rss",
+      "category": "medical",
+      "thumbnail": {
+        "url": "https://ascii.jp/img/2026/11/04/4547611/xl/9e407c3b032260cc.jpg?20200122",
+        "source": "og:image",
+        "pageUrl": "https://ascii.jp/elem/000/004/448/4448392/"
+      },
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://www.nftrs.or.jp/news/fy2026/mt20261102",
+      "title": "システムメンテナンスのお知らせ（2026年11月4日(水 )24:30頃）",
+      "summary": "",
+      "sourceName": "電話リレーサービス",
+      "sourceUrl": "https://www.nftrs.or.jp/",
+      "publishedAt": "2026-12-04T02:21:23.000Z",
+      "sourceType": "rss",
+      "category": "general",
+      "sourceTier": "official",
+      "discoveryMethod": "direct-feed"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0N0eUYyTW4yZEZOOTB5ZjZicHpqNTJKY3F3NmRKYklpT0xVQngxMTFsanpJVm9ZVWFIMVJMR3hyVEhrV1I4dXU0M3ZtRVVNQ2lNdGt6YmVXNjhiS3lmUDh6SFZrVkxtLW5lU2hxZUx6Nkw0TXV5MmlPTWhSMW10SXpR?oc=5",
+      "title": "「特定非営利活動法人鳥取盲ろう者友の会 友輪」代表者とのご懇談（ホテルニューオータニ鳥取／鳥取県鳥取市）",
+      "summary": "",
+      "sourceName": "宮内庁",
+      "sourceUrl": "https://www.kunaicho.go.jp",
+      "publishedAt": "2026-12-04T01:49:32.000Z",
+      "sourceType": "rss",
+      "category": "local",
+      "region": "chugoku_shikoku",
+      "prefecture": "鳥取県",
+      "sourceTier": "official",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZTBrRXIyczU0VFJRRXI4dkh0UGltdUpoTzBrUS14WmxOZFh5S0VkU3d3bnNKSHlrclJQQ1RlRGhvOXZUSndVS0hsT3hTbVZmTFJaMnlWY2l2RnRuWnRFbFFCclQ2VzRhcHhfS2NBa1VOQjluU0JtbEhZVXdDOXJlM3BB?oc=5",
+      "title": "「第13回全国高校生手話パフォーマンス甲子園」開会式ご臨席および大会ご覧、受賞者とのご懇談（とりぎん文化会館／鳥取県鳥取市）",
+      "summary": "",
+      "sourceName": "宮内庁",
+      "sourceUrl": "https://www.kunaicho.go.jp",
+      "publishedAt": "2026-12-04T01:49:32.000Z",
+      "sourceType": "rss",
+      "category": "culture",
+      "region": "chugoku_shikoku",
+      "prefecture": "鳥取県",
+      "sourceTier": "official",
+      "discoveryMethod": "google-news"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZWVBcUVFU2NFZVFTcTdWa0VvYWRpU2dVX3pYalMzQkY3RmVYZFA0TmdSOE5GQ2lkYmNYWUJyX09LUXhxVDhMSFpKV1NLWFdIOExKWWFWWF92ajNwQXBQQWo4cFc4OEdEc1BrUG5MYmxpRlZKeWYxMm5JYVJhOW1DXzd3?oc=5",
       "title": "「第13回全国高校生手話パフォーマンス甲子園」交流会ご臨席（ホテルニューオータニ鳥取／鳥取県鳥取市）",
@@ -162,32 +255,6 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fYVdhamxmUXptZGNyYk5sUVNFOHQyVVJVNTVfb2pIQWtzVXNmR3pUTklhWWlHbWVZUkRXU2Fna3ptZ2x3WW9uRWd2SS1icm9kQ1F3N0dIWlp5VnRSNzZxaGhNbjA?oc=5",
-      "title": "手話動画「住宅用火災警報器と防炎品の紹介（手話版）」（6分56秒）",
-      "summary": "",
-      "sourceName": "札幌市",
-      "sourceUrl": "https://www.city.sapporo.jp",
-      "publishedAt": "2026-12-03T08:00:00.000Z",
-      "sourceType": "rss",
-      "category": "general",
-      "sourceTier": "official",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBERDZFaUZsQWwzLU5fUGx4YTBmcWNBRHFTZDVLZU5Yd3IxVUNjOGNiUE1XNi0yTVNjNkZDODJtOXpZSlVLdXVnaXltaEF6Y1o5dVNVQzRLcTN5cDExWTlLQ3l3?oc=5",
-      "title": "手話動画「札幌市制100周年 これまでの歩みと新しい100年のはじまり」（10分34秒）",
-      "summary": "手話動画「札幌市制100周年 これまでの歩みと新しい100年のはじまり」（10分34秒） 札幌市",
-      "sourceName": "札幌市",
-      "sourceUrl": "https://www.city.sapporo.jp",
-      "publishedAt": "2026-12-03T08:00:00.000Z",
-      "sourceType": "rss",
-      "category": "local",
-      "region": "hokkaido_tohoku",
-      "prefecture": "北海道",
-      "sourceTier": "official",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XeU5ySTY5VG1XaUowS1JTLV9xeDVoeFJ1Z21rUVZwdUt5TE03cjREYnlZVFRWb0xnR3Jqd2JPblNzeGF3VEhzdlBhcERocTQ2YjRsdFlWNkY3UzE2Zm80SF90cjNZUUk?oc=5",
       "title": "手話でつなぐきずな 条例制定10年で動画出演者を募集 群馬・館林 [群馬県]",
       "summary": "",
@@ -229,6 +296,18 @@
     {
       "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOX0ExcUpOZ3g5dVc0TktTdmduZnVqc1JlQnJ2bTFIcVVWdHYwWi1vWXhsOGVSckNZWE9oa0tRQ18tUlhlaGkxWmJOTlEtNXNWSGdPWQ?oc=5",
       "title": "しずおか補聴器の補聴器相談会 （会場：東新田公民館）",
+      "summary": "",
+      "sourceName": "アットエス",
+      "sourceUrl": "https://www.at-s.com",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "sourceType": "rss",
+      "category": "event",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sSlJ4MzIzN3ZJUTN0Ym1fMGhXUEMyZFhTTzY2N3Vhb1pMNWpxdGxPYjcwMXYtUWhOSDVQZ2RReV8ybFB1OWZCZGJqS1FYWEJfSXY4TQ?oc=5",
+      "title": "しずおか補聴器の補聴器相談会 （会場：鳥坂自治会館）",
       "summary": "",
       "sourceName": "アットエス",
       "sourceUrl": "https://www.at-s.com",
@@ -296,6 +375,32 @@
       "sourceType": "rss",
       "category": "accessibility",
       "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fYVdhamxmUXptZGNyYk5sUVNFOHQyVVJVNTVfb2pIQWtzVXNmR3pUTklhWWlHbWVZUkRXU2Fna3ptZ2x3WW9uRWd2SS1icm9kQ1F3N0dIWlp5VnRSNzZxaGhNbjA?oc=5",
+      "title": "手話動画「住宅用火災警報器と防炎品の紹介（手話版）」（6分56秒）",
+      "summary": "",
+      "sourceName": "札幌市",
+      "sourceUrl": "https://www.city.sapporo.jp",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "sourceType": "rss",
+      "category": "general",
+      "sourceTier": "official",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBERDZFaUZsQWwzLU5fUGx4YTBmcWNBRHFTZDVLZU5Yd3IxVUNjOGNiUE1XNi0yTVNjNkZDODJtOXpZSlVLdXVnaXltaEF6Y1o5dVNVQzRLcTN5cDExWTlLQ3l3?oc=5",
+      "title": "手話動画「札幌市制100周年 これまでの歩みと新しい100年のはじまり」（10分34秒）",
+      "summary": "手話動画「札幌市制100周年 これまでの歩みと新しい100年のはじまり」（10分34秒） 札幌市",
+      "sourceName": "札幌市",
+      "sourceUrl": "https://www.city.sapporo.jp",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "sourceType": "rss",
+      "category": "local",
+      "region": "hokkaido_tohoku",
+      "prefecture": "北海道",
+      "sourceTier": "official",
       "discoveryMethod": "google-news"
     },
     {
@@ -431,18 +536,6 @@
     {
       "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jMy0yeV9kWjBTTXNiZGpHQXNLWEpGb2ZMUEREd0NqeG5LMl9YdTUwc0wxRXMyeTVGb3BpRjIxWkVTSXhXTS00bFJoZzhCeUpkNlhFMQ?oc=5",
       "title": "しずおか補聴器の補聴器相談会 （会場：由比自治会館）",
-      "summary": "",
-      "sourceName": "アットエス",
-      "sourceUrl": "https://www.at-s.com",
-      "publishedAt": "2026-12-03T08:00:00.000Z",
-      "sourceType": "rss",
-      "category": "event",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sSlJ4MzIzN3ZJUTN0Ym1fMGhXUEMyZFhTTzY2N3Vhb1pMNWpxdGxPYjcwMXYtUWhOSDVQZ2RReV8ybFB1OWZCZGJqS1FYWEJfSXY4TQ?oc=5",
-      "title": "しずおか補聴器の補聴器相談会 （会場：鳥坂自治会館）",
       "summary": "",
       "sourceName": "アットエス",
       "sourceUrl": "https://www.at-s.com",
@@ -707,20 +800,6 @@
       "prefecture": "大阪府"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UQkYtZUgyUHBNQXhCcUp3aFo5ZFpUMkd4cGVLWnZpYTh2WEprZGlaeEoya2hUamFtNjlzSE50QWZIY3FkUVNuNTVRSUdob2RSWXpQUzgzTEJod2xkQW54R0hHY1hpTU1Pbm9xTXBB?oc=5",
-      "title": "“手話とロボットでつなぐ共生社会” 創造アイデアロボットコンテスト沖縄県中学生大会パフォーマンス大賞及び最優秀指導者賞受賞報告",
-      "summary": "",
-      "sourceName": "糸満市ホームページ",
-      "sourceUrl": "https://www.city.itoman.lg.jp",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "sourceType": "rss",
-      "category": "local",
-      "region": "kyushu_okinawa",
-      "prefecture": "沖縄県",
-      "sourceTier": "official",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBb1dUWHhNSVBVSThTWUI0UmFIdVNOdy1pMU9JdXpuOWlKbGNCcHFnYXFGRHVOWGlic25zb2NibUlNUmdZSDZ5RGhxcUZkeXlueXNyZA?oc=5",
       "title": "ろう者の困難、葛藤を手話で描く 劇団いぶきが12月5・6日に岐阜市で公演",
       "summary": "",
@@ -792,6 +871,20 @@
       "sourceType": "rss",
       "category": "medical",
       "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UQkYtZUgyUHBNQXhCcUp3aFo5ZFpUMkd4cGVLWnZpYTh2WEprZGlaeEoya2hUamFtNjlzSE50QWZIY3FkUVNuNTVRSUdob2RSWXpQUzgzTEJod2xkQW54R0hHY1hpTU1Pbm9xTXBB?oc=5",
+      "title": "“手話とロボットでつなぐ共生社会” 創造アイデアロボットコンテスト沖縄県中学生大会パフォーマンス大賞及び最優秀指導者賞受賞報告",
+      "summary": "",
+      "sourceName": "糸満市ホームページ",
+      "sourceUrl": "https://www.city.itoman.lg.jp",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "sourceType": "rss",
+      "category": "local",
+      "region": "kyushu_okinawa",
+      "prefecture": "沖縄県",
+      "sourceTier": "official",
       "discoveryMethod": "google-news"
     },
     {
@@ -1070,18 +1163,6 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVU9CQmlaY2FIeWlhRFpPMGI3NGZ3bmVLMW1oeDVjb182Q2pGazg5YzFMVkN4M3QtUjlkellQSjhURzJlWTdCQnZSZmpmZHNmYXpWSzY3QzZoSi1jTmw4TlRTZXdCX0V4VE1NYmcwVE9rWlV0MHVzcm5hOWpYQk9OdWYycG1HZzdZZnB0LWJlVWs?oc=5",
-      "title": "広報みなと2026年12月1日号 手話普及啓発動画「手話言語でお買い物！」を配信しています",
-      "summary": "",
-      "sourceName": "港区",
-      "sourceUrl": "https://www.city.minato.tokyo.jp",
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "sourceType": "rss",
-      "category": "general",
-      "sourceTier": "official",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTFpaT3hmS0Uxd09wUXJBSlNsN2tLbHlSbWNFTkg0eV9aSi1Ha0JnTWMtY2FldDEySTEwY09tTUY2Zy0tZ2o3N2ZRdVZ6T3ZBOGNkWWpMZ184MV92OUZMTEhuTk56R01yMmRxVkxWc09pQzFYQTFNaVZLZ19UY2d3bzFB?oc=5",
       "title": "長野：【信州人】要約筆記サークル「ころぽっくる」代表・高杉栄子さん（72）…手書きの温かみ伝えたい：地域ニュース",
       "summary": "",
@@ -1117,6 +1198,18 @@
       "region": "kyushu_okinawa",
       "prefecture": "鹿児島県",
       "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVU9CQmlaY2FIeWlhRFpPMGI3NGZ3bmVLMW1oeDVjb182Q2pGazg5YzFMVkN4M3QtUjlkellQSjhURzJlWTdCQnZSZmpmZHNmYXpWSzY3QzZoSi1jTmw4TlRTZXdCX0V4VE1NYmcwVE9rWlV0MHVzcm5hOWpYQk9OdWYycG1HZzdZZnB0LWJlVWs?oc=5",
+      "title": "広報みなと2026年12月1日号 手話普及啓発動画「手話言語でお買い物！」を配信しています",
+      "summary": "",
+      "sourceName": "港区",
+      "sourceUrl": "https://www.city.minato.tokyo.jp",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "sourceType": "rss",
+      "category": "general",
+      "sourceTier": "official",
       "discoveryMethod": "google-news"
     },
     {
@@ -1379,18 +1472,6 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FVFBYdHAxUVBQWFZlVzNRd21qU1hwOHpGQXFvRjFIZmpJdEo4RVJOMVlBeGdGZjlsR0kzRTVHWU05UXozQXIxS1NLR2pQWFp2RFI1a3dBVEhuekVuOW9CekJWSFNtdnRL?oc=5",
-      "title": "バレー推し：聴覚障害があるレジェンド、信州松本・スミス「子供たちの光に」",
-      "summary": "",
-      "sourceName": "毎日新聞",
-      "sourceUrl": "https://mainichi.jp",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "sourceType": "rss",
-      "category": "general",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IRUR0WXNOTGJ1amdpSmVuaVgyMGtqVGh1MFFWekQ4LUZTZ3BoZnNyYVF6dWIwU3hnUmNnZjgxWkE4Unptc3RXbTVlZ2xHZHdpYlV6RWZCTGV3cGhBQmZRR2hpMDVOb2pHSGZoRXItQlFZRlk3ZnZF?oc=5",
       "title": "「音がない世界」で戦うデフバスケ、日本代表はどうやって戦術を共有しているのか コーダの監督が見てほしい「聴覚に頼らない意思疎通」",
       "summary": "",
@@ -1411,6 +1492,18 @@
       "publishedAt": "2026-11-30T08:00:00.000Z",
       "sourceType": "rss",
       "category": "sports",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FVFBYdHAxUVBQWFZlVzNRd21qU1hwOHpGQXFvRjFIZmpJdEo4RVJOMVlBeGdGZjlsR0kzRTVHWU05UXozQXIxS1NLR2pQWFp2RFI1a3dBVEhuekVuOW9CekJWSFNtdnRL?oc=5",
+      "title": "バレー推し：聴覚障害があるレジェンド、信州松本・スミス「子供たちの光に」",
+      "summary": "",
+      "sourceName": "毎日新聞",
+      "sourceUrl": "https://mainichi.jp",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "sourceType": "rss",
+      "category": "general",
       "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
@@ -1678,8 +1771,8 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OQnBZRVdWdExQLW5KREwwa0tDTTU5MjktbWpMUHV1TmNJRWtZRXNSXzc0MXVMc1RrZVQzbkVJUS1XSXdVS1ZlaS02NEdhYVA5alFEQl9MZWc2Q3ByY0Z6b0VBaHJXYUYtcTRtX3dLbEptQQ?oc=5",
-      "title": "聴覚障害者に配慮した新型警光灯の導入",
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ORURGVzYtTVpteVo5TTZVV3lkZGgzdjZ1QUlfZ3BmU1d4bHE3eXFQTjcwQk1iU0RDblFFazkybURJaTZxS3dlcThxZEJsY2t3TmlhSjV5SHBhSHJsX2VWbE1tcm1FWDlNbDdGVU1UUHBKc3RWUE5z?oc=5",
+      "title": "聴覚障害者の日常を体験してみよう。",
       "summary": "",
       "sourceName": "香川県公式ホームページ",
       "sourceUrl": "https://www.pref.kagawa.lg.jp",
@@ -1690,8 +1783,8 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ORURGVzYtTVpteVo5TTZVV3lkZGgzdjZ1QUlfZ3BmU1d4bHE3eXFQTjcwQk1iU0RDblFFazkybURJaTZxS3dlcThxZEJsY2t3TmlhSjV5SHBhSHJsX2VWbE1tcm1FWDlNbDdGVU1UUHBKc3RWUE5z?oc=5",
-      "title": "聴覚障害者の日常を体験してみよう。",
+      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OQnBZRVdWdExQLW5KREwwa0tDTTU5MjktbWpMUHV1TmNJRWtZRXNSXzc0MXVMc1RrZVQzbkVJUS1XSXdVS1ZlaS02NEdhYVA5alFEQl9MZWc2Q3ByY0Z6b0VBaHJXYUYtcTRtX3dLbEptQQ?oc=5",
+      "title": "聴覚障害者に配慮した新型警光灯の導入",
       "summary": "",
       "sourceName": "香川県公式ホームページ",
       "sourceUrl": "https://www.pref.kagawa.lg.jp",
@@ -2234,6 +2327,18 @@
       "discoveryMethod": "google-news"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ1pCdUJYeXcwUjl2YXhTVWpTd0NGc1JDNnBUSTd5VkFuNGJoVms2QWRTdG9IS1lXbEJSOUkzWTNoMjlnb1BYV1c0Ny1ZNy1QVE5BaW02NjVkYnVZOFVBaS16MDAxQ2ZpSmVIc1JlRHdjakNZMnhDTmJFNzEzWFVIcQ?oc=5",
+      "title": "かごしま県民手話言語条例が施行されました",
+      "summary": "",
+      "sourceName": "鹿児島県公式ホームページ",
+      "sourceUrl": "https://www.pref.kagoshima.jp",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "sourceType": "rss",
+      "category": "policy",
+      "sourceTier": "official",
+      "discoveryMethod": "google-news"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ESktxemxFZ0tkQTV0Q1Y1LWk4QTZldVZjRjFpSFN2dnJZSmx4c21YRXVuSFUwWjFkQlRTYUhrQ0E0cFBUb1JfOUlIQmlkUm5ramRzSjFDYXgtWjM1VFI0SVBQNXRGU3pf?oc=5",
       "title": "「どうせ無駄」の呪縛解けた 東京デフリンピック真のレガシー",
       "summary": "",
@@ -2308,18 +2413,6 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CaGRWSVFDYk10R2tZTWphQkhKY0tQcS1IaGVmLUhRaU5WdXVQRER5QWx2bnFXX3VieEpkQ3BaWW1aNk1zVGZRSkZ3R09SeXlTNWcw?oc=5",
-      "title": "ソフトバンク、聴覚障がいのある従業員132人にスマートグラスを配布",
-      "summary": "",
-      "sourceName": "ビジネスネットワーク",
-      "sourceUrl": "https://businessnetwork.jp",
-      "publishedAt": "2026-11-26T08:00:00.000Z",
-      "sourceType": "rss",
-      "category": "general",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JNXlyWFhVeWpRcVhvaUVNdG1xVERJbXBZV1VVMGd3TDl1ZERob1ZCRElWdGpNcFNkbkw4R2Z5djVYci02SGhvU1l5NEctOTNkTmZWSFFyakdCdG9JTFc2Y25wZTJKbFpubWU2OFJFZw?oc=5",
       "title": "会話の内容をリアルタイムでレンズに表示するスマートグラスを従業員の情報保障として導入 〜外部のサーバーにデータを送らず端末内で音声の文字起こしが可能なアプリを約2カ月で独自開発して、セキュリティーを確保～ | 企業・IR",
       "summary": "",
@@ -2358,15 +2451,15 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ1pCdUJYeXcwUjl2YXhTVWpTd0NGc1JDNnBUSTd5VkFuNGJoVms2QWRTdG9IS1lXbEJSOUkzWTNoMjlnb1BYV1c0Ny1ZNy1QVE5BaW02NjVkYnVZOFVBaS16MDAxQ2ZpSmVIc1JlRHdjakNZMnhDTmJFNzEzWFVIcQ?oc=5",
-      "title": "かごしま県民手話言語条例が施行されました",
+      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CaGRWSVFDYk10R2tZTWphQkhKY0tQcS1IaGVmLUhRaU5WdXVQRER5QWx2bnFXX3VieEpkQ3BaWW1aNk1zVGZRSkZ3R09SeXlTNWcw?oc=5",
+      "title": "ソフトバンク、聴覚障がいのある従業員132人にスマートグラスを配布",
       "summary": "",
-      "sourceName": "鹿児島県公式ホームページ",
-      "sourceUrl": "https://www.pref.kagoshima.jp",
+      "sourceName": "ビジネスネットワーク",
+      "sourceUrl": "https://businessnetwork.jp",
       "publishedAt": "2026-11-26T08:00:00.000Z",
       "sourceType": "rss",
-      "category": "policy",
-      "sourceTier": "official",
+      "category": "general",
+      "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
     {
@@ -3835,11 +3928,11 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0aEt6dEpvNWVKUUh3THBMMWtjZDNYRTJoWXUyclk3UjlYRzhDMTdsaldUVVN1NUNXRUU2bHlRenhJWjZhWVJNa1J5bW5qc3dSMFRjZEJIWmlaQ0M0?oc=5",
-      "title": "『難聴』は“認知症”の危険信号？ 見逃したくない聞こえの変化3つを医師が解説",
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JYVpSd0RrUGQ4Ykh4RGRrbDhXOTNZWjl5Vk1VdVN5SExxWXoxV2k3NHYxQm1uN1Vnd18tWmgxRGNoa1V1VlRqUEc1VWRDWmdwSDA3aEZsal9EeVV5aVlGTjJpN2duc1VrZmE2Qld4YnJRWEdDVk0tVFA0Ri1HbVE?oc=5",
+      "title": "難聴は“脳のキャパ”を奪う？専門医が教える「難聴と認知症の関係」とイヤホン難聴がもたらす「耳への影響」（婦人公論.jp）",
       "summary": "",
-      "sourceName": "メディカルドック",
-      "sourceUrl": "https://medicaldoc.jp",
+      "sourceName": "Yahoo!ニュース",
+      "sourceUrl": "https://news.yahoo.co.jp",
       "publishedAt": "2026-11-19T08:00:00.000Z",
       "sourceType": "rss",
       "category": "general",
@@ -3847,11 +3940,11 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JYVpSd0RrUGQ4Ykh4RGRrbDhXOTNZWjl5Vk1VdVN5SExxWXoxV2k3NHYxQm1uN1Vnd18tWmgxRGNoa1V1VlRqUEc1VWRDWmdwSDA3aEZsal9EeVV5aVlGTjJpN2duc1VrZmE2Qld4YnJRWEdDVk0tVFA0Ri1HbVE?oc=5",
-      "title": "難聴は“脳のキャパ”を奪う？専門医が教える「難聴と認知症の関係」とイヤホン難聴がもたらす「耳への影響」（婦人公論.jp）",
+      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0aEt6dEpvNWVKUUh3THBMMWtjZDNYRTJoWXUyclk3UjlYRzhDMTdsaldUVVN1NUNXRUU2bHlRenhJWjZhWVJNa1J5bW5qc3dSMFRjZEJIWmlaQ0M0?oc=5",
+      "title": "『難聴』は“認知症”の危険信号？ 見逃したくない聞こえの変化3つを医師が解説",
       "summary": "",
-      "sourceName": "Yahoo!ニュース",
-      "sourceUrl": "https://news.yahoo.co.jp",
+      "sourceName": "メディカルドック",
+      "sourceUrl": "https://medicaldoc.jp",
       "publishedAt": "2026-11-19T08:00:00.000Z",
       "sourceType": "rss",
       "category": "general",
@@ -4600,7 +4693,7 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtZm9ld1JiVW43LWswS1NyZFY2Szh5REhtU0o1THU4Mm52ZzdoT1RzbDdSTG1PTFQ3RnROY3JNYXFxdnZFdzlTQm1NdXFuVDNaUWoxLUtJSUJXOThtVjRrVFd6TTlpaUhNR0d0aW9n?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjaF9BX1otWWRmSmxvdTVLeEp3LXk0MmpuaHJfUmhZQjZzNktCUGp1OXliRE5iaGk2enJ0b0V4clZMbkFmdXA5RnBrc3NFN21ldDA0bjUzZzVXdFVpcU1BSWZ2NlZsdkM4MlVV?oc=5",
       "title": "音声認識API「AmiVoice API」がカンバスの字幕制作ソフト「SSTG1Pro」と連携",
       "summary": "",
       "sourceName": "PR TIMES",
@@ -4624,7 +4717,7 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjaF9BX1otWWRmSmxvdTVLeEp3LXk0MmpuaHJfUmhZQjZzNktCUGp1OXliRE5iaGk2enJ0b0V4clZMbkFmdXA5RnBrc3NFN21ldDA0bjUzZzVXdFVpcU1BSWZ2NlZsdkM4MlVV?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtZm9ld1JiVW43LWswS1NyZFY2Szh5REhtU0o1THU4Mm52ZzdoT1RzbDdSTG1PTFQ3RnROY3JNYXFxdnZFdzlTQm1NdXFuVDNaUWoxLUtJSUJXOThtVjRrVFd6TTlpaUhNR0d0aW9n?oc=5",
       "title": "音声認識API「AmiVoice API」がカンバスの字幕制作ソフト「SSTG1Pro」と連携",
       "summary": "",
       "sourceName": "PR TIMES",
@@ -4905,6 +4998,18 @@
       "discoveryMethod": "google-news"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIdDJ2b2dLb3dyY1VoN1lpUHZvZ3pJeXBSbFdkazFZeTZpRjIxUjhvejk1LWd4REstQnNJQm5ZQzhrbzNRRmVtZ2xJS0plQ0xFS1pCSGhPT3RWUGdO?oc=5",
+      "title": "団長の抱負 | 第21回冬季デフリンピック競技大会 インスブルック2027 日本選手団",
+      "summary": "",
+      "sourceName": "全日本ろうあ連盟",
+      "sourceUrl": "https://www.jfd.or.jp",
+      "publishedAt": "2026-11-16T08:00:00.000Z",
+      "sourceType": "rss",
+      "category": "sports",
+      "sourceTier": "specialist",
+      "discoveryMethod": "google-news"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVQ1NtRVNWSHU1VzJzWGtrLXIzcGQwWU5zMzktdEFLWVcyQ1RwS0lYV0VjcjVPTExid2d2VUQyTVVacW9jQ0Z3TjY1TnhJZ0hiQkx0YW9nN1RndFRTUXVBdU5rSk5JeVE?oc=5",
       "title": "［皇室点描］「聴覚障害」に心寄せ続ける",
       "summary": "",
@@ -4925,18 +5030,6 @@
       "publishedAt": "2026-11-16T08:00:00.000Z",
       "sourceType": "rss",
       "category": "policy",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92WlUwdjZyZThTenRKTDNtX2RmRGpyVHBTZkRIYnNCRWJKVWtnaFZHNmxNX2JpdThRTzhFUUlSUVE4aWxHY0N2dlF1ZjJLMXktM1Bj?oc=5",
-      "title": "次世代スマート眼鏡「SABERA」公式パートナーに、2025年デフリンピック金メダリストの丸山香織選手が就任",
-      "summary": "",
-      "sourceName": "Jig.jp",
-      "sourceUrl": "https://www.jig.jp",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "sourceType": "rss",
-      "category": "sports",
       "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
@@ -4991,6 +5084,18 @@
       "discoveryMethod": "google-news"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92WlUwdjZyZThTenRKTDNtX2RmRGpyVHBTZkRIYnNCRWJKVWtnaFZHNmxNX2JpdThRTzhFUUlSUVE4aWxHY0N2dlF1ZjJLMXktM1Bj?oc=5",
+      "title": "次世代スマート眼鏡「SABERA」公式パートナーに、2025年デフリンピック金メダリストの丸山香織選手が就任",
+      "summary": "",
+      "sourceName": "Jig.jp",
+      "sourceUrl": "https://www.jig.jp",
+      "publishedAt": "2026-11-16T08:00:00.000Z",
+      "sourceType": "rss",
+      "category": "sports",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aenZ1RHlEVVYtUF9XMVdzR25ueGJUb1Bsdk9mY29aRWNhV3ZvbFRRbFd2S2dWY205R0Fhc2ZlOWJnUm41eUNvTC1B?oc=5",
       "title": "映画『デフリンピック・ストーリーズ』が照らすもの――20年の執念と、共生社会を耕す「土壌」の記録",
       "summary": "",
@@ -5000,18 +5105,6 @@
       "sourceType": "rss",
       "category": "sports",
       "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIdDJ2b2dLb3dyY1VoN1lpUHZvZ3pJeXBSbFdkazFZeTZpRjIxUjhvejk1LWd4REstQnNJQm5ZQzhrbzNRRmVtZ2xJS0plQ0xFS1pCSGhPT3RWUGdO?oc=5",
-      "title": "団長の抱負 | 第21回冬季デフリンピック競技大会 インスブルック2027 日本選手団",
-      "summary": "",
-      "sourceName": "全日本ろうあ連盟",
-      "sourceUrl": "https://www.jfd.or.jp",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "sourceType": "rss",
-      "category": "sports",
-      "sourceTier": "specialist",
       "discoveryMethod": "google-news"
     },
     {
@@ -5300,18 +5393,6 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RQkVUeUpHN01zbTF0bTdiQlZqREx2R0E5UkxQZ0pCTGVKWmNnNVV0M2VqODNRVW9QUWJoTjMwWXliTnJ0cEVNeVBqLTFyZnBmX3lmZmVqZF95R0Y2bDdPYg?oc=5",
-      "title": "“イヤホン難聴”に注意「なってしまうと治るのは難しい」国内では10代から40代の聴力が低下【専門医に聞く予防のポイント】",
-      "summary": "",
-      "sourceName": "TBS NEWS DIG",
-      "sourceUrl": "https://newsdig.tbs.co.jp",
-      "publishedAt": "2026-11-14T08:00:00.000Z",
-      "sourceType": "rss",
-      "category": "general",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9tNGptT1YyMjBtTGhpR0pjRDRkZEZpVjJOWjdoeHpRd3dSNUdYNkpDNmhZdXR5MFhFbUl2Q2M0RkpPaEJS?oc=5",
       "title": "デフリンピック・ストーリーズ : 作品情報・キャスト・あらすじ・動画",
       "summary": "",
@@ -5325,6 +5406,18 @@
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oeXk2Z0hwNnp4cC1RVm93amY4UVhITkRtdWEtcFVMa0lRMXVKeXJtU3BQQUlkdWpBbHJLSnhVenp0RHRhRHBLQk1kcHVYNWNIOF9NQmJOQQ?oc=5",
+      "title": "“イヤホン難聴”に注意「なってしまうと治るのは難しい」国内では10代から40代の聴力が低下【専門医に聞く予防のポイント】",
+      "summary": "",
+      "sourceName": "TBS NEWS DIG",
+      "sourceUrl": "https://newsdig.tbs.co.jp",
+      "publishedAt": "2026-11-14T08:00:00.000Z",
+      "sourceType": "rss",
+      "category": "general",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RQkVUeUpHN01zbTF0bTdiQlZqREx2R0E5UkxQZ0pCTGVKWmNnNVV0M2VqODNRVW9QUWJoTjMwWXliTnJ0cEVNeVBqLTFyZnBmX3lmZmVqZF95R0Y2bDdPYg?oc=5",
       "title": "“イヤホン難聴”に注意「なってしまうと治るのは難しい」国内では10代から40代の聴力が低下【専門医に聞く予防のポイント】",
       "summary": "",
       "sourceName": "TBS NEWS DIG",
@@ -8022,18 +8115,6 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43Y0RkdnpvUVYxeV9DV3pmcjBrQnR6cFBMT1RPVnFmVDFSenlKQ3VmYXZRblRobmFpQzBBWVZzQWkyajQySE9r?oc=5",
-      "title": "能代市で県聴力障害者福祉大会 聴覚障害や手話言語への理解拡大へ団結",
-      "summary": "",
-      "sourceName": "北羽新報社",
-      "sourceUrl": "https://www.hokuu.co.jp",
-      "publishedAt": "2026-11-04T08:00:00.000Z",
-      "sourceType": "rss",
-      "category": "local",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IZ1JpcjBjNzJHdy1kR1dwUTJDYWViMjlPTmszZng1OE1VUHZ2UHpud0Mxb3JsTVZYMUxBTGktcFY2WEtzOWJ0WXllVjdxUVhwaGVoaURTTnNVdDVuaDZj?oc=5",
       "title": "姫路駅前にて「ひめボラ市2026」が開催 盲ろう者サポートなど ボランティア活動の素晴らしさを実感",
       "summary": "",
@@ -8045,6 +8126,42 @@
       "region": "kinki",
       "prefecture": "兵庫県",
       "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XcDE5eVJFb1dveldrbEZNbFZwQk9CbTJId0Jyc3FKRXFpbkMyQ3hLSnZXVFlKSk5ZSUNIeWhRNmhWdU9kSThNMTZZcUdyNGZ2OW9aSXhENGNOR3ZyWi1PWjZIcENPWG8?oc=5",
+      "title": "第60回全国ろうあ者スポーツ大会 サッカー競技開催！",
+      "summary": "",
+      "sourceName": "JFA",
+      "sourceUrl": "https://www.jfa.jp",
+      "publishedAt": "2026-11-04T08:00:00.000Z",
+      "sourceType": "rss",
+      "category": "general",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSmlnMDBXa1lQeDlyMEt0R1BwQ3NoUjZVamZOOVkzM1pCRUd5T1llTlZ4VEJaN09GNHBvWXhvM2FFVnQzSW1PLVhfOGRueUpPWmVZdFhrZmRsZjJtNS1BX1k1WHhZN1poNUZGQWFUTHhDYkdHckZmUVViODFMUDB0QXhtaG4tM2s?oc=5",
+      "title": "「補聴器をつけても十分聞こえない」小学生が知った筆談の大切さ（2026年11月4日掲載）｜KRY NEWS NNN",
+      "summary": "",
+      "sourceName": "日テレNEWS NNN",
+      "sourceUrl": "https://news.ntv.co.jp",
+      "publishedAt": "2026-11-04T08:00:00.000Z",
+      "sourceType": "rss",
+      "category": "medical",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TZ2RjMURpMEp0ZzRDRXNPUV9PU29Oei04Unk0LVcxSmNhR0RWd0psNmhtWnZad01aX09zYWs3d1hVVEtXVjJBVWJsbm8zUUFpWnZCdEREal9uNVUxaVFVdEw1NVZTcVVVdXNtOQ?oc=5",
+      "title": "【ハンドボール】デフハンドボール男子日本代表を追ったドキュメンタリー映画『デフリンピック・ストーリーズ』公開のお知らせ",
+      "summary": "",
+      "sourceName": "PR TIMES",
+      "sourceUrl": "https://prtimes.com",
+      "publishedAt": "2026-11-04T08:00:00.000Z",
+      "sourceType": "rss",
+      "category": "sports",
+      "sourceTier": "broad",
       "discoveryMethod": "google-news"
     },
     {
@@ -8084,38 +8201,14 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XcDE5eVJFb1dveldrbEZNbFZwQk9CbTJId0Jyc3FKRXFpbkMyQ3hLSnZXVFlKSk5ZSUNIeWhRNmhWdU9kSThNMTZZcUdyNGZ2OW9aSXhENGNOR3ZyWi1PWjZIcENPWG8?oc=5",
-      "title": "第60回全国ろうあ者スポーツ大会 サッカー競技開催！",
+      "id": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43Y0RkdnpvUVYxeV9DV3pmcjBrQnR6cFBMT1RPVnFmVDFSenlKQ3VmYXZRblRobmFpQzBBWVZzQWkyajQySE9r?oc=5",
+      "title": "能代市で県聴力障害者福祉大会 聴覚障害や手話言語への理解拡大へ団結",
       "summary": "",
-      "sourceName": "JFA",
-      "sourceUrl": "https://www.jfa.jp",
+      "sourceName": "北羽新報社",
+      "sourceUrl": "https://www.hokuu.co.jp",
       "publishedAt": "2026-11-04T08:00:00.000Z",
       "sourceType": "rss",
-      "category": "general",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TZ2RjMURpMEp0ZzRDRXNPUV9PU29Oei04Unk0LVcxSmNhR0RWd0psNmhtWnZad01aX09zYWs3d1hVVEtXVjJBVWJsbm8zUUFpWnZCdEREal9uNVUxaVFVdEw1NVZTcVVVdXNtOQ?oc=5",
-      "title": "【ハンドボール】デフハンドボール男子日本代表を追ったドキュメンタリー映画『デフリンピック・ストーリーズ』公開のお知らせ",
-      "summary": "",
-      "sourceName": "PR TIMES",
-      "sourceUrl": "https://prtimes.com",
-      "publishedAt": "2026-11-04T08:00:00.000Z",
-      "sourceType": "rss",
-      "category": "sports",
-      "sourceTier": "broad",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSmlnMDBXa1lQeDlyMEt0R1BwQ3NoUjZVamZOOVkzM1pCRUd5T1llTlZ4VEJaN09GNHBvWXhvM2FFVnQzSW1PLVhfOGRueUpPWmVZdFhrZmRsZjJtNS1BX1k1WHhZN1poNUZGQWFUTHhDYkdHckZmUVViODFMUDB0QXhtaG4tM2s?oc=5",
-      "title": "「補聴器をつけても十分聞こえない」小学生が知った筆談の大切さ（2026年11月4日掲載）｜KRY NEWS NNN",
-      "summary": "",
-      "sourceName": "日テレNEWS NNN",
-      "sourceUrl": "https://news.ntv.co.jp",
-      "publishedAt": "2026-11-04T08:00:00.000Z",
-      "sourceType": "rss",
-      "category": "medical",
+      "category": "local",
       "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
@@ -8971,6 +9064,18 @@
       "discoveryMethod": "google-news"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94UExBTDZmSS1FSDVLY2plYmtRcTdXOTVqVnJLZEhRVTBrbG9WS0w5TzBQMU5pdFNwaC1kNmJvYmEyZFVPQ3d2dFFrdzhPWTlLUHowTk5wOEk?oc=5",
+      "title": "聴覚障害への理解を深めて 県聴覚障害者センター設立20周年記念行事 当事者や家族、支援者らが交流",
+      "summary": "",
+      "sourceName": "山陽新聞",
+      "sourceUrl": "https://www.sanyonews.jp",
+      "publishedAt": "2026-11-01T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "policy",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13aW5jbm1DSWo0MXZqdEx1MzlXNEFwRGMybGJWMG96Vml6ckVLT0hOZnZHWXhsTnZoNC1GU3QwUlVmVEJzNVN6cGppNHkzVzJ5aEE?oc=5",
       "title": "聴覚障害への理解を深めて 県聴覚障害者センター設立20周年記念行事 当事者や家族、支援者らが交流",
       "summary": "",
@@ -8996,18 +9101,6 @@
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxb0NJcDRncXRucm83RzdDS0p6WVoxOGp4OHptMG05amVBRnRKcmJFZTQzSDJfTXRGaXZudTN1NFJnaUhCYUMxT1Q5UHZOWVlRY281c3JKa3RFZw?oc=5",
-      "title": "聴覚障害への理解を深めて 県聴覚障害者センター設立20周年記念行事 当事者や家族、支援者らが交流",
-      "summary": "",
-      "sourceName": "山陽新聞",
-      "sourceUrl": "https://www.sanyonews.jp",
-      "publishedAt": "2026-11-01T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "policy",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94UExBTDZmSS1FSDVLY2plYmtRcTdXOTVqVnJLZEhRVTBrbG9WS0w5TzBQMU5pdFNwaC1kNmJvYmEyZFVPQ3d2dFFrdzhPWTlLUHowTk5wOEk?oc=5",
       "title": "聴覚障害への理解を深めて 県聴覚障害者センター設立20周年記念行事 当事者や家族、支援者らが交流",
       "summary": "",
       "sourceName": "山陽新聞",
@@ -9795,18 +9888,6 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QZjZSc3N3S2lFWWw3SWdtek5RbnI2bzJvLUpLV0Z1X1gyS3M1VEloRTE2aWpJWTZaakw4OFhGOE5nLXdyOU5ibTlBVUhVZjNHYXEwUEkyRXA3Z29RUC1yVmJFcmdwZjhQU1Q0ZkpuQWx6RnRz?oc=5",
-      "title": "誰もが活躍できる職場へ。聴覚障がいのある従業員との対話で進めるDE&I",
-      "summary": "",
-      "sourceName": "河北新報オンライン",
-      "sourceUrl": "https://kahoku.news",
-      "publishedAt": "2026-10-29T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "general",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbkNvMUxxZmpnc1pPNXRjY0lrQnhZcXRuMVlyNndmLXZIQmdpNG5TSklwLV9fQzRQa1ZPSzJoUXI3dDdWTTdIcVlONnZMQW5JbjVwSzBsZTRhUDRUcExyX0hDRDJxWFZBLVM0Z2RqQ3RJS1ZOWXQwRHJhU0JsZGxBb2IxQWZhQQ?oc=5",
       "title": "デフ陸上日本代表 佐々木琢磨選手（五戸町出身）国際大会2冠を報告 青森・五戸町",
       "summary": "",
@@ -9855,6 +9936,18 @@
       "discoveryMethod": "google-news"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QS2tUTXBucjRNQ2hHaVpHZlVwTzZIeGdlYVVjS2c3ZnJLclgzN2c4M2JHVlRQMkh1ck5ueS1aWTFfbGxscldHQ0lhWmdMMzlIMHJrM2NseGNkMmR2M2c?oc=5",
+      "title": "アイシンで個人情報が漏えいか 音声認識アプリ対応サイト",
+      "summary": "",
+      "sourceName": "沖縄タイムス社",
+      "sourceUrl": "https://www.okinawatimes.co.jp",
+      "publishedAt": "2026-10-29T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "technology",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tMndmQlJKQ1VZXzF6a1B0NjN3RHVGb2JSbDJpalNIY1R4QXJXWnc4YnEtZzk2Vjl0b3JSQTVWeWhZRU1lTVlRaTBNOU5LQXZITDFGZFJxdXJnUi15MEFOTHJfY0s3RXpDNFdWd3Q5ajhnZHlO?oc=5",
       "title": "アイシン、音声認識アプリの顧客対応サイトで約1900人分の個人情報漏えいか 委託先に不正アクセス",
       "summary": "",
@@ -9863,6 +9956,18 @@
       "publishedAt": "2026-10-29T07:00:00.000Z",
       "sourceType": "rss",
       "category": "technology",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QZjZSc3N3S2lFWWw3SWdtek5RbnI2bzJvLUpLV0Z1X1gyS3M1VEloRTE2aWpJWTZaakw4OFhGOE5nLXdyOU5ibTlBVUhVZjNHYXEwUEkyRXA3Z29RUC1yVmJFcmdwZjhQU1Q0ZkpuQWx6RnRz?oc=5",
+      "title": "誰もが活躍できる職場へ。聴覚障がいのある従業員との対話で進めるDE&I",
+      "summary": "",
+      "sourceName": "河北新報オンライン",
+      "sourceUrl": "https://kahoku.news",
+      "publishedAt": "2026-10-29T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "general",
       "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
@@ -9901,18 +10006,6 @@
       "publishedAt": "2026-10-29T07:00:00.000Z",
       "sourceType": "rss",
       "category": "general",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QS2tUTXBucjRNQ2hHaVpHZlVwTzZIeGdlYVVjS2c3ZnJLclgzN2c4M2JHVlRQMkh1ck5ueS1aWTFfbGxscldHQ0lhWmdMMzlIMHJrM2NseGNkMmR2M2c?oc=5",
-      "title": "アイシンで個人情報が漏えいか 音声認識アプリ対応サイト",
-      "summary": "",
-      "sourceName": "沖縄タイムス社",
-      "sourceUrl": "https://www.okinawatimes.co.jp",
-      "publishedAt": "2026-10-29T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "technology",
       "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
@@ -10768,18 +10861,6 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXRTJocXdpZVBobGFKeDI3c2luTlJmOVBpSmdGckpqdV90V3k2VXMyYk1rcmpMVUFnSmx2TjZfSXF2RzJRc3BXeVFyTkZIdG5oOW9KNlFoMkIxQW9RVkdDNzVuNA?oc=5",
-      "title": "難聴の当事者として経験したことを伝え、幸せにつながる天気予報を届けたい 気象予報士・舩橋沙貴さん",
-      "summary": "",
-      "sourceName": "朝日新聞",
-      "sourceUrl": "https://www.asahi.com",
-      "publishedAt": "2026-10-27T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "general",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uQWl2bFRUVlZSTEdMOFA1dVZmWjF3Wm5UWmYwbF9nZFNhaU93a0hQLUZPUC1pSERYbE9CbHJUdFVDOGg0LTg0SjFuS0xtaGFCdGY4bUZVci11bEo3V051THB2WWFUUnQy?oc=5",
       "title": "プレスリリース：オーティコン補聴器、「シニア世代の聞こえと生活・コミュニケーション」に関する調査を実施、シニアの約半数に「聞こえの変化」。働くシニアの3人に1人は仕事や働き方を変更（PR TIMES）",
       "summary": "",
@@ -10788,6 +10869,18 @@
       "publishedAt": "2026-10-27T07:00:00.000Z",
       "sourceType": "rss",
       "category": "medical",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXRTJocXdpZVBobGFKeDI3c2luTlJmOVBpSmdGckpqdV90V3k2VXMyYk1rcmpMVUFnSmx2TjZfSXF2RzJRc3BXeVFyTkZIdG5oOW9KNlFoMkIxQW9RVkdDNzVuNA?oc=5",
+      "title": "難聴の当事者として経験したことを伝え、幸せにつながる天気予報を届けたい 気象予報士・舩橋沙貴さん",
+      "summary": "",
+      "sourceName": "朝日新聞",
+      "sourceUrl": "https://www.asahi.com",
+      "publishedAt": "2026-10-27T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "general",
       "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
@@ -11087,20 +11180,6 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RaF9lVFF5VkNpY0JDWDgydktBbHVvdF9YNHM4NFZaY08xUDNyb3ZlbXNVaElQZnBXZ3Q0bktoMVlGOWhuNk04enVyUmtZWnRlQzdEVkVIRQ?oc=5",
-      "title": "デフリンピック銀メダル獲得選手・監督が都内各校へ 東京都立大学×ケイアイスター不動産 「デフスポーツスクールキャラバン」全5回を開催！",
-      "summary": "ニュース :: デフリンピック銀メダル獲得選手・監督が都内各校へ 東京都立大学×ケイアイスター不動産 「デフスポーツスクールキャラバン」全5回を開催！ 東京都立大学",
-      "sourceName": "東京都立大学",
-      "sourceUrl": "https://www.tmu.ac.jp",
-      "publishedAt": "2026-10-26T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "sports",
-      "region": "kanto",
-      "prefecture": "東京都",
-      "sourceTier": "official",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kUVR2RFBxcktPV2ZZX3hwcWMydkVjUWxBQTVYcl8wWkF1dGxZZ2tnTlZhZml0ZzYteWFIcWo2ZjN0TjVVazY1TlFQTHJtYUpJTGVHT1NHYTJmS19pVkpqSzRHVlVXMDA0Ty1UZVE0anBWUQ?oc=5",
       "title": "音のない世界で空が光ってきのこ雲が見えた…先天的な聴覚障害、原爆とは理解できず徐々に薄暗くなる異様さ",
       "summary": "",
@@ -11162,6 +11241,20 @@
       "region": "chugoku_shikoku",
       "prefecture": "山口県",
       "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RaF9lVFF5VkNpY0JDWDgydktBbHVvdF9YNHM4NFZaY08xUDNyb3ZlbXNVaElQZnBXZ3Q0bktoMVlGOWhuNk04enVyUmtZWnRlQzdEVkVIRQ?oc=5",
+      "title": "デフリンピック銀メダル獲得選手・監督が都内各校へ 東京都立大学×ケイアイスター不動産 「デフスポーツスクールキャラバン」全5回を開催！",
+      "summary": "ニュース :: デフリンピック銀メダル獲得選手・監督が都内各校へ 東京都立大学×ケイアイスター不動産 「デフスポーツスクールキャラバン」全5回を開催！ 東京都立大学",
+      "sourceName": "東京都立大学",
+      "sourceUrl": "https://www.tmu.ac.jp",
+      "publishedAt": "2026-10-26T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "sports",
+      "region": "kanto",
+      "prefecture": "東京都",
+      "sourceTier": "official",
       "discoveryMethod": "google-news"
     },
     {
@@ -11522,18 +11615,6 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdUQ5ZDJZTzNLZ3J6U0djd2t6VXlwNzhzb2plSkRuZXVJZzQzVkZLVUFOdTI4b3llTGU0NjlnOWR1UTNFblkwYjA4Mi1UMjdISjh1aXhKYUFxLVRycVVOODllNkdUd1NVU0h3Rm1QeEpmRS1iQTNhenhtQ2VGR0hxTi15dW9VYWs?oc=5",
-      "title": "手話いいね！in幸手",
-      "summary": "",
-      "sourceName": "幸手市",
-      "sourceUrl": "https://www.city.satte.lg.jp",
-      "publishedAt": "2026-10-23T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "general",
-      "sourceTier": "official",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTdFNyWS1XdlplNDlQODB1VjZmY1V4SEZvWVZpZXJCbzdaaHhDeThud2NJWmRPUHFkUmRoSEJacWF0QlF6OW92RXB0SV9PMHgxdEQxQ2Jwa0txMkRNLTRNRENFME15SFY3WV9uVk0tY0ljX2tGY18ydnZKUU1OeGM?oc=5",
       "title": "ほくりくアイドル部と手話を学ぼう！「みんなで話そう♪手話ステージ」11月8日開催",
       "summary": "",
@@ -11569,6 +11650,18 @@
       "sourceType": "rss",
       "category": "event",
       "sourceTier": "broad",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdUQ5ZDJZTzNLZ3J6U0djd2t6VXlwNzhzb2plSkRuZXVJZzQzVkZLVUFOdTI4b3llTGU0NjlnOWR1UTNFblkwYjA4Mi1UMjdISjh1aXhKYUFxLVRycVVOODllNkdUd1NVU0h3Rm1QeEpmRS1iQTNhenhtQ2VGR0hxTi15dW9VYWs?oc=5",
+      "title": "手話いいね！in幸手",
+      "summary": "",
+      "sourceName": "幸手市",
+      "sourceUrl": "https://www.city.satte.lg.jp",
+      "publishedAt": "2026-10-23T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "general",
+      "sourceTier": "official",
       "discoveryMethod": "google-news"
     },
     {
@@ -11826,6 +11919,18 @@
       "discoveryMethod": "google-news"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OcE1kRTlTUHZ6QVZwZ1dVTEpDeWFsTTdaN2Zrdkk2M0lieC1DX1dYTElZYzZ1T253cF9wY1d5OHJOVHQ4YTBRcGhsNWdyX0xYaFUtN2I2YkdpWnBrVjJ4NE0wajdNaWZ3eGNMV0cxREVjeXhHdUE?oc=5",
+      "title": "補聴器使用で難聴者の全死亡リスク9％低下",
+      "summary": "",
+      "sourceName": "Medical Tribune",
+      "sourceUrl": "https://medical-tribune.co.jp",
+      "publishedAt": "2026-10-22T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "medical",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oUVU4S2NZUjRxb2RfLVdvVzYwZVBjdHFrQkpqVVhxWnlvTGYwYm41M0Y3RDFkcGdUb1o2dC1uR1NqWHRXRlpYUmladVZtazZCcEtKdVJqdW0?oc=5",
       "title": "京都市右京区の全国手話センターでろう者らによる映像作品募る 新たに「コーダ」も対象に",
       "summary": "",
@@ -11836,18 +11941,6 @@
       "category": "local",
       "region": "kinki",
       "prefecture": "京都府",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OcE1kRTlTUHZ6QVZwZ1dVTEpDeWFsTTdaN2Zrdkk2M0lieC1DX1dYTElZYzZ1T253cF9wY1d5OHJOVHQ4YTBRcGhsNWdyX0xYaFUtN2I2YkdpWnBrVjJ4NE0wajdNaWZ3eGNMV0cxREVjeXhHdUE?oc=5",
-      "title": "補聴器使用で難聴者の全死亡リスク9％低下",
-      "summary": "",
-      "sourceName": "Medical Tribune",
-      "sourceUrl": "https://medical-tribune.co.jp",
-      "publishedAt": "2026-10-22T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "medical",
       "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
@@ -12262,25 +12355,11 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SeWQ4eDF3cTRLcVNyYXVocEcxblQxQ0U0VUxkR2NDMW1FU1B1YVpHOFRfZHpSRDNJQV9TS2tNTXplemx1d0JaVVZrNHZHZGtuZUswNEowVHlZa2VCb3d4em44NlJrRVZNSFE?oc=5",
-      "title": "【2026年】神奈川県の難聴外来 おすすめしたい6医院",
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92Ym8xdnA3NjR5amFWUE5YSXQ4SXZ5b21aeHU3SGFQYkE4WWZRSWNzUW1ONS02dVZHNkhwamdUd0JzWmN3Ym5MNGw3LVYwQ2MwN3VyYmYwTU5GUQ?oc=5",
+      "title": "逗子で初の試み「手話カフェ」 手話奉仕員初心者と手話体験",
       "summary": "",
-      "sourceName": "メディカルドック",
-      "sourceUrl": "https://medicaldoc.jp",
-      "publishedAt": "2026-10-20T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "local",
-      "region": "kanto",
-      "prefecture": "神奈川県",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOXk2VXFiLWJJYm5hSXJWcVcxUWZiNTRaZDExeXhmUzZhc0xrSHdLTGgyUlVhS2JUYThUcTZoZm1CS0t6MmFkTFA3Mm1sb3ZSQUc2WHFhaF9qaElMcnZpekFzMTZnZGljcll1ekdROS1FSVc3YVZaRkllVlNDUGI1cTdkRUdBdU1nRDJ3cWYtTHQ4QQ?oc=5",
-      "title": "【取材ノートの余白】これは奇跡だけど、彼女の日常。難聴のJKが語ったこと",
-      "summary": "",
-      "sourceName": "公明新聞電子版プラス",
-      "sourceUrl": "https://digital.komei-shimbun.jp",
+      "sourceName": "逗子葉山経済新聞",
+      "sourceUrl": "https://zushi-hayama.keizai.biz",
       "publishedAt": "2026-10-20T07:00:00.000Z",
       "sourceType": "rss",
       "category": "general",
@@ -12300,14 +12379,28 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92Ym8xdnA3NjR5amFWUE5YSXQ4SXZ5b21aeHU3SGFQYkE4WWZRSWNzUW1ONS02dVZHNkhwamdUd0JzWmN3Ym5MNGw3LVYwQ2MwN3VyYmYwTU5GUQ?oc=5",
-      "title": "逗子で初の試み「手話カフェ」 手話奉仕員初心者と手話体験",
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOXk2VXFiLWJJYm5hSXJWcVcxUWZiNTRaZDExeXhmUzZhc0xrSHdLTGgyUlVhS2JUYThUcTZoZm1CS0t6MmFkTFA3Mm1sb3ZSQUc2WHFhaF9qaElMcnZpekFzMTZnZGljcll1ekdROS1FSVc3YVZaRkllVlNDUGI1cTdkRUdBdU1nRDJ3cWYtTHQ4QQ?oc=5",
+      "title": "【取材ノートの余白】これは奇跡だけど、彼女の日常。難聴のJKが語ったこと",
       "summary": "",
-      "sourceName": "逗子葉山経済新聞",
-      "sourceUrl": "https://zushi-hayama.keizai.biz",
+      "sourceName": "公明新聞電子版プラス",
+      "sourceUrl": "https://digital.komei-shimbun.jp",
       "publishedAt": "2026-10-20T07:00:00.000Z",
       "sourceType": "rss",
       "category": "general",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SeWQ4eDF3cTRLcVNyYXVocEcxblQxQ0U0VUxkR2NDMW1FU1B1YVpHOFRfZHpSRDNJQV9TS2tNTXplemx1d0JaVVZrNHZHZGtuZUswNEowVHlZa2VCb3d4em44NlJrRVZNSFE?oc=5",
+      "title": "【2026年】神奈川県の難聴外来 おすすめしたい6医院",
+      "summary": "",
+      "sourceName": "メディカルドック",
+      "sourceUrl": "https://medicaldoc.jp",
+      "publishedAt": "2026-10-20T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "local",
+      "region": "kanto",
+      "prefecture": "神奈川県",
       "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
@@ -14216,6 +14309,20 @@
       "discoveryMethod": "google-news"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRS3NPZHdFSGlvM3JsTDJlNFlEd1czQ29kQm12cGpYS1VvbHRkZU8zaVJoNERZd0xXeFUtWTJUNlRYWTlUcjR2SGdqLWVCVkRGaHBoWlh4Qm5JckQ5cGo1YVFOOHl4ajJoYk5mZ1IzS2I5ekotRGNMTWIwUFc?oc=5",
+      "title": "前橋市手話言語条例が施行から10周年を迎えました",
+      "summary": "前橋市手話言語条例が施行から10周年を迎えました 前橋市",
+      "sourceName": "前橋市",
+      "sourceUrl": "https://www.city.maebashi.gunma.jp",
+      "publishedAt": "2026-10-13T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "policy",
+      "region": "kanto",
+      "prefecture": "群馬県",
+      "sourceTier": "official",
+      "discoveryMethod": "google-news"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aQ3dIaUVlNU1nVjlJTC0zUjlCcUpoYTZqNVBGVGtPS3B6YVJzZ2J1bzZXMmlpbkVzYlNjX0VVdkJtd1hoeXBzZDM1eENjWTJlUVNnUEs0VVJ5NjhYeVVJUGFOYlI3dGwxeEE?oc=5",
       "title": "障がい者雇用は「雇用した後」が本番。聴覚障がいのある人と企業が「雇用の質」を考えるイベント「DEFCON」を初開催",
       "summary": "",
@@ -14254,20 +14361,6 @@
         "pageUrl": "https://d4p.world/38620/"
       },
       "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRS3NPZHdFSGlvM3JsTDJlNFlEd1czQ29kQm12cGpYS1VvbHRkZU8zaVJoNERZd0xXeFUtWTJUNlRYWTlUcjR2SGdqLWVCVkRGaHBoWlh4Qm5JckQ5cGo1YVFOOHl4ajJoYk5mZ1IzS2I5ekotRGNMTWIwUFc?oc=5",
-      "title": "前橋市手話言語条例が施行から10周年を迎えました",
-      "summary": "前橋市手話言語条例が施行から10周年を迎えました 前橋市",
-      "sourceName": "前橋市",
-      "sourceUrl": "https://www.city.maebashi.gunma.jp",
-      "publishedAt": "2026-10-13T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "policy",
-      "region": "kanto",
-      "prefecture": "群馬県",
-      "sourceTier": "official",
       "discoveryMethod": "google-news"
     },
     {
@@ -14927,18 +15020,6 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdkc5VEFidkpsbXJVdlpRR0NDSk1HSXY1NHd5WEFPNXMzcmlHYXppa1FnZmlIb05uZ2otaW5fendNUW5CeS01T2l6WWh2M09ac2tMVTF0eWlKS1NMR3M2aTNERkN6OExLSWJGX1Z4OThYcUFNVFpjX1lIZGF0dDhNS01tRnQ5M1U?oc=5",
-      "title": "【解説】悪化すると治療法なし「イヤホン難聴」スマホの普及やテレワークで増加傾向 注意のサインや対策は？",
-      "summary": "",
-      "sourceName": "日テレNEWS NNN",
-      "sourceUrl": "https://news.ntv.co.jp",
-      "publishedAt": "2026-10-08T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "medical",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1veUxMdzJCUExfZGd0bEd2T09BeEwwclN3YW55VTR4VjhqTDRjM0hROGk2Y1c4NDJYTHhiVEllZnc5M1p2UzRLanlLOEY0M2JjLVJOUlVJQkI2VzZscEZoSS1meFdTUzZnNUE?oc=5",
       "title": "法定雇用率引き上げで高まる難聴者支援ニーズを背景に、聴覚研究所の「TeamLog」と音声認識API「AmiVoice API」が技術連携を開始 | 株式会社アドバンスト・メディアのプレスリリース",
       "summary": "",
@@ -14948,6 +15029,18 @@
       "sourceType": "rss",
       "category": "technology",
       "sourceTier": "broad",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdkc5VEFidkpsbXJVdlpRR0NDSk1HSXY1NHd5WEFPNXMzcmlHYXppa1FnZmlIb05uZ2otaW5fendNUW5CeS01T2l6WWh2M09ac2tMVTF0eWlKS1NMR3M2aTNERkN6OExLSWJGX1Z4OThYcUFNVFpjX1lIZGF0dDhNS01tRnQ5M1U?oc=5",
+      "title": "【解説】悪化すると治療法なし「イヤホン難聴」スマホの普及やテレワークで増加傾向 注意のサインや対策は？",
+      "summary": "",
+      "sourceName": "日テレNEWS NNN",
+      "sourceUrl": "https://news.ntv.co.jp",
+      "publishedAt": "2026-10-08T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "medical",
+      "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
     {
@@ -19316,20 +19409,6 @@
       "discoveryMethod": "direct-feed"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XQU5OZWlzYXIyMGxiNGdyX2tuSG1pekk0aHA2REZmbHpkMVp0RG9UREs3ZUdXcC1ucXE0RUdYRWJxbnJOd3NSZlZOV3pMVGtuSjFxNUVKTzhCN3hjN0JYLUFOVnQ3Mnc?oc=5",
-      "title": "手話学び、通じ合う喜び 「国際デー」に聴覚障害者らと交流 [香川県]",
-      "summary": "",
-      "sourceName": "朝日新聞",
-      "sourceUrl": "https://www.asahi.com",
-      "publishedAt": "2026-09-24T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "local",
-      "region": "chugoku_shikoku",
-      "prefecture": "香川県",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBncnZ4a2p2V2FEeUdTQWMxTDZuRmlBQ1dpSVoxR0xNMWN1RUxueWxkU3FYVk9iNjhCTjJ0RmtvQmFXckhYNEMyampsa3Fzdm4wR2xCRlVVbGVTQUxJSHFrZFhaRkxpODA?oc=5",
       "title": "東京都北区で「手話の日まつり」 ろう者の歯科医師が講演 [東京都]",
       "summary": "",
@@ -19354,18 +19433,6 @@
       "category": "local",
       "region": "kanto",
       "prefecture": "群馬県",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNWThoZHdxdTZKOUNGcktVU00zaFJTNXN1YzMwQXVJUVBvZnlIRXJrYWw0c1hhVl9WNnVOTjdfQ09Ib3FBTGo4aFV2aW5uVW5hMmh0M1pIRms4T3hnY2JZNDVaOUZSTHg2TWZMRjhiTDRZZTJBYWpGZkVSbG13UkxFLVloRjZSbS12MnhtNHFNZDZSRldsdVNjLUo0ZTZHV2I2ek5GR2Fnd3dpSVhjRTAxSUQwbXNIdnRzekpUanNQZ0xQclNZa2hxRW8wUGNTNm5pZnlTNWJ3ZUJLRlBhcmN1WDQyamNSWjR5WHJMSkZCc3dXeFJxOXB5NVVmX0RmeEFsVGtMLVowYkR1NkRNYTBmc3JHams1bC1wWU1uZDQtRDItZV9XeVh0RUplZjlycU1mRVZoQ2dWd25GNWNPaEZDeGliZWJWSjl3T25IaFd1SlZWMjhNeEF6LXdFb29FZm91M0JpZVRRbWNGZThqejlYQzUzVnRGQnhQc1ZwRG13?oc=5",
-      "title": "難聴児と歩む 早期支援の現場から＝下 「0歳から手話」親子に笑顔",
-      "summary": "",
-      "sourceName": "公明党",
-      "sourceUrl": "https://www.komei.or.jp",
-      "publishedAt": "2026-09-24T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "policy",
       "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
@@ -19429,6 +19496,32 @@
       "sourceType": "rss",
       "category": "sports",
       "sourceTier": "broad",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XQU5OZWlzYXIyMGxiNGdyX2tuSG1pekk0aHA2REZmbHpkMVp0RG9UREs3ZUdXcC1ucXE0RUdYRWJxbnJOd3NSZlZOV3pMVGtuSjFxNUVKTzhCN3hjN0JYLUFOVnQ3Mnc?oc=5",
+      "title": "手話学び、通じ合う喜び 「国際デー」に聴覚障害者らと交流 [香川県]",
+      "summary": "",
+      "sourceName": "朝日新聞",
+      "sourceUrl": "https://www.asahi.com",
+      "publishedAt": "2026-09-24T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "local",
+      "region": "chugoku_shikoku",
+      "prefecture": "香川県",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNWThoZHdxdTZKOUNGcktVU00zaFJTNXN1YzMwQXVJUVBvZnlIRXJrYWw0c1hhVl9WNnVOTjdfQ09Ib3FBTGo4aFV2aW5uVW5hMmh0M1pIRms4T3hnY2JZNDVaOUZSTHg2TWZMRjhiTDRZZTJBYWpGZkVSbG13UkxFLVloRjZSbS12MnhtNHFNZDZSRldsdVNjLUo0ZTZHV2I2ek5GR2Fnd3dpSVhjRTAxSUQwbXNIdnRzekpUanNQZ0xQclNZa2hxRW8wUGNTNm5pZnlTNWJ3ZUJLRlBhcmN1WDQyamNSWjR5WHJMSkZCc3dXeFJxOXB5NVVmX0RmeEFsVGtMLVowYkR1NkRNYTBmc3JHams1bC1wWU1uZDQtRDItZV9XeVh0RUplZjlycU1mRVZoQ2dWd25GNWNPaEZDeGliZWJWSjl3T25IaFd1SlZWMjhNeEF6LXdFb29FZm91M0JpZVRRbWNGZThqejlYQzUzVnRGQnhQc1ZwRG13?oc=5",
+      "title": "難聴児と歩む 早期支援の現場から＝下 「0歳から手話」親子に笑顔",
+      "summary": "",
+      "sourceName": "公明党",
+      "sourceUrl": "https://www.komei.or.jp",
+      "publishedAt": "2026-09-24T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "policy",
+      "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
     {
@@ -22375,6 +22468,18 @@
       "discoveryMethod": "google-news"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5NFJkTC1Hc3BJNXR2R2w5dUo5VVJhTjRpZ3lteGhmOGI2MjVCaXptSlRObVlhTFdXNnp5S0ZNazJ1YUx6QVhfZVUwOFBwZWtpTHZ6MUpNdndodkxUbVlocmo0dGFhRkFF?oc=5",
+      "title": "高槻市手話施策について",
+      "summary": "",
+      "sourceName": "高槻市ホームページ",
+      "sourceUrl": "https://www.city.takatsuki.osaka.jp",
+      "publishedAt": "2026-09-17T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "local",
+      "sourceTier": "official",
+      "discoveryMethod": "google-news"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VZlhPY3VWTFNUVHRtZXFwWlR0dE03c1dqQ1g1YmdTcmRwd2RaNkJlTFVmeDdNcFJwSnl2WmdPSXlSUkdoQlY2ZU1pLVZ0Rmd4SVJvbQ?oc=5",
       "title": "舞台手話通訳で臨場感楽しんで 豊橋市で9月22・23日、演劇上演",
       "summary": "",
@@ -22408,18 +22513,6 @@
       "sourceType": "rss",
       "category": "medical",
       "sourceTier": "broad",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5NFJkTC1Hc3BJNXR2R2w5dUo5VVJhTjRpZ3lteGhmOGI2MjVCaXptSlRObVlhTFdXNnp5S0ZNazJ1YUx6QVhfZVUwOFBwZWtpTHZ6MUpNdndodkxUbVlocmo0dGFhRkFF?oc=5",
-      "title": "高槻市手話施策について",
-      "summary": "",
-      "sourceName": "高槻市ホームページ",
-      "sourceUrl": "https://www.city.takatsuki.osaka.jp",
-      "publishedAt": "2026-09-17T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "local",
-      "sourceTier": "official",
       "discoveryMethod": "google-news"
     },
     {
@@ -24214,6 +24307,20 @@
       "discoveryMethod": "google-news"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83dXBRWkhhUE50Ukh3bTU3RWR4aGtrTUNzRkxfVUZDLUlFX2VnX2treUd6NFVZVU5iYWs0bWc2bEJOd3h4RDExdDRhRDNaSURBOVVGUHFjNkYxbFZDMnRaY0F3Wlo?oc=5",
+      "title": "手話に特化の条例制定へ 意思疎通手段確保、松本市が本年度2条例 災害時や緊急時に備え",
+      "summary": "",
+      "sourceName": "市民タイムス",
+      "sourceUrl": "https://www.shimintimes.co.jp",
+      "publishedAt": "2026-09-11T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "safety",
+      "region": "chubu",
+      "prefecture": "長野県",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnaE96TmZTbkItYmtpWUlrUUZ4M0d2R0N2MGZUaTlOY1lWLXNzdWdnQ0xuRHR4R0QxRy10bGVOOTBOc0RiMkI5b0FJMkRuckk?oc=5",
       "title": "【令和8年熊本地震】メガネや補聴器でお困りの方へ、熊本県内4箇所で無償支援を実施",
       "summary": "",
@@ -24236,20 +24343,6 @@
       "publishedAt": "2026-09-11T07:00:00.000Z",
       "sourceType": "rss",
       "category": "accessibility",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83dXBRWkhhUE50Ukh3bTU3RWR4aGtrTUNzRkxfVUZDLUlFX2VnX2treUd6NFVZVU5iYWs0bWc2bEJOd3h4RDExdDRhRDNaSURBOVVGUHFjNkYxbFZDMnRaY0F3Wlo?oc=5",
-      "title": "手話に特化の条例制定へ 意思疎通手段確保、松本市が本年度2条例 災害時や緊急時に備え",
-      "summary": "",
-      "sourceName": "市民タイムス",
-      "sourceUrl": "https://www.shimintimes.co.jp",
-      "publishedAt": "2026-09-11T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "safety",
-      "region": "chubu",
-      "prefecture": "長野県",
       "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
@@ -25117,6 +25210,18 @@
       }
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12YlJHMVFfbVhOSUx0Si1hWTJhaDdCcmQ5WW5IRHQxbGRLQkV2SUVhZkFpc1psNy05eEZ2cVlhOXExN05uU2hJY1VveF9haXFHUG1MWVhmMEFhSWQ1OE03cEJ2YmVMQQ?oc=5",
+      "title": "手話が聞こえる、会話が見える。形と音をつなぐ未来のグローブ 「未来をつくるラボ」実証実験",
+      "summary": "",
+      "sourceName": "日本科学未来館",
+      "sourceUrl": "https://www.miraikan.jst.go.jp",
+      "publishedAt": "2026-09-09T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "general",
+      "sourceTier": "official",
+      "discoveryMethod": "google-news"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yb3lsWTZjQ1RycDF2VWhPdVUxTjU2N1B0aTNKdVZOalNnZ0FGSnF6MzNaSVhvN0U4c0tKajJXNkFmcHpwU0JpbFdnR2J1SXFvQ1BuRmdNSm0tWmREVlRn?oc=5",
       "title": "【前橋市】手話言語条例10周年、9月9日の市議会総括質問でで手話デビューします。",
       "summary": "",
@@ -25127,18 +25232,6 @@
       "category": "policy",
       "region": "kanto",
       "prefecture": "群馬県",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1ZzRmeGFqaUhvcXdNSXVLOWY2UEM3QmtScFZpbUpaay1UYXpaaDF3Mlg1Vy1OY2dnYWJ1eWJoejhwODhzWVF0SlY0RlhSdl9HWjFRakVVSjlPSlY4?oc=5",
-      "title": "0歳息子に重度難聴の診断「ママと呼んでもらえないかも」◆心を置き去りにしてケアに奔走した30代の母",
-      "summary": "",
-      "sourceName": "時事ドットコム",
-      "sourceUrl": "https://www.jiji.com",
-      "publishedAt": "2026-09-09T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "medical",
       "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
@@ -25155,15 +25248,15 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12YlJHMVFfbVhOSUx0Si1hWTJhaDdCcmQ5WW5IRHQxbGRLQkV2SUVhZkFpc1psNy05eEZ2cVlhOXExN05uU2hJY1VveF9haXFHUG1MWVhmMEFhSWQ1OE03cEJ2YmVMQQ?oc=5",
-      "title": "手話が聞こえる、会話が見える。形と音をつなぐ未来のグローブ 「未来をつくるラボ」実証実験",
+      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1ZzRmeGFqaUhvcXdNSXVLOWY2UEM3QmtScFZpbUpaay1UYXpaaDF3Mlg1Vy1OY2dnYWJ1eWJoejhwODhzWVF0SlY0RlhSdl9HWjFRakVVSjlPSlY4?oc=5",
+      "title": "0歳息子に重度難聴の診断「ママと呼んでもらえないかも」◆心を置き去りにしてケアに奔走した30代の母",
       "summary": "",
-      "sourceName": "日本科学未来館",
-      "sourceUrl": "https://www.miraikan.jst.go.jp",
+      "sourceName": "時事ドットコム",
+      "sourceUrl": "https://www.jiji.com",
       "publishedAt": "2026-09-09T07:00:00.000Z",
       "sourceType": "rss",
-      "category": "general",
-      "sourceTier": "official",
+      "category": "medical",
+      "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
     {
@@ -27862,20 +27955,6 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DZ2dOdWhIby1LQ2liWVFmMEZId2lvbUlpZFJ6OEwteXl3emd2c0g1Um5fVDVtZWlrbEpoMkNaSVJ1ajBHZDc1LWdhMl96RnZxQVpaVExpcFB0bTZDUXJWZ0ZGb0tCZ1dFeXZkNV93c1dEcnFW?oc=5",
-      "title": "和歌山：ろう者と健常者つなぐ ：地域ニュース",
-      "summary": "",
-      "sourceName": "読売新聞",
-      "sourceUrl": "https://www.yomiuri.co.jp",
-      "publishedAt": "2026-08-31T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "local",
-      "region": "kinki",
-      "prefecture": "和歌山県",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IZEJaTldHWVBqQTdSTzdkSlVxQlZlV3BMZFgxZDR5SWNRTjVGM2hJRXJqaEpWVVFlMEZhMzh1SGswRlkyQThPRnAwUUtXUDUtcWNfYXh3UVJKYWc?oc=5",
       "title": "米子で10月開催、全国盲ろう者大会知って 関係者、米子市長に理解促進呼びかけ",
       "summary": "",
@@ -27909,6 +27988,20 @@
       "sourceType": "rss",
       "category": "medical",
       "sourceTier": "broad",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DZ2dOdWhIby1LQ2liWVFmMEZId2lvbUlpZFJ6OEwteXl3emd2c0g1Um5fVDVtZWlrbEpoMkNaSVJ1ajBHZDc1LWdhMl96RnZxQVpaVExpcFB0bTZDUXJWZ0ZGb0tCZ1dFeXZkNV93c1dEcnFW?oc=5",
+      "title": "和歌山：ろう者と健常者つなぐ ：地域ニュース",
+      "summary": "",
+      "sourceName": "読売新聞",
+      "sourceUrl": "https://www.yomiuri.co.jp",
+      "publishedAt": "2026-08-31T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "local",
+      "region": "kinki",
+      "prefecture": "和歌山県",
+      "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
     {
@@ -28314,18 +28407,6 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9wVy16N0c0cTl0dlFxQzVldDNTRUlDcWdGQllTbGxaNDJQalMzLWhzRHAxcmkxNXo0RXFTVXRIcUtPSENYUFJV?oc=5",
-      "title": "感音性難聴パイプライン分析2026（臨床試験フェーズ別、医薬品種類別）グローバル市場調査レポートを発表",
-      "summary": "",
-      "sourceName": "Newscast.jp",
-      "sourceUrl": "https://newscast.jp",
-      "publishedAt": "2026-08-29T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "local",
-      "sourceTier": "broad",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WeGdkVHVIbGFrSmw0TUZvMm9hX2kwbmc4Y0RuZjVwQVc4aHpYcW53SXhJU0p2Qk05MTRITktWYXVrNVVYYndiZnF0VjRtUkU2bmNlSHlfcWFDcWpHT00waUMtVEVleVFUZ3pReFB5bUhia0xleWQyRDN0cG95MFU?oc=5",
       "title": "鈴木福「シャッフル史上一番の感動シーン」ミスター青学ファイナリスト、手話通訳士を目指す美女へ手話で告白 - news.yahoo.co.jp",
       "summary": "",
@@ -28335,6 +28416,18 @@
       "sourceType": "rss",
       "category": "accessibility",
       "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9wVy16N0c0cTl0dlFxQzVldDNTRUlDcWdGQllTbGxaNDJQalMzLWhzRHAxcmkxNXo0RXFTVXRIcUtPSENYUFJV?oc=5",
+      "title": "感音性難聴パイプライン分析2026（臨床試験フェーズ別、医薬品種類別）グローバル市場調査レポートを発表",
+      "summary": "",
+      "sourceName": "Newscast.jp",
+      "sourceUrl": "https://newscast.jp",
+      "publishedAt": "2026-08-29T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "local",
+      "sourceTier": "broad",
       "discoveryMethod": "google-news"
     },
     {
@@ -29416,20 +29509,6 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FR1kxZ2dGMDVpdzZmR1BDR0VJRXYzQkhXTGpjXy1pRTktcThGVlRpeVZjSS05VmdnSnZheWlKMURtRk1GeXFicVV1R1ViblBSbXBsMXZVYk1xXzJRbHZLN0J4OGxVVTQ?oc=5",
-      "title": "「海は誰にでも同じ波が来る」 聴覚障害の元プロボディーボーダー [島根県]",
-      "summary": "",
-      "sourceName": "朝日新聞",
-      "sourceUrl": "https://www.asahi.com",
-      "publishedAt": "2026-08-25T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "local",
-      "region": "chugoku_shikoku",
-      "prefecture": "島根県",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96OHBJVmRER3dRT3Z0RkVZTGtvQnV3WHJJdUVKRE82bjNGQ3JURnhYUWRmWHh2czIwZF9FcUl3VTNpMFNJYnl5WndIOTlsX1N2alFuaFBfOVRKNUVNaFFtOFNOWFRKcVhR?oc=5",
       "title": "災害時に“遠隔で”手話通訳サービスを 高知県黒潮町が中・四国の自治体で初めて協定締結",
       "summary": "",
@@ -29502,6 +29581,20 @@
       "publishedAt": "2026-08-25T07:00:00.000Z",
       "sourceType": "rss",
       "category": "accessibility",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FR1kxZ2dGMDVpdzZmR1BDR0VJRXYzQkhXTGpjXy1pRTktcThGVlRpeVZjSS05VmdnSnZheWlKMURtRk1GeXFicVV1R1ViblBSbXBsMXZVYk1xXzJRbHZLN0J4OGxVVTQ?oc=5",
+      "title": "「海は誰にでも同じ波が来る」 聴覚障害の元プロボディーボーダー [島根県]",
+      "summary": "",
+      "sourceName": "朝日新聞",
+      "sourceUrl": "https://www.asahi.com",
+      "publishedAt": "2026-08-25T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "local",
+      "region": "chugoku_shikoku",
+      "prefecture": "島根県",
       "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
@@ -30220,11 +30313,11 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XbXpNYTNWOWRXSGZKVDdMblRoNXhUZ2trZjZicl82WmhDRTZJQVhGNk1sTFN1NkVwZ28tTXpucTlVczdlLTV6TFY3OTdvaTY2Z3pRbmFkMzg?oc=5",
-      "title": "記者懇親会「デフリンピック・パラリンピックの社会的関心の変化」（ヤマハ発動機スポーツ振興財団）開催",
+      "id": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1kcEExSVd0dFFKdUN5YWJDUnEwQzRqZHd6ZS1nTlV0bzNMTnFtUlJYbGV5bmRvdU5DSDlVdDNxTjJXYTZp?oc=5",
+      "title": "金メダリスト若松優津選手が八潮へ 9月19日「デフバスケと出会って」市民公開講座",
       "summary": "",
-      "sourceName": "笹川スポーツ財団（SSF）",
-      "sourceUrl": "https://www.ssf.or.jp",
+      "sourceName": "やしおん",
+      "sourceUrl": "https://yashion.jp",
       "publishedAt": "2026-08-21T07:00:00.000Z",
       "sourceType": "rss",
       "category": "sports",
@@ -30232,11 +30325,11 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1kcEExSVd0dFFKdUN5YWJDUnEwQzRqZHd6ZS1nTlV0bzNMTnFtUlJYbGV5bmRvdU5DSDlVdDNxTjJXYTZp?oc=5",
-      "title": "金メダリスト若松優津選手が八潮へ 9月19日「デフバスケと出会って」市民公開講座",
+      "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XbXpNYTNWOWRXSGZKVDdMblRoNXhUZ2trZjZicl82WmhDRTZJQVhGNk1sTFN1NkVwZ28tTXpucTlVczdlLTV6TFY3OTdvaTY2Z3pRbmFkMzg?oc=5",
+      "title": "記者懇親会「デフリンピック・パラリンピックの社会的関心の変化」（ヤマハ発動機スポーツ振興財団）開催",
       "summary": "",
-      "sourceName": "やしおん",
-      "sourceUrl": "https://yashion.jp",
+      "sourceName": "笹川スポーツ財団（SSF）",
+      "sourceUrl": "https://www.ssf.or.jp",
       "publishedAt": "2026-08-21T07:00:00.000Z",
       "sourceType": "rss",
       "category": "sports",
@@ -30730,6 +30823,20 @@
       "discoveryMethod": "google-news"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MaHJpWVdTUGhValBPTzFoby1MT0V4TVZlS2FTdlNlRlVZRHNibkQwNzJaMTc1VEx4a2tLcXl3Mi1HY0J3UFNfMmRKS2IyOFln?oc=5",
+      "title": "【山形市・新店レポ】大音量ロック×筆談カフェ！？七日町にオープンした『ロック筆談カフェ ブアイソウ』の没入感がスゴかった…！",
+      "summary": "",
+      "sourceName": "やまがたぐらし",
+      "sourceUrl": "https://fullpokko.com",
+      "publishedAt": "2026-08-19T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "local",
+      "region": "hokkaido_tohoku",
+      "prefecture": "山形県",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTRkx2elA1VmsySXVXcVFHcXVLMGJ6M2xSc0wxZndJakJBQThjamQtVTZWNmNxLWRlVWpETFppRHQ3SGNYcjZVWDktT0huMlNwSk54ZTZ0UUJ5NjVFcUhlVUN2QU0tY0dK?oc=5",
       "title": "熊本地震 避難所のろう者に必要な情報届かず",
       "summary": "",
@@ -30754,20 +30861,6 @@
       "category": "safety",
       "region": "kyushu_okinawa",
       "prefecture": "熊本県",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MaHJpWVdTUGhValBPTzFoby1MT0V4TVZlS2FTdlNlRlVZRHNibkQwNzJaMTc1VEx4a2tLcXl3Mi1HY0J3UFNfMmRKS2IyOFln?oc=5",
-      "title": "【山形市・新店レポ】大音量ロック×筆談カフェ！？七日町にオープンした『ロック筆談カフェ ブアイソウ』の没入感がスゴかった…！",
-      "summary": "",
-      "sourceName": "やまがたぐらし",
-      "sourceUrl": "https://fullpokko.com",
-      "publishedAt": "2026-08-19T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "local",
-      "region": "hokkaido_tohoku",
-      "prefecture": "山形県",
       "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
@@ -33103,18 +33196,6 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pRmI3VXlwZ2R1eHlVV2s1NWhRckQ0emlKS1VZNWZaWGYycUJlek9zeDEtUXlaTDNKajJvUkl4emxscElKbVdXLWNzT08wVi16?oc=5",
-      "title": "難聴のお姉ちゃんに5歳の妹が手話通訳 互いに支え合う家族の日常に反響「妹ちゃん、頼もしい」「かわいい通訳さん」",
-      "summary": "",
-      "sourceName": "まいどなニュース",
-      "sourceUrl": "https://maidonanews.jp",
-      "publishedAt": "2026-08-07T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "accessibility",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOW1KUVprbmZPRjFRSGhJMnFMLTFGcHhvaV94dWJmWTJYZGJ5amMzWk1HbjF4eXl3R2VlcDMxVW40dGhWY3Z3Rzh2aVJiM2U5dzRFclNyV3A0ekRJVFhyWU05UEc4MWMxRUV4RXdZMnBQUGN1cG9KbENHRzFKY1lLWlZDX0lra2loQUNXdjh0UENodw?oc=5",
       "title": "手話市民講座",
       "summary": "",
@@ -33124,6 +33205,18 @@
       "sourceType": "rss",
       "category": "event",
       "sourceTier": "official",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pRmI3VXlwZ2R1eHlVV2s1NWhRckQ0emlKS1VZNWZaWGYycUJlek9zeDEtUXlaTDNKajJvUkl4emxscElKbVdXLWNzT08wVi16?oc=5",
+      "title": "難聴のお姉ちゃんに5歳の妹が手話通訳 互いに支え合う家族の日常に反響「妹ちゃん、頼もしい」「かわいい通訳さん」",
+      "summary": "",
+      "sourceName": "まいどなニュース",
+      "sourceUrl": "https://maidonanews.jp",
+      "publishedAt": "2026-08-07T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "accessibility",
+      "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
     {
@@ -35330,6 +35423,18 @@
       "discoveryMethod": "google-news"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSjlUZ1J3QlkxVTN0aHhqTXdRYXNBVG56enJOVEk3TURpTHBOeWQ2YXQzRjIxVmgtUGFqWl81emJEVFhqZjFjVjBCWmhuclNDMVA3TnVQTkEzbEJMTEo3R01zOVJoc0laMFdFbTFXWDg3UExMRElJcVlNMTlFRTZ5TE85bzFUUUlxODd4ZWJIaFMzQkNlcWU5eDJWWEhIS0ZPRXJLOE93?oc=5",
+      "title": "「越谷市手話言語条例」を制定しました",
+      "summary": "",
+      "sourceName": "越谷市公式ホームページ",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp",
+      "publishedAt": "2026-07-30T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "policy",
+      "sourceTier": "official",
+      "discoveryMethod": "google-news"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEODdFRGJZUUVXbnFtSDNSZFU1SUVTd3JqX2hyUVpOa1MyM3RJVzRuQnVkU2lLWHJBSUlaM0lfVUpuS0JDSC1UbV9EVXJqVlY0M2ZrSUtUZnR5Q3RuSDE4?oc=5",
       "title": "聴覚障害は「経験が人の半分」聞こえない生活で起きる課題「会話の間（ま）で、怒っていても神対応と誤解され」",
       "summary": "",
@@ -35351,18 +35456,6 @@
       "sourceType": "rss",
       "category": "local",
       "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSjlUZ1J3QlkxVTN0aHhqTXdRYXNBVG56enJOVEk3TURpTHBOeWQ2YXQzRjIxVmgtUGFqWl81emJEVFhqZjFjVjBCWmhuclNDMVA3TnVQTkEzbEJMTEo3R01zOVJoc0laMFdFbTFXWDg3UExMRElJcVlNMTlFRTZ5TE85bzFUUUlxODd4ZWJIaFMzQkNlcWU5eDJWWEhIS0ZPRXJLOE93?oc=5",
-      "title": "「越谷市手話言語条例」を制定しました",
-      "summary": "",
-      "sourceName": "越谷市公式ホームページ",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp",
-      "publishedAt": "2026-07-30T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "policy",
-      "sourceTier": "official",
       "discoveryMethod": "google-news"
     },
     {
@@ -36177,18 +36270,6 @@
       "discoveryMethod": "direct-feed"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85SUlRZGpKS1NyNVNIMS1NbGtvM3BaRkpnSUExczc5bmpjR2g3LV9aVlZ2SW9kT09sdkZ4OTFXT1drLUhSUmdERmpxenpsR2ZCNW93cUhGSzEzUlpROWxUSzVZU3pOb0hlNk9JUA?oc=5",
-      "title": "みんなが手話で話した島 聴者もろう者も使う「宮窪手話」研究14年",
-      "summary": "",
-      "sourceName": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "publishedAt": "2026-07-28T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "education",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53czBtd0pnS0FkQXMwM1N2UkFia0Q0WE5yYWVLZm5RVlhILVV1UVJ0ODhlRHlsclNiUFM4aGNvM1J3T3RjeUwwZ0hjdkV0VU81U3QtWWhWYVZ2QkpFY3RkRF9B?oc=5",
       "title": "熊本市手話言語条例・熊本市手話に関する施策の推進方針・手話施策推進法について",
       "summary": "",
@@ -36200,6 +36281,18 @@
       "region": "kyushu_okinawa",
       "prefecture": "熊本県",
       "sourceTier": "official",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85SUlRZGpKS1NyNVNIMS1NbGtvM3BaRkpnSUExczc5bmpjR2g3LV9aVlZ2SW9kT09sdkZ4OTFXT1drLUhSUmdERmpxenpsR2ZCNW93cUhGSzEzUlpROWxUSzVZU3pOb0hlNk9JUA?oc=5",
+      "title": "みんなが手話で話した島 聴者もろう者も使う「宮窪手話」研究14年",
+      "summary": "",
+      "sourceName": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "publishedAt": "2026-07-28T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "education",
+      "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
     {
@@ -36521,18 +36614,6 @@
       "discoveryMethod": "google-news"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjeE5JSmVLdHR1UE5lQW40SnI5NGRvdTAwbnBhZ0o5RGY2YndIMjhsUVBSeWdVLTJnekd6SGl2V0tiQmtmZDkwV2pWeWlzSGRONllXeW0talc1QlhjeDN1SGZvbG0?oc=5",
-      "title": "ヘッドホン・イヤホン難聴に注意を呼び掛ける動画を制作",
-      "summary": "",
-      "sourceName": "日本医師会",
-      "sourceUrl": "https://www.med.or.jp",
-      "publishedAt": "2026-07-27T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "general",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CVGtxaVJlOERuRXY0enpZTURVaDZiS1JmLTlaSDFjZzFBTkJBei1INU5vUGRlQTN6cmJlcHZTSW1kLWVwUEhwRGJuRHUzLWdOTExscEVTLXo?oc=5",
       "title": "障スポ成功を／平川で青森県ろうあ者大会｜青森スポーツ｜青森ニュース｜Web東奥",
       "summary": "",
@@ -36543,6 +36624,18 @@
       "category": "local",
       "region": "hokkaido_tohoku",
       "prefecture": "青森県",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjeE5JSmVLdHR1UE5lQW40SnI5NGRvdTAwbnBhZ0o5RGY2YndIMjhsUVBSeWdVLTJnekd6SGl2V0tiQmtmZDkwV2pWeWlzSGRONllXeW0talc1QlhjeDN1SGZvbG0?oc=5",
+      "title": "ヘッドホン・イヤホン難聴に注意を呼び掛ける動画を制作",
+      "summary": "",
+      "sourceName": "日本医師会",
+      "sourceUrl": "https://www.med.or.jp",
+      "publishedAt": "2026-07-27T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "general",
       "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
@@ -38592,6 +38685,18 @@
       "discoveryMethod": "google-news"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oZlc2aWdvY1F2TDBqbFZGR3hRRGhiVGpNcWl5d1FiRkJCZEgyY055VXVvMHVlYlR5NVJmS2FjVUhEam50Y0tHc3BVUG9CcENNeGotTWV4RWVpZw?oc=5",
+      "title": "デフバスケ「金」 選手ら秘話語る 新得で26日講演会",
+      "summary": "",
+      "sourceName": "北海道新聞デジタル",
+      "sourceUrl": "https://www.hokkaido-np.co.jp",
+      "publishedAt": "2026-07-17T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "sports",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XbnBqeUlDN1ZiblExUk52WG0wdjZoQnBLUjFiVmVOXzNicVNyMXFKekhmckdyQVFPamR1VzQzcWUySzJ2UGxpRWZKWnlfMkk?oc=5",
       "title": "デフサッカー男子日本代表候補 福島で歓迎セレモニー",
       "summary": "",
@@ -38613,18 +38718,6 @@
       "sourceType": "rss",
       "category": "general",
       "sourceTier": "broad",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oZlc2aWdvY1F2TDBqbFZGR3hRRGhiVGpNcWl5d1FiRkJCZEgyY055VXVvMHVlYlR5NVJmS2FjVUhEam50Y0tHc3BVUG9CcENNeGotTWV4RWVpZw?oc=5",
-      "title": "デフバスケ「金」 選手ら秘話語る 新得で26日講演会",
-      "summary": "",
-      "sourceName": "北海道新聞デジタル",
-      "sourceUrl": "https://www.hokkaido-np.co.jp",
-      "publishedAt": "2026-07-17T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "sports",
-      "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
     {
@@ -41323,6 +41416,20 @@
       "discoveryMethod": "google-news"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zLXpvcHozU3lOQTJjNGpMSzA3MG1GZklZaGY3SC1Cdzc3R09kMWlOVXphLU5NQVM2TWF2WGpnb0h2a2xGNHJxQ3FDRVRGZnE4ZUMxOVVGa015SDB0TV9Lek56MWlrT1E?oc=5",
+      "title": "子どもの聞こえ方や言葉に寄り添う 愛媛県、難聴児支援センター新設",
+      "summary": "",
+      "sourceName": "朝日新聞",
+      "sourceUrl": "https://www.asahi.com",
+      "publishedAt": "2026-07-03T07:00:00.000Z",
+      "sourceType": "rss",
+      "category": "policy",
+      "region": "chugoku_shikoku",
+      "prefecture": "愛媛県",
+      "sourceTier": "news",
+      "discoveryMethod": "google-news"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oYU43aHkyYTNjeXVra1VWRm95YU84U3JsZzRGVVNxRmtpeVQteXFqdTVaR2JaUjd4RS04dzExbjRFQnk3LWw2MFUydjVjMlhQWUlyWA?oc=5",
       "title": "盲ろう者への理解を広げる縦型ショート動画「知ろう！もうろう」の続編を7月3日より毎週金曜配信スタート！",
       "summary": "",
@@ -41355,20 +41462,6 @@
       "publishedAt": "2026-07-03T07:00:00.000Z",
       "sourceType": "rss",
       "category": "general",
-      "sourceTier": "news",
-      "discoveryMethod": "google-news"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zLXpvcHozU3lOQTJjNGpMSzA3MG1GZklZaGY3SC1Cdzc3R09kMWlOVXphLU5NQVM2TWF2WGpnb0h2a2xGNHJxQ3FDRVRGZnE4ZUMxOVVGa015SDB0TV9Lek56MWlrT1E?oc=5",
-      "title": "子どもの聞こえ方や言葉に寄り添う 愛媛県、難聴児支援センター新設",
-      "summary": "",
-      "sourceName": "朝日新聞",
-      "sourceUrl": "https://www.asahi.com",
-      "publishedAt": "2026-07-03T07:00:00.000Z",
-      "sourceType": "rss",
-      "category": "policy",
-      "region": "chugoku_shikoku",
-      "prefecture": "愛媛県",
       "sourceTier": "news",
       "discoveryMethod": "google-news"
     },
@@ -64437,111 +64530,11 @@
         "デフリンピック",
         "デフ"
       ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc1NpZWRJU3ZEbFJTcWJVdVVIckZlZzdRQ3B5V3p3c2pqbUt1V1c4ZzY0eTdkbkpFbHQtTlpXMWdlWU1WXy1mSE1GWVNhZ3lqRjRyZTN5Mmd5RmY5dG9GMjYxTnFjQzhzcVE0SUpmNmw0V3A4dTlETzMyUllqcFpncUxR?oc=5",
-      "title": "デフリンピック応援研修会を開催しました（令和7年11月） - city.meguro.tokyo.jp",
-      "summary": "デフリンピック応援研修会を開催しました（令和7年11月） city.meguro.tokyo.jp",
-      "sourceName": "city.meguro.tokyo.jp",
-      "sourceUrl": "https://www.city.meguro.tokyo.jp",
-      "publishedAt": "2025-11-20T00:54:42.000Z",
-      "category": "sports",
-      "sourceType": "rss"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=V3xc1k8-PfY",
-      "title": "11月13日実施「東京2025デフリンピック開幕直前！日本代表選手団応援特別企画！」",
-      "summary": "【ご案内】11月13日実施「東京2025デフリンピック開幕直前！日本代表選手団応援特別企画！」アーカイブ配信について",
-      "sourceName": "全日本ろうあ連盟 YouTube",
-      "sourceUrl": "https://www.youtube.com/@JFDVideo",
-      "publishedAt": "2025-11-19T15:25:37.000Z",
-      "category": "sports",
-      "sourceType": "video",
-      "curationScore": 17,
-      "curationSignals": [
-        "デフリンピック",
-        "デフ"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NdmFmU1UyREdOcDhKdVRURmN5TFZIZ0NWU3V0dUY0VkdETFNISnhhbXRxNmxWUTE0aElBVzlzTDZYNVRHM21xX1Nwb3ZWZjJQeUVDNWpPQ05LSnREbU9xS0JLQ3ZvX0U?oc=5",
-      "title": "聴覚障害乗り越え、50代でバス運転手に 北海道で初、人材不足に光 [北海道] - 朝日新聞",
-      "summary": "聴覚障害乗り越え、50代でバス運転手に 北海道で初、人材不足に光 [北海道] 朝日新聞",
-      "sourceName": "朝日新聞",
-      "sourceUrl": "https://www.asahi.com",
-      "publishedAt": "2025-11-19T08:00:00.000Z",
-      "category": "local",
-      "sourceType": "rss",
-      "curationScore": 11,
-      "curationSignals": [
-        "聴覚障害",
-        "聴覚"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTR3BxWUp4UkFJSllzVHFjU2I0a2R0emNrcnE3NTdaT0paMF9JOVZWMks4NUE2TXN6UUZ6cUZVbGZtbWJtVWZ5UzNzSGFoaEhKODBLcVZHWUVLelp5M1BBcVF5dXd6cms?oc=5",
-      "title": "聴覚障害者は「能力がない」と思い込む すぐにできる伝え方の心がけ - 朝日新聞",
-      "summary": "聴覚障害者は「能力がない」と思い込む すぐにできる伝え方の心がけ 朝日新聞",
-      "sourceName": "朝日新聞",
-      "sourceUrl": "https://www.asahi.com",
-      "publishedAt": "2025-11-19T08:00:00.000Z",
-      "category": "general",
-      "sourceType": "rss",
-      "curationScore": 11,
-      "curationSignals": [
-        "聴覚障害",
-        "聴覚"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZV3hua2FwNFY0czFPRTV5Vk5takc5VGF3YVVWTUgwTmpLbHJQQ191UHR6ckNXbGZGQzBJVThCNTN1U3ZSZ2dSVkgzRHZaLVhYa2tDdW5yZlowcDVweGF6S1BRcGJIdw?oc=5",
-      "title": "聴覚障害者らの意思疎通に強い味方…透明画面に文字、駅放送をスマホに表示 - 読売新聞",
-      "summary": "聴覚障害者らの意思疎通に強い味方…透明画面に文字、駅放送をスマホに表示 読売新聞",
-      "sourceName": "読売新聞",
-      "sourceUrl": "https://www.yomiuri.co.jp",
-      "publishedAt": "2025-11-19T08:00:00.000Z",
-      "category": "general",
-      "sourceType": "rss",
-      "curationScore": 11,
-      "curationSignals": [
-        "聴覚障害",
-        "聴覚"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PMVptVFBsczhOSkdtSmNVTk85Ulh4dmZrVUVEQ2tKcEctY2lPbW1WY3g0Q0xJWHJfWEdjenZDYklLRmM4dTdGdXJRbm1OV3Zoc2IyUFh1bTN1aUlyV3lHOW0tLWFnSGJJeUdMNG1GMENlUQ?oc=5",
-      "title": "京産大職員＆監督＆選手「三足のわらじ」…デフテニス・今井悠翔選手、ダブルスで表彰台目指す ：地域ニュース - 読売新聞",
-      "summary": "京産大職員＆監督＆選手「三足のわらじ」…デフテニス・今井悠翔選手、ダブルスで表彰台目指す ：地域ニュース 読売新聞",
-      "sourceName": "読売新聞",
-      "sourceUrl": "https://www.yomiuri.co.jp",
-      "publishedAt": "2025-11-19T08:00:00.000Z",
-      "category": "sports",
-      "sourceType": "rss",
-      "curationScore": 10,
-      "curationSignals": [
-        "デフテニス",
-        "デフ"
-      ]
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xZzh0c3FkMDVzOTV0Y2hxYUhBUURjeUk3aHByckZJSm1FWEVyZ1VyRzlGVU1mZlMxT2tyMV9XNzF6eTZtdTVic0I0SkFacW9DN2QxamQ2YlhRNDZKRTFpeVNQTHhCNlRMYkpxVXV3aEg0LUdM?oc=5",
-      "title": "松本大臣が東京2025デフリンピックの陸上競技を視察 - mext.go.jp",
-      "summary": "松本大臣が東京2025デフリンピックの陸上競技を視察 mext.go.jp",
-      "sourceName": "mext.go.jp",
-      "sourceUrl": "https://www.mext.go.jp",
-      "publishedAt": "2025-11-19T08:00:00.000Z",
-      "category": "sports",
-      "sourceType": "rss",
-      "curationScore": 13,
-      "curationSignals": [
-        "デフリンピック",
-        "デフ"
-      ]
     }
   ],
   "publicationReview": {
     "version": "publication-quality-v12",
-    "inputGeneratedAt": "2026-12-29T16:34:08.178Z",
+    "inputGeneratedAt": "2026-12-30T01:03:45.355Z",
     "removed": []
   }
 }
